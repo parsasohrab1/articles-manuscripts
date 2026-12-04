@@ -1,0 +1,12 @@
+{
+  "reject": "GEOEN transfer",
+  "host": "SPE Reservoir Evaluation / applied EOR",
+  "figs": [
+    "fig01_overall.png",
+    "fig02_family.png",
+    "fig03_setsize.png",
+    "fig04_scope.png",
+    "fig05_chem_weak.png",
+    "fig06_chem_miss.png"
+  ]
+}

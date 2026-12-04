@@ -2,12 +2,8 @@
   "order": 3,
   "id": "stratguard",
   "journal_rejected": "Energy Geoscience",
-  "host_journal_plan": "applied petroleum geoscience journal",
-  "product_folder": "stratguard-facies-energy-geoscience",
-  "action": "register_from_scratch_at_host",
-  "files": [
-    "REWRITE-stratguard-facies-energy-geoscience-manuscript.docx",
-    "ENGEOS-D-26-00436.pdf"
-  ],
-  "status": "ready_for_content_refresh_and_new_submission"
+  "host_journal_plan": "Petroleum Geoscience",
+  "status": "remediated_ms_ready",
+  "manuscript": "StratGuard-PetroleumGeoscience-REALDATA-manuscript.docx",
+  "fully_registered": false
 }

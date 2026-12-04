@@ -1,13 +1,7 @@
 {
   "order": 6,
-  "id": "ai-mdpi-inventory",
-  "journal_rejected": "AI (MDPI)",
-  "host_journal_plan": "IJMEDI already pending; else applied inventory/health journal",
-  "product_folder": "terminals-inventory-conformal",
-  "action": "register_from_scratch_at_host",
-  "files": [
-    "REWRITE-terminals-inventory-conformal-manuscript.docx",
-    "ai-4753624.docx"
-  ],
-  "status": "ready_for_content_refresh_and_new_submission"
+  "id": "inventory",
+  "status": "remediated_ms_ready",
+  "fully_registered": false,
+  "host": "Journal of Petroleum Science and Engineering / Energy storage ops"
 }

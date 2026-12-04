@@ -1,0 +1,13 @@
+{
+  "remediation": "ADVEI transfer: IJGGC host; replace misplaced facies rewrite",
+  "host": "International Journal of Greenhouse Gas Control",
+  "figs": [
+    "f1.png",
+    "f2.png",
+    "f3.png",
+    "f4.png",
+    "f5.png",
+    "f6.png"
+  ],
+  "ms": "CO2-Conformal-REALDATA-manuscript.docx"
+}

@@ -1,13 +1,6 @@
 {
   "order": 8,
   "id": "eorscreen",
-  "journal_rejected": "Geoenergy Science and Engineering",
-  "host_journal_plan": "applied petroleum / EOR journal",
-  "product_folder": "eorscreen-field-sets",
-  "action": "register_from_scratch_at_host",
-  "files": [
-    "REWRITE-eorscreen-field-sets-manuscript.docx",
-    "GEOEN47559.pdf"
-  ],
-  "status": "ready_for_content_refresh_and_new_submission"
+  "status": "remediated_ms_ready",
+  "fully_registered": false
 }

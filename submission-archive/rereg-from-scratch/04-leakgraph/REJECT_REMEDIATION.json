@@ -1,0 +1,22 @@
+{
+  "reject_journal": "Expert Systems with Applications",
+  "reject_id": "ESWA-D-26-47625",
+  "verbatim_theme": "insufficient novelty",
+  "host": "applied water-network / Journal of Water Resources Planning and Management or Water Research X track",
+  "remediations": [
+    "Reframe novelty as measured FAR certificate failure year-to-year",
+    "Report precision vs onset prevalence explicitly",
+    "Keep simulation caveat (not field network)",
+    "Six publication figures from measured BattLeDIM rates",
+    "Affiliation Petro Pala Toos, Tehran, Iran"
+  ],
+  "figures": [
+    "fig01_precision_recall_far.png",
+    "fig02_far_calibration_vs_eval.png",
+    "fig03_precision_vs_onset.png",
+    "fig04_recall_tradeoff.png",
+    "fig05_thresholds.png",
+    "fig06_benchmark_scope.png"
+  ],
+  "manuscript": "LeakGraph-WDN-REALDATA-manuscript.docx"
+}

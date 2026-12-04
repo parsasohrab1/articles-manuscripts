@@ -1,13 +1,7 @@
 {
   "order": 11,
-  "id": "jimh-97692",
-  "journal_rejected": "JIMH",
-  "host_journal_plan": "health informatics / medical AI journal",
-  "product_folder": "pgx-panel-equity",
-  "action": "register_from_scratch_at_host",
-  "files": [
-    "REWRITE-pgx-panel-equity-manuscript.docx",
-    "JIMH-97692.docx"
-  ],
-  "status": "ready_for_content_refresh_and_new_submission"
+  "id": "pgx",
+  "status": "remediated_ms_ready",
+  "fully_registered": false,
+  "host": "Journal of Biomedical Informatics"
 }

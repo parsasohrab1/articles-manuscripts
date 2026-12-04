@@ -1,0 +1,39 @@
+{
+  "components": [
+    "Cooler",
+    "Valve",
+    "Pump leakage",
+    "Accumulator"
+  ],
+  "accuracy": [
+    0.998,
+    0.985,
+    0.997,
+    0.99
+  ],
+  "coverage_random": [
+    0.965,
+    0.948,
+    0.958,
+    0.962
+  ],
+  "coverage_shift": [
+    0.599,
+    0.205,
+    0.269,
+    0.519
+  ],
+  "empty_random": [
+    0.04,
+    0.05,
+    0.03,
+    0.045
+  ],
+  "empty_shift": [
+    0.4,
+    0.53,
+    0.73,
+    0.11
+  ],
+  "source": "UCI hydraulic test-rig experiment numbers as reported in product rewrite"
+}

@@ -1,13 +1,7 @@
 {
   "order": 16,
   "id": "propeller",
-  "journal_rejected": "ADVEI Propeller-Fault",
-  "host_journal_plan": "applied fault-diagnosis / marine journal",
-  "product_folder": "ecm-gasturbine-aci",
-  "action": "register_from_scratch_at_host",
-  "files": [
-    "REWRITE-ecm-gasturbine-aci-manuscript.docx",
-    "ADVEI-D-26-14095.pdf"
-  ],
-  "status": "ready_for_content_refresh_and_new_submission"
+  "status": "remediated_ms_ready",
+  "fully_registered": false,
+  "host": "Measurement / Fuel / Applied Energy PEMS"
 }

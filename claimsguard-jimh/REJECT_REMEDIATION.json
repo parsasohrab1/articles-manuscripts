@@ -1,0 +1,13 @@
+{
+  "remediation": "JIMH unspecified desk: affiliation + TRL honesty + synthetic-only",
+  "host": "BMC Medical Informatics / Journal of Biomedical Informatics",
+  "figs": [
+    "f1.png",
+    "f2.png",
+    "f3.png",
+    "f4.png",
+    "f5.png",
+    "f6.png"
+  ],
+  "ms": "ClaimsGuard-REALDATA-manuscript.docx"
+}

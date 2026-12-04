@@ -1,13 +1,15 @@
 {
-  "order": 2,
   "id": "hydroguard",
-  "journal_rejected": "Machines (MDPI)",
-  "host_journal_plan": "applied condition-monitoring / hydraulic journal",
-  "product_folder": "hydroguard-hydraulic-diagnosis",
-  "action": "register_from_scratch_at_host",
-  "files": [
-    "REWRITE-hydroguard-hydraulic-diagnosis-manuscript.docx",
-    "machines-4711156.docx"
-  ],
-  "status": "ready_for_content_refresh_and_new_submission"
+  "status": "reject_remediated_ready_for_portal",
+  "host_journal": "Measurement",
+  "portal": "https://www.editorialmanager.com/meas/",
+  "manuscript": "HydroGuard-Measurement-REALDATA-manuscript.docx",
+  "cover_letter": "HydroGuard-Measurement-cover-letter.docx",
+  "figure_count": 6,
+  "reviewer_willingness": "YES",
+  "mdpi_decline_criteria": [
+    "discipline",
+    "novelty",
+    "general significance"
+  ]
 }

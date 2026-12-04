@@ -1,0 +1,13 @@
+{
+  "remediation": "APEN transfer offers: new applied-energy host from scratch",
+  "host": "International Journal of Forecasting / Electric Power Systems Research",
+  "figs": [
+    "f1.png",
+    "f2.png",
+    "f3.png",
+    "f4.png",
+    "f5.png",
+    "f6.png"
+  ],
+  "ms": "LoadRecal-REALDATA-manuscript.docx"
+}

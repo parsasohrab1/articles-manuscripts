@@ -1,13 +1,7 @@
 {
   "order": 18,
-  "id": "co2-storage",
-  "journal_rejected": "ADVEI CO2 Storage",
-  "host_journal_plan": "applied CCS / geoenergy journal",
-  "product_folder": "stratguard-facies-reliability",
-  "action": "register_from_scratch_at_host",
-  "files": [
-    "REWRITE-stratguard-facies-reliability-manuscript.docx",
-    "ADVEI-D-26-14033.pdf"
-  ],
-  "status": "ready_for_content_refresh_and_new_submission"
+  "id": "co2",
+  "status": "remediated_ms_ready",
+  "fully_registered": false,
+  "host": "International Journal of Greenhouse Gas Control"
 }

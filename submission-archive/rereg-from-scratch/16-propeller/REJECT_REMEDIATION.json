@@ -1,0 +1,13 @@
+{
+  "remediation": "Remediate ADVEI novelty: Measurement/PEMS host",
+  "host": "Measurement / Fuel / Applied Energy PEMS",
+  "figs": [
+    "fig01_rmse.png",
+    "fig02_cov.png",
+    "fig03_aci.png",
+    "fig04_sparse.png",
+    "fig05_w.png",
+    "fig06_n.png"
+  ],
+  "ms": "GasTurbine-ACI-REALDATA-manuscript.docx"
+}

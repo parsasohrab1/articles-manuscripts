@@ -1,0 +1,23 @@
+{
+  "reject_journal": "Energy Geoscience",
+  "reject_id": "ENGEOS-D-26-00436",
+  "verbatim_theme": "insufficient scientific level and appeal",
+  "host": "Petroleum Geoscience",
+  "remediations": [
+    "Decision-cost framing (casing/perforation/correlation)",
+    "Worst-well vs marginal coverage as central claim",
+    "Quantified local-recalibration cost (coverage + set size)",
+    "Honest negative results (decode accuracy, SEG referral)",
+    "Six publication figures from measured SEG/FORCE numbers",
+    "Affiliation fixed to Petro Pala Toos, Tehran, Iran"
+  ],
+  "figures": [
+    "fig01_mean_vs_worst_coverage.png",
+    "fig02_recalibration_lift.png",
+    "fig03_force_wells_below.png",
+    "fig04_decode_accuracy.png",
+    "fig05_referral.png",
+    "fig06_set_size_cost.png"
+  ],
+  "manuscript": "StratGuard-PetroleumGeoscience-REALDATA-manuscript.docx"
+}

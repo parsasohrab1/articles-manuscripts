@@ -1,0 +1,13 @@
+{
+  "remediation": "ADVEI novelty: applied soft-sensor negative benchmark host",
+  "host": "Computers & Chemical Engineering / Measurement",
+  "figs": [
+    "f1.png",
+    "f2.png",
+    "f3.png",
+    "f4.png",
+    "f5.png",
+    "f6.png"
+  ],
+  "ms": "MeltIndex-SoftSensor-REALDATA-manuscript.docx"
+}

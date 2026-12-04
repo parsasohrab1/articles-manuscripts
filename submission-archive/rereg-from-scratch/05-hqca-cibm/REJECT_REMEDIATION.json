@@ -1,0 +1,13 @@
+{
+  "reject": "CIBM transfer",
+  "host": "biomedical informatics",
+  "affiliation": "Parsa International Group, Istanbul, Turkey",
+  "figs": [
+    "fig01_coverage.png",
+    "fig02_rmse.png",
+    "fig03_width.png",
+    "fig04_worstbin.png",
+    "fig05_scale.png",
+    "fig06_paired.png"
+  ]
+}

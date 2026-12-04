@@ -1,13 +1,86 @@
 {
-  "order": 1,
+  "updated": "2026-12-04",
   "id": "hydrogate",
-  "journal_rejected": "Hydrology (MDPI)",
-  "host_journal_plan": "Journal of Hydrology / applied water journal",
-  "product_folder": "hydrogate-streamflow-gating",
-  "action": "register_from_scratch_at_host",
-  "files": [
-    "REWRITE-hydrogate-streamflow-gating-manuscript.docx",
-    "hydrology-4687792.docx"
+  "host_journal": "Journal of Hydrology",
+  "host_em": "https://www.editorialmanager.com/hydrol/",
+  "real_data": true,
+  "portal_downloaded_reject_kept": "hydrology-4687792.docx",
+  "rewrite_from_measured": "HydroGate-JoH-REALDATA-manuscript.docx",
+  "evidence": {
+    "updated": "2026-12-04",
+    "product": "HydroGate",
+    "real_data_source": "USGS NWIS daily mean discharge, five gauges, 2000–2024",
+    "stations": [
+      "01646500",
+      "03339000",
+      "06191500",
+      "09380000",
+      "12113000"
+    ],
+    "metric": "NSE on log flow (nse_log) and RMSE; chronological train/test",
+    "measured_summary": "hard_gate worse than global at 5/5; soft_gate worse at 5/5; global beats persistence at 5/5",
+    "source_repo_path": "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\articles-products-dev\\articles\\articles-hydrogate-streamflow",
+    "files_placed": [
+      "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\i petro\\i-petro\\articles\\submission-archive\\rereg-from-scratch\\01-hydrogate\\real-data\\metrics.csv",
+      "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\i petro\\i-petro\\articles\\submission-archive\\rereg-from-scratch\\01-hydrogate\\real-data\\report.txt",
+      "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\i petro\\i-petro\\articles\\submission-archive\\rereg-from-scratch\\01-hydrogate\\real-data\\usgs_7day_baseline.json",
+      "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\i petro\\i-petro\\articles\\submission-archive\\rereg-from-scratch\\01-hydrogate\\real-data\\improved_features.json",
+      "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\i petro\\i-petro\\articles\\submission-archive\\rereg-from-scratch\\01-hydrogate\\real-data\\RESULTS_AND_PATENTABILITY.md",
+      "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\i petro\\i-petro\\articles\\hydrogate-streamflow-gating\\real-data\\metrics.csv",
+      "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\i petro\\i-petro\\articles\\hydrogate-streamflow-gating\\real-data\\report.txt",
+      "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\i petro\\i-petro\\articles\\hydrogate-streamflow-gating\\real-data\\usgs_7day_baseline.json",
+      "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\i petro\\i-petro\\articles\\hydrogate-streamflow-gating\\real-data\\improved_features.json",
+      "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\i petro\\i-petro\\articles\\hydrogate-streamflow-gating\\real-data\\RESULTS_AND_PATENTABILITY.md",
+      "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\articles-products-dev\\فایل مقالات اصلاح شده\\hydrogate-real-data\\metrics.csv",
+      "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\articles-products-dev\\فایل مقالات اصلاح شده\\hydrogate-real-data\\report.txt",
+      "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\articles-products-dev\\فایل مقالات اصلاح شده\\hydrogate-real-data\\usgs_7day_baseline.json",
+      "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\articles-products-dev\\فایل مقالات اصلاح شده\\hydrogate-real-data\\improved_features.json",
+      "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\articles-products-dev\\فایل مقالات اصلاح شده\\hydrogate-real-data\\RESULTS_AND_PATENTABILITY.md"
+    ],
+    "rule": "Manuscript numbers must match metrics.csv / report.txt; no invented metrics."
+  },
+  "saved_manuscripts": [
+    "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\i petro\\i-petro\\articles\\submission-archive\\rereg-from-scratch\\01-hydrogate\\HydroGate-JoH-REALDATA-manuscript.docx",
+    "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\i petro\\i-petro\\articles\\hydrogate-streamflow-gating\\HydroGate-JoH-REALDATA-manuscript.docx",
+    "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\articles-products-dev\\فایل مقالات اصلاح شده\\HydroGate-JoH-REALDATA-manuscript.docx",
+    "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\articles-products-dev\\فایل مقالات اصلاح شده\\نسخه-ارسالی-الزویر\\HydroGate-JoH-REALDATA-manuscript.docx"
   ],
-  "status": "ready_for_content_refresh_and_new_submission"
+  "status": "reject_remediated_ready_for_portal",
+  "portal": "https://www.editorialmanager.com/hydrol/",
+  "manuscript": "HydroGate-JoH-REALDATA-manuscript.docx",
+  "figure_count": 6,
+  "figure_rule": "5-7 descriptive publication figures required",
+  "figures": [
+    "fig01_nse_log_grouped.png",
+    "fig02_gate_delta_vs_global.png",
+    "fig03_rmse_log_heatmap.png",
+    "fig04_nse_flow_vs_log.png",
+    "fig05_lift_over_persistence.png",
+    "fig06_model_rank_profile.png"
+  ],
+  "reviewer_willingness": "YES",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "reject_remediation_file": "REJECT_REMEDIATION.json",
+  "cover_letter": "HydroGate-JoH-cover-letter.docx",
+  "mdpi_decline_criteria": [
+    "discipline",
+    "novelty",
+    "general significance"
+  ],
+  "portal_status": "in_progress_file_upload",
+  "portal_submission_id": "1d2b9b3f-09b7-4cb0-9034-91421b5a6695",
+  "portal_url": "https://submit.editorialmanager.com/HYDROL/1d2b9b3f-09b7-4cb0-9034-91421b5a6695/steps/submission-files-upload",
+  "article_type": "Research paper",
+  "reject_remediation": "MDPI desk: discipline+novelty+significance — remapped in REALDATA MS + cover letter",
+  "upload_pack": [
+    "HydroGate-JoH-abstract.docx",
+    "HydroGate-JoH-REALDATA-manuscript.docx",
+    "HydroGate-JoH-cover-letter.docx",
+    "HydroGate-JoH-highlights.docx",
+    "HydroGate-JoH-declaration.docx (or checkbox)"
+  ],
+  "upload_pack_folder": "C:\\\\Users\\\\asus\\\\Documents\\\\articles\\\\hydrogate-joh-upload",
+  "portal_blocker": "IDE browser cannot attach native file picker (CDP setFileInputFiles denied); submission draft open at file-upload step"
 }

@@ -1,0 +1,33 @@
+{
+  "updated": "2026-12-04",
+  "product": "HydroGate",
+  "real_data_source": "USGS NWIS daily mean discharge, five gauges, 2000–2024",
+  "stations": [
+    "01646500",
+    "03339000",
+    "06191500",
+    "09380000",
+    "12113000"
+  ],
+  "metric": "NSE on log flow (nse_log) and RMSE; chronological train/test",
+  "measured_summary": "hard_gate worse than global at 5/5; soft_gate worse at 5/5; global beats persistence at 5/5",
+  "source_repo_path": "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\articles-products-dev\\articles\\articles-hydrogate-streamflow",
+  "files_placed": [
+    "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\i petro\\i-petro\\articles\\submission-archive\\rereg-from-scratch\\01-hydrogate\\real-data\\metrics.csv",
+    "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\i petro\\i-petro\\articles\\submission-archive\\rereg-from-scratch\\01-hydrogate\\real-data\\report.txt",
+    "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\i petro\\i-petro\\articles\\submission-archive\\rereg-from-scratch\\01-hydrogate\\real-data\\usgs_7day_baseline.json",
+    "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\i petro\\i-petro\\articles\\submission-archive\\rereg-from-scratch\\01-hydrogate\\real-data\\improved_features.json",
+    "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\i petro\\i-petro\\articles\\submission-archive\\rereg-from-scratch\\01-hydrogate\\real-data\\RESULTS_AND_PATENTABILITY.md",
+    "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\i petro\\i-petro\\articles\\hydrogate-streamflow-gating\\real-data\\metrics.csv",
+    "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\i petro\\i-petro\\articles\\hydrogate-streamflow-gating\\real-data\\report.txt",
+    "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\i petro\\i-petro\\articles\\hydrogate-streamflow-gating\\real-data\\usgs_7day_baseline.json",
+    "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\i petro\\i-petro\\articles\\hydrogate-streamflow-gating\\real-data\\improved_features.json",
+    "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\i petro\\i-petro\\articles\\hydrogate-streamflow-gating\\real-data\\RESULTS_AND_PATENTABILITY.md",
+    "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\articles-products-dev\\فایل مقالات اصلاح شده\\hydrogate-real-data\\metrics.csv",
+    "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\articles-products-dev\\فایل مقالات اصلاح شده\\hydrogate-real-data\\report.txt",
+    "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\articles-products-dev\\فایل مقالات اصلاح شده\\hydrogate-real-data\\usgs_7day_baseline.json",
+    "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\articles-products-dev\\فایل مقالات اصلاح شده\\hydrogate-real-data\\improved_features.json",
+    "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\articles-products-dev\\فایل مقالات اصلاح شده\\hydrogate-real-data\\RESULTS_AND_PATENTABILITY.md"
+  ],
+  "rule": "Manuscript numbers must match metrics.csv / report.txt; no invented metrics."
+}

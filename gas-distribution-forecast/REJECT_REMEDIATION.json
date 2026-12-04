@@ -1,0 +1,13 @@
+{
+  "remediation": "Remediate ENERGY out-of-scope: applied gas-network host",
+  "host": "Applied Energy / Journal of Natural Gas Science and Engineering",
+  "figs": [
+    "fig01_mape.png",
+    "fig02_mae.png",
+    "fig03_margin.png",
+    "fig04_cover.png",
+    "fig05_temp.png",
+    "fig06_zones.png"
+  ],
+  "ms": "GasOfftake-REALDATA-manuscript.docx"
+}

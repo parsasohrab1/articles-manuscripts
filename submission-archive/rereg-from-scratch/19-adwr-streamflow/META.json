@@ -1,13 +1,7 @@
 {
   "order": 19,
-  "id": "adwr-streamflow",
-  "journal_rejected": "Advances in Water Resources",
-  "host_journal_plan": "applied hydrology journal",
-  "product_folder": "hydrogate-streamflow-gating",
-  "action": "register_from_scratch_at_host",
-  "files": [
-    "REWRITE-hydrogate-streamflow-gating-manuscript.docx",
-    "ADWR-D-26-02170.pdf"
-  ],
-  "status": "ready_for_content_refresh_and_new_submission"
+  "id": "adwr",
+  "status": "remediated_ms_ready",
+  "fully_registered": false,
+  "host": "Journal of Hydrology"
 }

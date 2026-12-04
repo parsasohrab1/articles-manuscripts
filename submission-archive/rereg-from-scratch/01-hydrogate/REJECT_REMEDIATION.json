@@ -1,0 +1,33 @@
+{
+  "reject_letter": {
+    "id": "hydrology-4687792",
+    "from": "hydrology@mdpi.com",
+    "date": "2026-10-28",
+    "verbatim_criteria": [
+      "discipline",
+      "novelty",
+      "general significance"
+    ],
+    "note": "Desk decline; not peer-review technical comments. Decision does not necessarily reflect quality."
+  },
+  "prior_ms_defects_fixed": [
+    "Removed placeholders ([Author names], [to be measured], image-spec-only figures)",
+    "Single correct energy affiliation: Petro Pala Toos, Tehran, Iran",
+    "Embedded 6 measured publication figures (not figure stubs)",
+    "Full soft/soft-global ablation with metrics.csv numbers",
+    "Explicit novelty + significance + discipline framing for JoH",
+    "Cover letter documents remediation of MDPI desk themes",
+    "No fabricated metrics; all values from real-data/metrics.csv"
+  ],
+  "how_resubmission_avoids_same_desk_reject": {
+    "discipline": "Framed as hydrologic forecasting / operational evaluation for JoH audience",
+    "novelty": "Matched hard/soft/soft-global ablation + beat-the-global operational rule",
+    "significance": "Cross-gauge consistent negative result with actionable deployment guidance"
+  },
+  "host_journal": "Journal of Hydrology",
+  "portal": "https://www.editorialmanager.com/hydrol/",
+  "manuscript": "HydroGate-JoH-REALDATA-manuscript.docx",
+  "cover_letter": "HydroGate-JoH-cover-letter.docx",
+  "figure_count": 6,
+  "reviewer_willingness": "YES"
+}

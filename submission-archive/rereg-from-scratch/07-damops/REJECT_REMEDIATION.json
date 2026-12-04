@@ -1,0 +1,13 @@
+{
+  "reject": "ADVEI transfer offer",
+  "host": "Journal of Hydrology",
+  "figs": [
+    "fig01_coverage.png",
+    "fig02_cost_wins.png",
+    "fig03_clipping.png",
+    "fig04_limits.png",
+    "fig05_splits.png",
+    "fig06_coverage_order.png"
+  ],
+  "ms": "DamOps-JoH-REALDATA-manuscript.docx"
+}

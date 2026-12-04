@@ -1,0 +1,13 @@
+{
+  "remediation": "Remediate MDPI discipline/novelty/significance via energy-ops framing + negative coverage result",
+  "host": "Journal of Petroleum Science and Engineering / Energy storage ops",
+  "figs": [
+    "fig01_cov.png",
+    "fig02_gain.png",
+    "fig03_n.png",
+    "fig04_split.png",
+    "fig05_proxy.png",
+    "fig06_h.png"
+  ],
+  "ms": "Inventory-Conformal-REALDATA-manuscript.docx"
+}

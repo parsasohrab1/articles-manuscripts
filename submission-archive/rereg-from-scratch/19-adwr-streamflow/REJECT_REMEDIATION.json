@@ -1,0 +1,13 @@
+{
+  "remediation": "Remediate ADWR applied-vs-fundamental: JoH negative-result host; never AWR",
+  "host": "Journal of Hydrology",
+  "figs": [
+    "fig01_wins.png",
+    "fig02_n.png",
+    "fig03_y.png",
+    "fig04_h.png",
+    "fig05_omit.png",
+    "fig06_neg.png"
+  ],
+  "ms": "HydroGate-Negative-REALDATA-manuscript.docx"
+}
