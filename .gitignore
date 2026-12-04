@@ -1,0 +1,32 @@
+# Nested product repos (own remotes)
+articles/
+repos/
+articles-z.ai/
+articles-z.ai.rar
+
+# Archives / temp
+*.rar
+_tmp_*.ps1
+*.tmp
+~$*
+
+# Secrets / env
+.env
+.env.*
+**/.env*
+**/credentials*.json
+**/secrets*
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+
+# Python / node caches
+**/__pycache__/
+**/.pytest_cache/
+**/.ruff_cache/
+**/node_modules/
+**/.venv/
+**/venv/

@@ -1,0 +1,22 @@
+---
+description: Fixed author affiliation by domain for all journal manuscripts
+alwaysApply: true
+---
+
+# Author & Organizational Affiliation (all articles)
+
+**Author (fixed):** Mohammad Parsa Sohrabi  
+**Corresponding e-mail:** oil.ms.sohrabi@gmail.com
+
+## Organizational affiliation by domain
+
+| Domain | Affiliation (use exactly) |
+|--------|---------------------------|
+| Energy / company energy sector (نفت، گاز، انرژی، پتروشیمی، process, petroleum, energy buildings, etc.) | **Petro Pala Toos, Tehran, Iran** |
+| Health & medical (سلامت و پزشکی: medical imaging, clinical AI, genomics, biomedical, telecare, etc.) | **Parsa International Group, Istanbul, Turkey** |
+
+## Rules
+
+- Never invent alternate affiliations, fictional co-authors, or university placeholders.
+- When rewriting or correcting Word manuscripts for re-upload, put corrected `.docx` files in `فایل مقالات اصلاح شده` (and `نسخه-ارسالی-الزویر` for Elsevier portal copies).
+- If a submitted PDF still shows wrong authors/affiliation, correct the Word file and request replacement via the journal portal (Send E-mail / revision) using the domain-matched affiliation above.

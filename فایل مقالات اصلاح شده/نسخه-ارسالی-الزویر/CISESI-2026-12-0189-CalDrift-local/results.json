@@ -1,0 +1,727 @@
+{
+ "data_audit": {
+  "rows": 122266,
+  "converted_rows": 39859,
+  "median_native_us": 167.5463701132941,
+  "median_converted_us": 173.05804981898996
+ },
+ "rows_after_cleaning": 122187,
+ "backends": {
+  "ibm_fez": {
+   "n_train": 23042,
+   "n_cal": 7686,
+   "n_test": 7667,
+   "test_mae_log10": {
+    "persistence": 0.13005906466599465,
+    "median5": 0.10459076732320471,
+    "ridge": 0.10228545393813367,
+    "gbm": 0.10143048279084736
+   },
+   "best_on_calibration": "gbm",
+   "test_mae_percent": {
+    "persistence": 34.91463559344954,
+    "median5": 27.230363310453342,
+    "ridge": 26.556790914050232,
+    "gbm": 26.307890748177208
+   },
+   "intervals": {
+    "persistence": {
+     "static": {
+      "coverage": 0.9247424025042389,
+      "mean_halfwidth_log10": 0.30553324883816135,
+      "factor": 2.020846138572862,
+      "per_qubit": {
+       "n_qubits": 155,
+       "min": 0.7222222222222222,
+       "p10": 0.8512521440823327,
+       "share_below_target_minus_0.05": 0.1032258064516129
+      },
+      "by_month": [
+       {
+        "month": "2026-09",
+        "coverage": 0.9122,
+        "n": 433
+       },
+       {
+        "month": "2026-10",
+        "coverage": 0.9217,
+        "n": 3909
+       },
+       {
+        "month": "2026-11",
+        "coverage": 0.9299,
+        "n": 3325
+       }
+      ]
+     },
+     "rolling": {
+      "coverage": 0.8993087257075779,
+      "mean_halfwidth_log10": 0.2795306368482307,
+      "factor": 1.9034025063716697,
+      "per_qubit": {
+       "n_qubits": 155,
+       "min": 0.673469387755102,
+       "p10": 0.8222689075630252,
+       "share_below_target_minus_0.05": 0.2129032258064516
+      },
+      "by_month": [
+       {
+        "month": "2026-09",
+        "coverage": 0.8915,
+        "n": 433
+       },
+       {
+        "month": "2026-10",
+        "coverage": 0.9023,
+        "n": 3909
+       },
+       {
+        "month": "2026-11",
+        "coverage": 0.8968,
+        "n": 3325
+       }
+      ]
+     },
+     "scaled": {
+      "coverage": 0.9206991000391287,
+      "mean_halfwidth_log10": 0.30523002040970026,
+      "factor": 2.019435657550355,
+      "per_qubit": {
+       "n_qubits": 155,
+       "min": 0.8043478260869565,
+       "p10": 0.8535828877005347,
+       "share_below_target_minus_0.05": 0.0967741935483871
+      },
+      "by_month": [
+       {
+        "month": "2026-09",
+        "coverage": 0.9076,
+        "n": 433
+       },
+       {
+        "month": "2026-10",
+        "coverage": 0.9186,
+        "n": 3909
+       },
+       {
+        "month": "2026-11",
+        "coverage": 0.9248,
+        "n": 3325
+       }
+      ]
+     },
+     "mondrian": {
+      "coverage": 0.9315247163166819,
+      "mean_halfwidth_log10": 0.32869691646328825,
+      "factor": 2.1315568323844403,
+      "per_qubit": {
+       "n_qubits": 155,
+       "min": 0.7,
+       "p10": 0.8461538461538461,
+       "share_below_target_minus_0.05": 0.11612903225806452
+      },
+      "by_month": [
+       {
+        "month": "2026-09",
+        "coverage": 0.9099,
+        "n": 433
+       },
+       {
+        "month": "2026-10",
+        "coverage": 0.9322,
+        "n": 3909
+       },
+       {
+        "month": "2026-11",
+        "coverage": 0.9335,
+        "n": 3325
+       }
+      ]
+     }
+    },
+    "gbm": {
+     "static": {
+      "coverage": 0.9109169166557975,
+      "mean_halfwidth_log10": 0.21312980045303023,
+      "factor": 1.633540101834151,
+      "per_qubit": {
+       "n_qubits": 155,
+       "min": 0.5483870967741935,
+       "p10": 0.8437246963562752,
+       "share_below_target_minus_0.05": 0.12258064516129032
+      },
+      "by_month": [
+       {
+        "month": "2026-09",
+        "coverage": 0.9169,
+        "n": 433
+       },
+       {
+        "month": "2026-10",
+        "coverage": 0.9097,
+        "n": 3909
+       },
+       {
+        "month": "2026-11",
+        "coverage": 0.9116,
+        "n": 3325
+       }
+      ]
+     },
+     "rolling": {
+      "coverage": 0.8990478674840224,
+      "mean_halfwidth_log10": 0.2048279634745868,
+      "factor": 1.6026104248877375,
+      "per_qubit": {
+       "n_qubits": 155,
+       "min": 0.5483870967741935,
+       "p10": 0.8298850574712644,
+       "share_below_target_minus_0.05": 0.16129032258064516
+      },
+      "by_month": [
+       {
+        "month": "2026-09",
+        "coverage": 0.8938,
+        "n": 433
+       },
+       {
+        "month": "2026-10",
+        "coverage": 0.9015,
+        "n": 3909
+       },
+       {
+        "month": "2026-11",
+        "coverage": 0.8968,
+        "n": 3325
+       }
+      ]
+     },
+     "scaled": {
+      "coverage": 0.91482979000913,
+      "mean_halfwidth_log10": 0.21728909657675785,
+      "factor": 1.649259888152453,
+      "per_qubit": {
+       "n_qubits": 155,
+       "min": 0.5483870967741935,
+       "p10": 0.8476923076923076,
+       "share_below_target_minus_0.05": 0.1032258064516129
+      },
+      "by_month": [
+       {
+        "month": "2026-09",
+        "coverage": 0.9192,
+        "n": 433
+       },
+       {
+        "month": "2026-10",
+        "coverage": 0.9097,
+        "n": 3909
+       },
+       {
+        "month": "2026-11",
+        "coverage": 0.9203,
+        "n": 3325
+       }
+      ]
+     },
+     "mondrian": {
+      "coverage": 0.9225251076040172,
+      "mean_halfwidth_log10": 0.23285869898524858,
+      "factor": 1.7094590390932005,
+      "per_qubit": {
+       "n_qubits": 155,
+       "min": 0.5483870967741935,
+       "p10": 0.8494339622641509,
+       "share_below_target_minus_0.05": 0.1032258064516129
+      },
+      "by_month": [
+       {
+        "month": "2026-09",
+        "coverage": 0.9353,
+        "n": 433
+       },
+       {
+        "month": "2026-10",
+        "coverage": 0.9184,
+        "n": 3909
+       },
+       {
+        "month": "2026-11",
+        "coverage": 0.9257,
+        "n": 3325
+       }
+      ]
+     }
+    }
+   }
+  },
+  "ibm_kingston": {
+   "n_train": 20800,
+   "n_cal": 6932,
+   "n_test": 6929,
+   "test_mae_log10": {
+    "persistence": 0.12108088143267864,
+    "median5": 0.0960896149294421,
+    "ridge": 0.09589751590492265,
+    "gbm": 0.09429230316442075
+   },
+   "best_on_calibration": "gbm",
+   "test_mae_percent": {
+    "persistence": 32.154173041928736,
+    "median5": 24.764093340016856,
+    "ridge": 24.70891934679722,
+    "gbm": 24.24882865875293
+   },
+   "intervals": {
+    "persistence": {
+     "static": {
+      "coverage": 0.9196132198008371,
+      "mean_halfwidth_log10": 0.2881970996270735,
+      "factor": 1.9417669265566804,
+      "per_qubit": {
+       "n_qubits": 155,
+       "min": 0.6764705882352942,
+       "p10": 0.851063829787234,
+       "share_below_target_minus_0.05": 0.09032258064516129
+      },
+      "by_month": [
+       {
+        "month": "2026-10",
+        "coverage": 0.9267,
+        "n": 3795
+       },
+       {
+        "month": "2026-11",
+        "coverage": 0.911,
+        "n": 3134
+       }
+      ]
+     },
+     "rolling": {
+      "coverage": 0.8999855679030163,
+      "mean_halfwidth_log10": 0.2650836876702262,
+      "factor": 1.8411267486972724,
+      "per_qubit": {
+       "n_qubits": 155,
+       "min": 0.6470588235294118,
+       "p10": 0.8101063829787234,
+       "share_below_target_minus_0.05": 0.17419354838709677
+      },
+      "by_month": [
+       {
+        "month": "2026-10",
+        "coverage": 0.9049,
+        "n": 3795
+       },
+       {
+        "month": "2026-11",
+        "coverage": 0.8941,
+        "n": 3134
+       }
+      ]
+     },
+     "scaled": {
+      "coverage": 0.9129744551883389,
+      "mean_halfwidth_log10": 0.2844011955137479,
+      "factor": 1.9248690765011947,
+      "per_qubit": {
+       "n_qubits": 155,
+       "min": 0.6571428571428571,
+       "p10": 0.8380408163265306,
+       "share_below_target_minus_0.05": 0.12258064516129032
+      },
+      "by_month": [
+       {
+        "month": "2026-10",
+        "coverage": 0.9154,
+        "n": 3795
+       },
+       {
+        "month": "2026-11",
+        "coverage": 0.91,
+        "n": 3134
+       }
+      ]
+     },
+     "mondrian": {
+      "coverage": 0.9240871698657815,
+      "mean_halfwidth_log10": 0.330023124323557,
+      "factor": 2.1380759298695393,
+      "per_qubit": {
+       "n_qubits": 155,
+       "min": 0.6363636363636364,
+       "p10": 0.8367346938775511,
+       "share_below_target_minus_0.05": 0.13548387096774195
+      },
+      "by_month": [
+       {
+        "month": "2026-10",
+        "coverage": 0.9281,
+        "n": 3795
+       },
+       {
+        "month": "2026-11",
+        "coverage": 0.9193,
+        "n": 3134
+       }
+      ]
+     }
+    },
+    "gbm": {
+     "static": {
+      "coverage": 0.9204791456198586,
+      "mean_halfwidth_log10": 0.20497115989245795,
+      "factor": 1.603138927826263,
+      "per_qubit": {
+       "n_qubits": 155,
+       "min": 0.5,
+       "p10": 0.8571428571428571,
+       "share_below_target_minus_0.05": 0.07096774193548387
+      },
+      "by_month": [
+       {
+        "month": "2026-10",
+        "coverage": 0.9223,
+        "n": 3795
+       },
+       {
+        "month": "2026-11",
+        "coverage": 0.9183,
+        "n": 3134
+       }
+      ]
+     },
+     "rolling": {
+      "coverage": 0.9014287776013855,
+      "mean_halfwidth_log10": 0.1890735371915451,
+      "factor": 1.5455161128903256,
+      "per_qubit": {
+       "n_qubits": 155,
+       "min": 0.4642857142857143,
+       "p10": 0.8269148936170212,
+       "share_below_target_minus_0.05": 0.13548387096774195
+      },
+      "by_month": [
+       {
+        "month": "2026-10",
+        "coverage": 0.9036,
+        "n": 3795
+       },
+       {
+        "month": "2026-11",
+        "coverage": 0.8989,
+        "n": 3134
+       }
+      ]
+     },
+     "scaled": {
+      "coverage": 0.9142733439168711,
+      "mean_halfwidth_log10": 0.2046093216552738,
+      "factor": 1.6018038075209475,
+      "per_qubit": {
+       "n_qubits": 155,
+       "min": 0.42857142857142855,
+       "p10": 0.8189090909090909,
+       "share_below_target_minus_0.05": 0.11612903225806452
+      },
+      "by_month": [
+       {
+        "month": "2026-10",
+        "coverage": 0.9141,
+        "n": 3795
+       },
+       {
+        "month": "2026-11",
+        "coverage": 0.9145,
+        "n": 3134
+       }
+      ]
+     },
+     "mondrian": {
+      "coverage": 0.92322124404676,
+      "mean_halfwidth_log10": 0.2326191753557946,
+      "factor": 1.7085164921371752,
+      "per_qubit": {
+       "n_qubits": 155,
+       "min": 0.4857142857142857,
+       "p10": 0.8431304347826086,
+       "share_below_target_minus_0.05": 0.11612903225806452
+      },
+      "by_month": [
+       {
+        "month": "2026-10",
+        "coverage": 0.9275,
+        "n": 3795
+       },
+       {
+        "month": "2026-11",
+        "coverage": 0.918,
+        "n": 3134
+       }
+      ]
+     }
+    }
+   }
+  },
+  "ibm_marrakesh": {
+   "n_train": 21754,
+   "n_cal": 7252,
+   "n_test": 7249,
+   "test_mae_log10": {
+    "persistence": 0.14576525249255953,
+    "median5": 0.11157424598992147,
+    "ridge": 0.1128378710306351,
+    "gbm": 0.11164050781233958
+   },
+   "best_on_calibration": "gbm",
+   "test_mae_percent": {
+    "persistence": 39.88310135006081,
+    "median5": 29.292771787527585,
+    "ridge": 29.669510391333475,
+    "gbm": 29.312499941202642
+   },
+   "intervals": {
+    "persistence": {
+     "static": {
+      "coverage": 0.9124017105807698,
+      "mean_halfwidth_log10": 0.33844525043064555,
+      "factor": 2.1799435640953506,
+      "per_qubit": {
+       "n_qubits": 153,
+       "min": 0.7307692307692307,
+       "p10": 0.8081242532855436,
+       "share_below_target_minus_0.05": 0.17647058823529413
+      },
+      "by_month": [
+       {
+        "month": "2026-09",
+        "coverage": 0.9305,
+        "n": 777
+       },
+       {
+        "month": "2026-10",
+        "coverage": 0.9079,
+        "n": 3397
+       },
+       {
+        "month": "2026-11",
+        "coverage": 0.9128,
+        "n": 3075
+       }
+      ]
+     },
+     "rolling": {
+      "coverage": 0.8999862049937922,
+      "mean_halfwidth_log10": 0.32167977985396645,
+      "factor": 2.0973928340169063,
+      "per_qubit": {
+       "n_qubits": 153,
+       "min": 0.7037037037037037,
+       "p10": 0.7930531732418525,
+       "share_below_target_minus_0.05": 0.1895424836601307
+      },
+      "by_month": [
+       {
+        "month": "2026-09",
+        "coverage": 0.9099,
+        "n": 777
+       },
+       {
+        "month": "2026-10",
+        "coverage": 0.8984,
+        "n": 3397
+       },
+       {
+        "month": "2026-11",
+        "coverage": 0.8992,
+        "n": 3075
+       }
+      ]
+     },
+     "scaled": {
+      "coverage": 0.9082632087184439,
+      "mean_halfwidth_log10": 0.32893266540058685,
+      "factor": 2.1327142237249195,
+      "per_qubit": {
+       "n_qubits": 153,
+       "min": 0.6428571428571429,
+       "p10": 0.82420814479638,
+       "share_below_target_minus_0.05": 0.17647058823529413
+      },
+      "by_month": [
+       {
+        "month": "2026-09",
+        "coverage": 0.9266,
+        "n": 777
+       },
+       {
+        "month": "2026-10",
+        "coverage": 0.9023,
+        "n": 3397
+       },
+       {
+        "month": "2026-11",
+        "coverage": 0.9102,
+        "n": 3075
+       }
+      ]
+     },
+     "mondrian": {
+      "coverage": 0.911436060146227,
+      "mean_halfwidth_log10": 0.3613248202142563,
+      "factor": 2.297866640192462,
+      "per_qubit": {
+       "n_qubits": 153,
+       "min": 0.6964285714285714,
+       "p10": 0.8078781860311155,
+       "share_below_target_minus_0.05": 0.17647058823529413
+      },
+      "by_month": [
+       {
+        "month": "2026-09",
+        "coverage": 0.9254,
+        "n": 777
+       },
+       {
+        "month": "2026-10",
+        "coverage": 0.9049,
+        "n": 3397
+       },
+       {
+        "month": "2026-11",
+        "coverage": 0.9151,
+        "n": 3075
+       }
+      ]
+     }
+    },
+    "gbm": {
+     "static": {
+      "coverage": 0.9095047592771417,
+      "mean_halfwidth_log10": 0.23793059829873364,
+      "factor": 1.7295399508991987,
+      "per_qubit": {
+       "n_qubits": 153,
+       "min": 0.5576923076923077,
+       "p10": 0.8433986928104575,
+       "share_below_target_minus_0.05": 0.1503267973856209
+      },
+      "by_month": [
+       {
+        "month": "2026-09",
+        "coverage": 0.9202,
+        "n": 777
+       },
+       {
+        "month": "2026-10",
+        "coverage": 0.9002,
+        "n": 3397
+       },
+       {
+        "month": "2026-11",
+        "coverage": 0.9171,
+        "n": 3075
+       }
+      ]
+     },
+     "rolling": {
+      "coverage": 0.9008139053662574,
+      "mean_halfwidth_log10": 0.22992684552607168,
+      "factor": 1.6979576169179125,
+      "per_qubit": {
+       "n_qubits": 153,
+       "min": 0.5384615384615384,
+       "p10": 0.8226600985221675,
+       "share_below_target_minus_0.05": 0.19607843137254902
+      },
+      "by_month": [
+       {
+        "month": "2026-09",
+        "coverage": 0.9048,
+        "n": 777
+       },
+       {
+        "month": "2026-10",
+        "coverage": 0.8987,
+        "n": 3397
+       },
+       {
+        "month": "2026-11",
+        "coverage": 0.9021,
+        "n": 3075
+       }
+      ]
+     },
+     "scaled": {
+      "coverage": 0.910884259897917,
+      "mean_halfwidth_log10": 0.23429023745847183,
+      "factor": 1.7151031219136406,
+      "per_qubit": {
+       "n_qubits": 153,
+       "min": 0.7647058823529411,
+       "p10": 0.833939393939394,
+       "share_below_target_minus_0.05": 0.13725490196078433
+      },
+      "by_month": [
+       {
+        "month": "2026-09",
+        "coverage": 0.9138,
+        "n": 777
+       },
+       {
+        "month": "2026-10",
+        "coverage": 0.9055,
+        "n": 3397
+       },
+       {
+        "month": "2026-11",
+        "coverage": 0.9161,
+        "n": 3075
+       }
+      ]
+     },
+     "mondrian": {
+      "coverage": 0.9129535108290798,
+      "mean_halfwidth_log10": 0.2479338608084973,
+      "factor": 1.769839406973638,
+      "per_qubit": {
+       "n_qubits": 153,
+       "min": 0.75,
+       "p10": 0.8388248847926267,
+       "share_below_target_minus_0.05": 0.13725490196078433
+      },
+      "by_month": [
+       {
+        "month": "2026-09",
+        "coverage": 0.9241,
+        "n": 777
+       },
+       {
+        "month": "2026-10",
+        "coverage": 0.9055,
+        "n": 3397
+       },
+       {
+        "month": "2026-11",
+        "coverage": 0.9184,
+        "n": 3075
+       }
+      ]
+     }
+    }
+   }
+  }
+ },
+ "cross_backend_from_fez": {
+  "ibm_kingston": {
+   "persistence": 0.12108088143267864,
+   "ridge": 0.0994273268670415,
+   "gbm": 0.1037284539359755
+  },
+  "ibm_marrakesh": {
+   "persistence": 0.14576525249255953,
+   "ridge": 0.1151591403230407,
+   "gbm": 0.11365169486109218
+  }
+ }
+}
