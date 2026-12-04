@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T12:06",
+  "updated": "2026-12-04T12:35",
   "excel_rows": 39,
   "portal_pdfs": [
     34,
@@ -13,8 +13,8 @@
   "ready_for_optimization": true,
   "word_reupload_folder": "فایل مقالات اصلاح شده\\نسخه-ارسالی-الزویر",
   "priority_actions": [
-    "CISESI: replace blank PDF with CISESI-2026-12-0189-CalDrift.pdf same log (deadline ~14 Azar); IEEE REX Turnstile still blocking 2026-12-04",
-    "Rejected practical papers: retarget from product repos"
+    "CISESI: replace blank PDF (Turnstile blocking IEEE REX) deadline ~14 Azar",
+    "Worklist order 2+: MEDIA if portal asks; then fixing-stage retargets"
   ],
   "missing_or_blocked": [
     {
@@ -70,5 +70,24 @@
     "email": "oil.ms.sohrabi@gmail.com",
     "energy": "Petro Pala Toos, Tehran, Iran",
     "health_medical": "Parsa International Group, Istanbul, Turkey"
+  },
+  "repos": {
+    "manuscripts": "https://github.com/parsasohrab1/articles-manuscripts.git",
+    "dashboard": "https://github.com/parsasohrab1/i-petro.git"
+  },
+  "dashboard": {
+    "articles_tab": "articles.sent",
+    "reject_pipeline": [
+      "rejected",
+      "fixing",
+      "ready_reupload",
+      "fixed_reuploaded"
+    ],
+    "worklist": "data/articles_worklist.json",
+    "commit": "0cdb3cb"
+  },
+  "manuscripts_push": {
+    "commit": "a80e652",
+    "folder": "submission-archive/portal-ready"
   }
 }
