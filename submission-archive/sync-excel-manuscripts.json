@@ -1,0 +1,74 @@
+{
+  "updated": "2026-12-04T12:06",
+  "excel_rows": 39,
+  "portal_pdfs": [
+    34,
+    "EAAI-S-26-47311.pdf",
+    "CR-METHODS-D-26-00833.pdf",
+    "ENB-S-26-11055.pdf"
+  ],
+  "portal_and_local_docx": 12,
+  "collection_status": "CLOSED_WITH_GAPS",
+  "note": "EAAI/CRMETH/JAMIA done. CEP→Energy & Buildings approved as ENB-S-26-11055 (2026-12-04). CISESI PDF ready but IEEE REX Turnstile still blocking. ACS portal PDF blocked. Word re-upload folder: نسخه-ارسالی-الزویر.",
+  "ready_for_optimization": true,
+  "word_reupload_folder": "فایل مقالات اصلاح شده\\نسخه-ارسالی-الزویر",
+  "priority_actions": [
+    "CISESI: replace blank PDF with CISESI-2026-12-0189-CalDrift.pdf same log (deadline ~14 Azar); IEEE REX Turnstile still blocking 2026-12-04",
+    "Rejected practical papers: retarget from product repos"
+  ],
+  "missing_or_blocked": [
+    {
+      "id": "pr-2026-011017",
+      "note": "ACS portal PDF; local OmicsGuard only"
+    },
+    {
+      "id": "CISESI-2026-12-0189",
+      "note": "PDF ready locally; IEEE portal upload pending (Turnstile)"
+    }
+  ],
+  "completed_actions": [
+    "EAAI-S-26-47311 approved 2026-12-03 (ADVEI-D-26-13928 transfer)",
+    "CRMETH CR-METHODS-D-26-00833 approved/submitted 2026-12-04 (barekat-Genomics; status Submitted to Journal; OA; Word trio in نسخه-ارسالی-الزویر)",
+    "MEDIA-D-26-04616: author-correction email sent to MedIA EM; Word archived MEDIA-D-26-04616-author-corrected.docx (Parsa International Group, Istanbul, Turkey)",
+    "JAMIA amiajnl-2026-021633 submitted 2026-12-04 (main MS JAMIA-JBI-26-4453-Persian-Clinical-NLP.docx; affiliation Parsa International Group, Istanbul, Turkey)",
+    "ENB-S-26-11055 approved 2026-12-04 (CEP CONENGPRAC-D-26-04646 transfer to Energy & Buildings; Author Decision confirmed; PDF archived)"
+  ],
+  "enb": {
+    "ms_id": "ENB-S-26-11055",
+    "prior_cep_id": "CONENGPRAC-D-26-04646",
+    "title": "How much HVAC electricity in small public buildings falls outside opening hours? A seven-month measurement study with schedule-based upper bounds",
+    "status": "Approved / Author Decision",
+    "date_approved": "04-Dec-2026",
+    "affiliation": "Petro Pala Toos, Tehran, Iran",
+    "portal": "editorialmanager.com/enb",
+    "pdf": "ENB-S-26-11055.pdf"
+  },
+  "jamia": {
+    "ms_id": "amiajnl-2026-021633",
+    "title": "A Lightweight Clinical Natural Language Processing Pipeline for Persian-Language Discharge Summaries with ICD-10 Code Suggestion and Human-Review Flagging",
+    "status": "Submitted",
+    "date_submitted": "04-Dec-2026",
+    "author": "Sohrabi, Mohammad Parsa",
+    "affiliation": "Parsa International Group, Istanbul, Turkey",
+    "main_document": "JAMIA-JBI-26-4453-Persian-Clinical-NLP.docx",
+    "portal": "mc.manuscriptcentral.com/jamia"
+  },
+  "crmeth": {
+    "ms_id": "CR-METHODS-D-26-00833",
+    "temp_id_during_approval": "CR-METHODS-S-26-01000",
+    "title": "barekat-Genomics: An Integrated Genomic and Pharmacogenomic Analysis Platform from Raw FASTQ to Machine-Learning-Based Clinical Interpretation",
+    "status": "Submitted to Journal",
+    "publishing": "Open Access (gold OA; APC EUR 4530 if accepted)",
+    "local_word_files": [
+      "CRMETH-barekat-Genomics-local.docx",
+      "CRMETH-barekat-CoverLetter.docx",
+      "CRMETH-barekat-DeclarationCompetingInterests.docx"
+    ]
+  },
+  "affiliation_policy": {
+    "author": "Mohammad Parsa Sohrabi",
+    "email": "oil.ms.sohrabi@gmail.com",
+    "energy": "Petro Pala Toos, Tehran, Iran",
+    "health_medical": "Parsa International Group, Istanbul, Turkey"
+  }
+}
