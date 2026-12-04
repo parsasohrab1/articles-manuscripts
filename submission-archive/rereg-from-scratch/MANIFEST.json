@@ -1,0 +1,254 @@
+{
+  "updated": "2026-12-04T15:20",
+  "policy": "Every rejected paper: refresh from product manuscript, then register from scratch at host journal.",
+  "count": 19,
+  "items": [
+    {
+      "order": 1,
+      "id": "hydrogate",
+      "journal_rejected": "Hydrology (MDPI)",
+      "host_journal_plan": "Journal of Hydrology / applied water journal",
+      "product_folder": "hydrogate-streamflow-gating",
+      "action": "register_from_scratch_at_host",
+      "files": [
+        "REWRITE-hydrogate-streamflow-gating-manuscript.docx",
+        "hydrology-4687792.docx"
+      ],
+      "status": "ready_for_content_refresh_and_new_submission"
+    },
+    {
+      "order": 2,
+      "id": "hydroguard",
+      "journal_rejected": "Machines (MDPI)",
+      "host_journal_plan": "applied condition-monitoring / hydraulic journal",
+      "product_folder": "hydroguard-hydraulic-diagnosis",
+      "action": "register_from_scratch_at_host",
+      "files": [
+        "REWRITE-hydroguard-hydraulic-diagnosis-manuscript.docx",
+        "machines-4711156.docx"
+      ],
+      "status": "ready_for_content_refresh_and_new_submission"
+    },
+    {
+      "order": 3,
+      "id": "stratguard",
+      "journal_rejected": "Energy Geoscience",
+      "host_journal_plan": "applied petroleum geoscience journal",
+      "product_folder": "stratguard-facies-energy-geoscience",
+      "action": "register_from_scratch_at_host",
+      "files": [
+        "REWRITE-stratguard-facies-energy-geoscience-manuscript.docx",
+        "ENGEOS-D-26-00436.pdf"
+      ],
+      "status": "ready_for_content_refresh_and_new_submission"
+    },
+    {
+      "order": 4,
+      "id": "leakgraph",
+      "journal_rejected": "Expert Systems with Applications",
+      "host_journal_plan": "applied water-network / leak journal",
+      "product_folder": "leakgraph-battledim-alarms",
+      "action": "register_from_scratch_at_host",
+      "files": [
+        "REWRITE-leakgraph-battledim-alarms-manuscript.docx",
+        "ESWA-D-26-47625.pdf"
+      ],
+      "status": "ready_for_content_refresh_and_new_submission"
+    },
+    {
+      "order": 5,
+      "id": "hqca-cibm",
+      "journal_rejected": "Computers in Biology and Medicine",
+      "host_journal_plan": "biomedical informatics host (no HQCA architecture disclosure)",
+      "product_folder": "cibm-hqca-affinity",
+      "action": "register_from_scratch_at_host",
+      "files": [
+        "REWRITE-cibm-hqca-affinity-manuscript.docx",
+        "CIBM-D-26-07889.pdf",
+        "hqca-egfr-conformal-manuscript.docx"
+      ],
+      "status": "ready_for_content_refresh_and_new_submission"
+    },
+    {
+      "order": 6,
+      "id": "ai-mdpi-inventory",
+      "journal_rejected": "AI (MDPI)",
+      "host_journal_plan": "IJMEDI already pending; else applied inventory/health journal",
+      "product_folder": "terminals-inventory-conformal",
+      "action": "register_from_scratch_at_host",
+      "files": [
+        "REWRITE-terminals-inventory-conformal-manuscript.docx",
+        "ai-4753624.docx"
+      ],
+      "status": "ready_for_content_refresh_and_new_submission"
+    },
+    {
+      "order": 7,
+      "id": "damops",
+      "journal_rejected": "Advanced Engineering Informatics",
+      "host_journal_plan": "Journal of Hydrology / water-resources applied",
+      "product_folder": "damops-journal-of-hydrology",
+      "action": "register_from_scratch_at_host",
+      "files": [
+        "REWRITE-DamOps-JoH-manuscript.docx",
+        "ADVEI-D-26-13719.pdf"
+      ],
+      "status": "ready_for_content_refresh_and_new_submission"
+    },
+    {
+      "order": 8,
+      "id": "eorscreen",
+      "journal_rejected": "Geoenergy Science and Engineering",
+      "host_journal_plan": "applied petroleum / EOR journal",
+      "product_folder": "eorscreen-field-sets",
+      "action": "register_from_scratch_at_host",
+      "files": [
+        "REWRITE-eorscreen-field-sets-manuscript.docx",
+        "GEOEN47559.pdf"
+      ],
+      "status": "ready_for_content_refresh_and_new_submission"
+    },
+    {
+      "order": 9,
+      "id": "jimh-97649",
+      "journal_rejected": "JIMH",
+      "host_journal_plan": "health informatics / medical AI journal",
+      "product_folder": null,
+      "action": "register_from_scratch_at_host",
+      "files": [
+        "JIMH-97649.docx"
+      ],
+      "status": "ready_for_content_refresh_and_new_submission"
+    },
+    {
+      "order": 10,
+      "id": "jimh-97690",
+      "journal_rejected": "JIMH",
+      "host_journal_plan": "health informatics / medical AI journal",
+      "product_folder": null,
+      "action": "register_from_scratch_at_host",
+      "files": [
+        "JIMH-97690.docx"
+      ],
+      "status": "ready_for_content_refresh_and_new_submission"
+    },
+    {
+      "order": 11,
+      "id": "jimh-97692",
+      "journal_rejected": "JIMH",
+      "host_journal_plan": "health informatics / medical AI journal",
+      "product_folder": "pgx-panel-equity",
+      "action": "register_from_scratch_at_host",
+      "files": [
+        "REWRITE-pgx-panel-equity-manuscript.docx",
+        "JIMH-97692.docx"
+      ],
+      "status": "ready_for_content_refresh_and_new_submission"
+    },
+    {
+      "order": 12,
+      "id": "jimh-97653",
+      "journal_rejected": "JIMH",
+      "host_journal_plan": "emergency / clinical decision-support journal",
+      "product_folder": null,
+      "action": "register_from_scratch_at_host",
+      "files": [
+        "JIMH-97653.docx"
+      ],
+      "status": "ready_for_content_refresh_and_new_submission"
+    },
+    {
+      "order": 13,
+      "id": "cityenergy",
+      "journal_rejected": "Energy & Buildings (Previous-Year)",
+      "host_journal_plan": "applied building-energy journal",
+      "product_folder": "cityenergy-previous-year",
+      "action": "register_from_scratch_at_host",
+      "files": [
+        "REWRITE-cityenergy-previous-year-manuscript.docx",
+        "ENB-D-26-10504.pdf"
+      ],
+      "status": "ready_for_content_refresh_and_new_submission"
+    },
+    {
+      "order": 14,
+      "id": "apen-recal",
+      "journal_rejected": "Applied Energy",
+      "host_journal_plan": "applied energy / smart-grid journal",
+      "product_folder": "terminals-inventory-conformal",
+      "action": "register_from_scratch_at_host",
+      "files": [
+        "REWRITE-terminals-inventory-conformal-manuscript.docx",
+        "APEN-D-26-30105.pdf",
+        "APEN-D-26-30617.pdf",
+        "LoadForecast_AppliedEnergy_manuscript (2).docx"
+      ],
+      "status": "ready_for_content_refresh_and_new_submission"
+    },
+    {
+      "order": 15,
+      "id": "gas-offtake",
+      "journal_rejected": "Energy",
+      "host_journal_plan": "applied gas / energy-systems journal",
+      "product_folder": "gas-distribution-forecast",
+      "action": "register_from_scratch_at_host",
+      "files": [
+        "REWRITE-gas-offtake-forecasting-manuscript.docx",
+        "EGY-D-26-28952.pdf"
+      ],
+      "status": "ready_for_content_refresh_and_new_submission"
+    },
+    {
+      "order": 16,
+      "id": "propeller",
+      "journal_rejected": "ADVEI Propeller-Fault",
+      "host_journal_plan": "applied fault-diagnosis / marine journal",
+      "product_folder": "ecm-gasturbine-aci",
+      "action": "register_from_scratch_at_host",
+      "files": [
+        "REWRITE-ecm-gasturbine-aci-manuscript.docx",
+        "ADVEI-D-26-14095.pdf"
+      ],
+      "status": "ready_for_content_refresh_and_new_submission"
+    },
+    {
+      "order": 17,
+      "id": "pi-tuning",
+      "journal_rejected": "ADVEI PI Tuning",
+      "host_journal_plan": "applied process-control journal",
+      "product_folder": "srmg-melt-index-soft-sensor",
+      "action": "register_from_scratch_at_host",
+      "files": [
+        "REWRITE-srmg-melt-index-soft-sensor-manuscript.docx",
+        "ADVEI-D-26-14089.pdf"
+      ],
+      "status": "ready_for_content_refresh_and_new_submission"
+    },
+    {
+      "order": 18,
+      "id": "co2-storage",
+      "journal_rejected": "ADVEI CO2 Storage",
+      "host_journal_plan": "applied CCS / geoenergy journal",
+      "product_folder": "stratguard-facies-reliability",
+      "action": "register_from_scratch_at_host",
+      "files": [
+        "REWRITE-stratguard-facies-reliability-manuscript.docx",
+        "ADVEI-D-26-14033.pdf"
+      ],
+      "status": "ready_for_content_refresh_and_new_submission"
+    },
+    {
+      "order": 19,
+      "id": "adwr-streamflow",
+      "journal_rejected": "Advances in Water Resources",
+      "host_journal_plan": "applied hydrology journal",
+      "product_folder": "hydrogate-streamflow-gating",
+      "action": "register_from_scratch_at_host",
+      "files": [
+        "REWRITE-hydrogate-streamflow-gating-manuscript.docx",
+        "ADWR-D-26-02170.pdf"
+      ],
+      "status": "ready_for_content_refresh_and_new_submission"
+    }
+  ]
+}

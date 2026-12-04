@@ -1,0 +1,13 @@
+{
+  "order": 13,
+  "id": "cityenergy",
+  "journal_rejected": "Energy & Buildings (Previous-Year)",
+  "host_journal_plan": "applied building-energy journal",
+  "product_folder": "cityenergy-previous-year",
+  "action": "register_from_scratch_at_host",
+  "files": [
+    "REWRITE-cityenergy-previous-year-manuscript.docx",
+    "ENB-D-26-10504.pdf"
+  ],
+  "status": "ready_for_content_refresh_and_new_submission"
+}

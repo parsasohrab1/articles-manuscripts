@@ -1,0 +1,13 @@
+{
+  "order": 4,
+  "id": "leakgraph",
+  "journal_rejected": "Expert Systems with Applications",
+  "host_journal_plan": "applied water-network / leak journal",
+  "product_folder": "leakgraph-battledim-alarms",
+  "action": "register_from_scratch_at_host",
+  "files": [
+    "REWRITE-leakgraph-battledim-alarms-manuscript.docx",
+    "ESWA-D-26-47625.pdf"
+  ],
+  "status": "ready_for_content_refresh_and_new_submission"
+}

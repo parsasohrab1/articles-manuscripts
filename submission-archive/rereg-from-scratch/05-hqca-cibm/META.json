@@ -1,0 +1,14 @@
+{
+  "order": 5,
+  "id": "hqca-cibm",
+  "journal_rejected": "Computers in Biology and Medicine",
+  "host_journal_plan": "biomedical informatics host (no HQCA architecture disclosure)",
+  "product_folder": "cibm-hqca-affinity",
+  "action": "register_from_scratch_at_host",
+  "files": [
+    "REWRITE-cibm-hqca-affinity-manuscript.docx",
+    "CIBM-D-26-07889.pdf",
+    "hqca-egfr-conformal-manuscript.docx"
+  ],
+  "status": "ready_for_content_refresh_and_new_submission"
+}

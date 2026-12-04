@@ -1,0 +1,13 @@
+{
+  "order": 1,
+  "id": "hydrogate",
+  "journal_rejected": "Hydrology (MDPI)",
+  "host_journal_plan": "Journal of Hydrology / applied water journal",
+  "product_folder": "hydrogate-streamflow-gating",
+  "action": "register_from_scratch_at_host",
+  "files": [
+    "REWRITE-hydrogate-streamflow-gating-manuscript.docx",
+    "hydrology-4687792.docx"
+  ],
+  "status": "ready_for_content_refresh_and_new_submission"
+}

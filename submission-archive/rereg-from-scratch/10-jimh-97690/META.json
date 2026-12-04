@@ -1,0 +1,12 @@
+{
+  "order": 10,
+  "id": "jimh-97690",
+  "journal_rejected": "JIMH",
+  "host_journal_plan": "health informatics / medical AI journal",
+  "product_folder": null,
+  "action": "register_from_scratch_at_host",
+  "files": [
+    "JIMH-97690.docx"
+  ],
+  "status": "ready_for_content_refresh_and_new_submission"
+}

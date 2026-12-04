@@ -1,0 +1,13 @@
+{
+  "order": 15,
+  "id": "gas-offtake",
+  "journal_rejected": "Energy",
+  "host_journal_plan": "applied gas / energy-systems journal",
+  "product_folder": "gas-distribution-forecast",
+  "action": "register_from_scratch_at_host",
+  "files": [
+    "REWRITE-gas-offtake-forecasting-manuscript.docx",
+    "EGY-D-26-28952.pdf"
+  ],
+  "status": "ready_for_content_refresh_and_new_submission"
+}

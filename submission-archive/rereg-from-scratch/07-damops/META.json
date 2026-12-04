@@ -1,0 +1,13 @@
+{
+  "order": 7,
+  "id": "damops",
+  "journal_rejected": "Advanced Engineering Informatics",
+  "host_journal_plan": "Journal of Hydrology / water-resources applied",
+  "product_folder": "damops-journal-of-hydrology",
+  "action": "register_from_scratch_at_host",
+  "files": [
+    "REWRITE-DamOps-JoH-manuscript.docx",
+    "ADVEI-D-26-13719.pdf"
+  ],
+  "status": "ready_for_content_refresh_and_new_submission"
+}
