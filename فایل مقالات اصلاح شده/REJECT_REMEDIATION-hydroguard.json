@@ -1,0 +1,25 @@
+{
+  "reject_letter": {
+    "id": "machines-4711156",
+    "from": "machines@mdpi.com",
+    "verbatim_criteria": [
+      "discipline",
+      "novelty",
+      "general significance"
+    ]
+  },
+  "host_journal": "Measurement (Elsevier)",
+  "portal": "https://www.editorialmanager.com/meas/",
+  "manuscript": "HydroGuard-Measurement-REALDATA-manuscript.docx",
+  "cover_letter": "HydroGuard-Measurement-cover-letter.docx",
+  "figure_count": 6,
+  "reviewer_willingness": "YES",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "remediation": [
+    "Removed dual/wrong affiliation; Petro Pala Toos only",
+    "Embedded 6 measured figures (not image stubs)",
+    "Strengthened Measurement discipline framing",
+    "Novelty: empty-set alarm under operating-state shift + triage rule",
+    "Significance: operational work-order guidance when coverage fails"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "updated": "2026-12-04T16:20:00+03:30",
+  "any_fully_registered_this_session": false,
+  "report_fa": "هیچ مقاله‌ای تا مرحله Submit نهایی ثبت نشده است.",
+  "playwright": {
+    "install_chromium_task": "failed_exit_-1_empty_output",
+    "joh_upload_task": "failed_upload_fail",
+    "recheck_now": "chromium_ok and chrome_channel_ok"
+  },
+  "all_rereg_folders_remediating_ready": true,
+  "note_co2": "18-co2-storage had misplaced facies rewrite; replaced with CO2 IJGGC-framed pack — lock product CSV numbers before portal if available",
+  "portal_next": "HydroGate JoH file upload still needs working Elsevier session + file attach"
+}
