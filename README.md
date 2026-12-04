@@ -1,3 +1,5 @@
+﻿> **Nesting:** This repository is the manuscript file archive for [i-petro](https://github.com/parsasohrab1/i-petro). It is checked out as the `articles/` submodule. Article **status** (todo / doing / done) is shown only in the i-petro dashboard Articles tab — not as a separate status system.
+
 # Journal and conference manuscripts (private)
 
 One folder per manuscript: the Word file, `figures/` and `figure_specs.json`. These files are unpublished: do not copy them to a public repository.
@@ -40,3 +42,4 @@ Figures are drawn from the numbers in each manuscript; experiments were not re-r
 | qrng-audit-quantics | Position-dependent bias limits randomness extraction in public bit sequences from nine IBM quantum computers | s_quantics | 7 | 1866 | Draft for author review; not submitted |
 
 The folders `hvac-opening-hours` and `gas-distribution-forecast` also contain the downloaded public data, code and results, and were computed from that data. `qrng-audit-quantics` contains code and results computed from a public Zenodo archive; the archive itself is listed in its manifest, not stored. `venue-product-matching.md` lists proposals for venues without a product.
+
