@@ -30,7 +30,7 @@ Datasets are candidates: not downloaded, licence and fit still to be checked. On
 | c_iran_icngait_2027 | ICNGAIT 2027 – International Conference on Next-Generation AI Technologies (ISERD) | articles-DiagTriage | UCI diagnosis sets |
 | c_iran_wcribdat_2027 | WCRIBDAT 2027 – World Conference on Responsible Innovation in Big Data and AI Technologies | articles-OmicsGuard | NCBI GEO expression studies |
 | c_jawra_ai_urban | JAWRA (Wiley) – Call: Artificial Intelligence for Urban Water Hazards and Resilience | articles-FloodNow | USGS NWIS stream gauges |
-| c_jstars_water_2027 | IEEE JSTARS – ویژه‌شماره‌ی Foundation Models and Multi-Source Remote Sensing for Water Resources | none yet | no suitable unused product found |
+| c_jstars_water_2027 | IEEE JSTARS – ویژه‌شماره‌ی Foundation Models and Multi-Source Remote Sensing for Water Resources | articles-aquiferguard | DWR wells + TRE Altamira InSAR multi-source fusion; pack in jstars-aquiferguard-upload / فایل مقالات اصلاح شده |
 | c_nucl-tech-reactor-2027 | Nuclear Technology (Taylor & Francis) – Article Collection: Advanced Reactor Design and Analysis | none yet | no suitable unused product found |
 | c_oae-ai-quantum-2027 | Intelligence & Robotics (OAE) – SI: Artificial Intelligence Meets Quantum Computing | articles-QKernelAudit | UCI tabular sets |
 | c_oae_ir_fault_2027 | Intelligence & Robotics (OAE) – Special Topic: AI-based Fault Diagnosis and Intelligent O&M of Critical Equipment | none yet | no suitable unused product found |

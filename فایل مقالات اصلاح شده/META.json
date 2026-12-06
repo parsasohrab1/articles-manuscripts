@@ -1,0 +1,25 @@
+{
+  "journal": "IEEE JSTARS",
+  "special_issue": "Foundation Models and Multi-Source Remote Sensing for Water Resources Monitoring, Assessment, and Management",
+  "portal": "https://mc.manuscriptcentral.com/jstars",
+  "window": "2026-09-01 to 2027-04-30",
+  "apc_usd": 1800,
+  "product": "AquiferGuard",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "title": "Multi-Source InSAR and In Situ Fusion for Site-Held-Out Groundwater Head Forecasting: A Reproducible California Baseline for Water Resources Monitoring",
+  "abstract_words": 190,
+  "figures_embedded": 7,
+  "metrics": {
+    "n_wells": 462,
+    "n_sites": 183,
+    "mae_ridge_m": 1.5182092364755506,
+    "mae_persistence_m": 2.880507047268535,
+    "coverage": 0.8580170273146506,
+    "fusion_mae_m": 1.7122614923150286,
+    "fusion_origins": 5244
+  },
+  "status": "submitted_awaiting_result",
+  "folder": "C:\\Users\\asus\\Documents\\articles\\jstars-aquiferguard-upload"
+}

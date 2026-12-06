@@ -1,6 +1,14 @@
 {
-  "remediation": "ADVEI transfer: IJGGC host; replace misplaced facies rewrite",
-  "host": "International Journal of Greenhouse Gas Control",
+  "reject_journal": "Energy",
+  "reject_id": "EGY-D-26-28952",
+  "reason": "topic too narrowly focused on short-term forecasting; needs broader interdisciplinary framing",
+  "host": "Applied Energy",
+  "remediation": [
+    "Broaden to energy-systems + balancing + weather info boundary",
+    "Keep measured ENTSOG MAPE/margin numbers",
+    "Affiliation Petro Pala Toos",
+    "Six figures"
+  ],
   "figs": [
     "f1.png",
     "f2.png",
@@ -9,5 +17,6 @@
     "f5.png",
     "f6.png"
   ],
-  "ms": "CO2-Conformal-REALDATA-manuscript.docx"
+  "ms": "22-gas-apen-REALDATA-manuscript.docx",
+  "fully_registered": false
 }

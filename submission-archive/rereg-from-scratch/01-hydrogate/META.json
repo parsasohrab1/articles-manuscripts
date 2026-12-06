@@ -71,7 +71,12 @@
   ],
   "portal_status": "in_progress_file_upload",
   "portal_submission_id": "1d2b9b3f-09b7-4cb0-9034-91421b5a6695",
-  "portal_url": "https://submit.editorialmanager.com/HYDROL/1d2b9b3f-09b7-4cb0-9034-91421b5a6695/steps/submission-files-upload",
+  "portal_url": "https://submit.editorialmanager.com/HYDROL/f380c183-250f-420b-88aa-e666d2782f6b/confirmation",
+  "portal_status": "SUBMITTED",
+  "submitted_utc": "2026-12-05T14:07:24.926Z",
+  "submitted_local": "2026-12-05T17:37",
+  "ms_id": "HYDROL90703",
+  "em_status": "Submitted to Journal",
   "article_type": "Research paper",
   "reject_remediation": "MDPI desk: discipline+novelty+significance — remapped in REALDATA MS + cover letter",
   "upload_pack": [

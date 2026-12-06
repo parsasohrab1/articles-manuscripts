@@ -1,0 +1,29 @@
+{
+  "journal": "Applied Soft Computing",
+  "portal": "https://www.editorialmanager.com/asoc/",
+  "title": "Scaffold-disjoint conformal intervals for binding affinity on 15,126 ligands of COX-2 and EGFR",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Parsa International Group, Istanbul, Turkey",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "status": "submitted_awaiting_result",
+  "manuscript_id": "ASOC-D-26-22354",
+  "note": "User reported submitted. Confirmation email ASOC-D-26-22354 names the AquiferGuard title, not this scaffold-disjoint pack.",
+  "files": [
+    "Applied_Soft_Computing_Revised_Manuscript.docx",
+    "Applied_Soft_Computing_Title_Page.docx",
+    "Applied_Soft_Computing_Cover_Letter.docx",
+    "Applied_Soft_Computing_Highlights.docx",
+    "Applied_Soft_Computing_Keywords.docx"
+  ],
+  "qc_fixes": [
+    "affiliation reconciled to Parsa International Group (health/drug-discovery domain)",
+    "removed AUTHOR CHECK / checklist placeholders",
+    "unified title across all five files",
+    "filled methods: quantile index, Mondrian bins, RF/software, seed SEM definition",
+    "cover letter: removed bracket placeholder; updated date; reviewer willingness YES",
+    "keywords aligned with manuscript",
+    "added ChEMBL/Bemis-Murcko/ECFP references"
+  ],
+  "user_submits": true,
+  "agent_does_not_portal_submit_this_pack": true
+}

@@ -1,6 +1,6 @@
 {
   "id": "hydroguard",
-  "status": "reject_remediated_ready_for_portal",
+  "status": "submitted_awaiting_result",
   "host_journal": "Measurement",
   "portal": "https://www.editorialmanager.com/meas/",
   "manuscript": "HydroGuard-Measurement-REALDATA-manuscript.docx",

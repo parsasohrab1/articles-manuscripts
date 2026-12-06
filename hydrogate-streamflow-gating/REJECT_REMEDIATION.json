@@ -1,13 +1,22 @@
 {
-  "remediation": "Remediate ADWR applied-vs-fundamental: JoH negative-result host; never AWR",
-  "host": "Journal of Hydrology",
-  "figs": [
-    "fig01_wins.png",
-    "fig02_n.png",
-    "fig03_y.png",
-    "fig04_h.png",
-    "fig05_omit.png",
-    "fig06_neg.png"
+  "reject_journal": "Advances in Water Resources",
+  "reject_id": "ADWR-D-26-02170",
+  "reason": "applied work does not fit fundamental journal scope",
+  "host": "Journal of Hydrologic Engineering (ASCE)",
+  "remediation": [
+    "Frame as hydrologic engineering reporting, not fundamental theory",
+    "Keep measured gauge/flow-state tables",
+    "Six figures from ADWR measured numbers",
+    "Affiliation Petro Pala Toos"
   ],
-  "ms": "HydroGate-Negative-REALDATA-manuscript.docx"
+  "figs": [
+    "f1.png",
+    "f2.png",
+    "f3.png",
+    "f4.png",
+    "f5.png",
+    "f6.png"
+  ],
+  "ms": "20-adwr-jhe-REALDATA-manuscript.docx",
+  "fully_registered": false
 }
