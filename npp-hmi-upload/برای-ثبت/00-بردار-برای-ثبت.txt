@@ -1,15 +1,10 @@
 وضعیت: در دست ثبت توسط کاربر — خارج از صف آماده‌برداشت خودکار
 
-NPP-HMI — تکمیل انتقال Nuclear Engineering and Technology
-شماره: ADVEI-D-26-14006
-وضعیت ایمیل:
-- ۷ دسامبر: Sent Back to Author / Complete Your Submission
-- ۸ دسامبر: PDF ساخته شده و منتظر Approve نویسنده است
-
+NPP-HMI — Nuclear Engineering and Technology
+شماره مبدأ: ADVEI-D-26-14006
+شناسه پورتال: NETJOURNAL-D-26-02604
 پورتال: https://www.editorialmanager.com/netjournal/
-قبل از Approve: فایل‌های قدیمی را با این پک عوض کن، PDF را دوباره Build کن، بعد Approve.
-اگر PDF فعلی همان محتوای کوتاه/ناقص است، Approve نکن تا جایگزین شود.
-ارسال موازی به RESS نساز.
+ارسال موازی به RESS نساز؛ پک ثبت دوباره در صف خودکار نگذار.
 
 محدودیت‌های صریح در متن:
 - ۳۱۶ اجرای شبیه‌سازی NPPAD (نه دادهٔ واقعی نیروگاه)
