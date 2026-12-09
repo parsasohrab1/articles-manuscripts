@@ -428,32 +428,26 @@ def main():
     )
 
     cover = new_doc()
-    add_p(cover, "Cover letter — Nuclear Engineering and Technology (reference copy)", bold=True, size=15)
+    add_p(cover, "Cover letter", bold=True, size=15)
     add_p(cover, "To the Editors, Nuclear Engineering and Technology")
     add_p(cover, f"From: {AUTHOR}, {AFFIL}")
     add_p(cover, f"Email: {EMAIL}")
     add_p(cover, f"Title: {title}")
     add_p(cover, "Prior / transfer ID: ADVEI-D-26-14006")
-    add_p(cover, "Portal manuscript number: NETJOURNAL-D-26-02604")
+    add_p(cover, "Manuscript number: NETJOURNAL-D-26-02604")
     add_p(
         cover,
-        "This pack is the author’s reference copy for the Nuclear Engineering and Technology transfer of "
-        "ADVEI-D-26-14006 (now NETJOURNAL-D-26-02604). AEI rejected the earlier submission for limited "
-        "simulator scope, lack of plant and operator evaluation, and a non-safety-class display. "
-        "This manuscript keeps those limits explicit, reports the closed-set timing and the open-set "
-        "negative result from outputs/results.json, and does not claim a deployable HMI.",
+        "Please find the manuscript and supporting files for the Nuclear Engineering and Technology "
+        "transfer of ADVEI-D-26-14006 (NETJOURNAL-D-26-02604). Advanced Engineering Informatics rejected "
+        "the earlier submission for limited simulator scope, lack of plant and operator evaluation, and a "
+        "non-safety-class display. This manuscript keeps those limits explicit, reports the closed-set "
+        "timing and the open-set negative result from the repository evidence, and does not claim a "
+        "deployable HMI.",
     )
     add_p(
         cover,
-        "Portal status: in submission by the author under NETJOURNAL-D-26-02604 "
-        "(https://www.editorialmanager.com/netjournal/). "
-        "Do not open a parallel new submission elsewhere for the same study. "
-        "If Editorial Manager still shows “Submissions Waiting for Author's Approval” or "
-        "“Sent Back to Author”, replace outdated files with this pack, rebuild the PDF, then Approve; "
-        "if the manuscript is already under “Submissions Being Processed”, treat this folder as archive "
-        "only and do not Approve an older PDF.",
+        "Enclosed: NPP-HMI-NET-manuscript.docx, abstract, highlights, keywords, declaration, and figures.",
     )
-    add_p(cover, "Files: NPP-HMI-NET-manuscript.docx, abstract, highlights, keywords, declaration, cover letter, figures/.")
     add_p(cover, f"Sincerely,\n{AUTHOR}\n{AFFIL}\n{EMAIL}")
     save(cover, dest / "cover-letter.docx")
 
