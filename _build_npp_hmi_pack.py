@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import json
 import shutil
+import zipfile
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 from docx import Document
@@ -427,6 +429,54 @@ def main():
         ],
     )
 
+    # Word count for title page (main manuscript body).
+    ms_path = dest / "NPP-HMI-NET-manuscript.docx"
+    with zipfile.ZipFile(ms_path) as z:
+        _root = ET.fromstring(z.read("word/document.xml"))
+    word_count = len(
+        " ".join(
+            t.text
+            for t in _root.iter("{http://schemas.openxmlformats.org/wordprocessingml/2006/main}t")
+            if t.text
+        ).split()
+    )
+    keywords_line = (
+        "nuclear power plant; accident diagnosis; conformal prediction; human–machine interface; "
+        "open-set recognition; NPPAD"
+    )
+    title_page = new_doc()
+    add_p(title_page, "Title page", bold=True, center=True, size=14)
+    add_p(title_page, "Nuclear Engineering and Technology", center=True, size=11)
+    add_p(title_page, title, bold=True, center=True, size=13)
+    add_p(title_page, AUTHOR, bold=True, center=True, size=12)
+    add_p(title_page, AFFIL, center=True, size=11)
+    add_p(title_page, f"Corresponding author: {AUTHOR}", center=True, size=11)
+    add_p(title_page, f"E-mail: {EMAIL}", center=True, size=11)
+    add_p(title_page, "Manuscript identifiers", bold=True, size=12)
+    add_p(title_page, "Manuscript number: NETJOURNAL-D-26-02604")
+    add_p(title_page, "Prior / transfer ID: ADVEI-D-26-14006")
+    add_p(title_page, "Keywords", bold=True, size=12)
+    add_p(title_page, keywords_line)
+    add_p(title_page, "Word count", bold=True, size=12)
+    add_p(
+        title_page,
+        f"Main text (manuscript body, including abstract and section headings): {word_count} words.",
+    )
+    add_p(title_page, "Declarations (title-page summary)", bold=True, size=12)
+    add_p(title_page, "Funding: None.")
+    add_p(
+        title_page,
+        f"Competing interests: {AUTHOR} is founder/CEO of Petro Pala Toos. This study audits public "
+        "simulator data and does not evaluate a commercial product or a safety-class display.",
+    )
+    add_p(title_page, f"Author contributions: {AUTHOR} is the sole author.")
+    add_p(
+        title_page,
+        "Data availability: NPPAD public simulator data; analysis outputs in the companion repository "
+        "(outputs/results.json).",
+    )
+    save(title_page, dest / "title-page.docx")
+
     cover = new_doc()
     add_p(cover, "Cover letter", bold=True, size=15)
     add_p(cover, "To the Editors, Nuclear Engineering and Technology")
@@ -446,7 +496,8 @@ def main():
     )
     add_p(
         cover,
-        "Enclosed: NPP-HMI-NET-manuscript.docx, abstract, highlights, keywords, declaration, and figures.",
+        "Enclosed: title page, NPP-HMI-NET-manuscript.docx, abstract, highlights, keywords, "
+        "declaration, and figures.",
     )
     add_p(cover, f"Sincerely,\n{AUTHOR}\n{AFFIL}\n{EMAIL}")
     save(cover, dest / "cover-letter.docx")
@@ -501,6 +552,7 @@ def main():
                 "- نتیجهٔ open-set منفی است (singleton غلط ≈ ۰٫۶۸)",
                 "",
                 "فایل‌ها:",
+                "title-page.docx",
                 "NPP-HMI-NET-manuscript.docx",
                 "cover-letter.docx abstract.docx highlights.docx keywords.docx declaration.docx",
                 "figures/",
@@ -524,6 +576,7 @@ def main():
         "affiliation": AFFIL,
         "email": EMAIL,
         "ms": "NPP-HMI-NET-manuscript.docx",
+        "title_page": "title-page.docx",
         "n_runs": d["n_runs"],
         "operator_study": False,
         "plant_data": False,
@@ -552,20 +605,7 @@ def main():
 
     # Do not append stale ready/Approve pickup blocks to the shared address index.
     # Canonical in-submission index is owned by _fix_packs_final.write_clean_index().
-
-    import zipfile
-    import xml.etree.ElementTree as ET
-
-    with zipfile.ZipFile(dest / "NPP-HMI-NET-manuscript.docx") as z:
-        root = ET.fromstring(z.read("word/document.xml"))
-    words = len(
-        " ".join(
-            t.text
-            for t in root.iter("{http://schemas.openxmlformats.org/wordprocessingml/2006/main}t")
-            if t.text
-        ).split()
-    )
-    print(words, dest)
+    print(word_count, dest)
 
 
 if __name__ == "__main__":

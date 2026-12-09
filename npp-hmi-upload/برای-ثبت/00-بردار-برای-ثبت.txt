@@ -15,6 +15,7 @@ NPP-HMI — Nuclear Engineering and Technology
 - نتیجهٔ open-set منفی است (singleton غلط ≈ ۰٫۶۸)
 
 فایل‌ها:
+title-page.docx
 NPP-HMI-NET-manuscript.docx
 cover-letter.docx abstract.docx highlights.docx keywords.docx declaration.docx
 figures/
