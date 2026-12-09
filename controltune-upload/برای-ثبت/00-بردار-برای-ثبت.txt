@@ -1,28 +1,11 @@
-وضعیت: در دست ثبت توسط کاربر — خارج از صف آماده‌برداشت خودکار
+وضعیت ۹ دسامبر ۲۰۲۶: ژورنال اشتباه JGGC-D-26-01308 — Withdraw سپس ثبت در Journal of Process Control
 
 ControlTune — برای ثبت
-رد قبلی: ADVEI-D-26-14089 (Advanced Engineering Informatics، ۱ دسامبر ۲۰۲۶)
-دلیل رد: موضوع داخل اسکوپ بود ولی نوآوری اینفورماتیک کافی نداشت.
-کار انجام‌شده: دست‌نوشته از کد و outputs/results.json ریپوی articles-ControlTune بازنویسی شد.
-۱۸ حلقه، جدول حلقه‌به‌حلقه، هزینه، شبکه بهره، و محدودیت شبیه‌سازی خطی داخل متن است.
+رد قبلی: ADVEI-D-26-14089 (Advanced Engineering Informatics)
+مقصد درست: Journal of Process Control — https://www.editorialmanager.com/jprocont/
+شناسه اشتباه: JGGC-D-26-01308 در International Journal of Greenhouse Gas Control — ادامه ندهید؛ Withdraw کنید.
 
-ژورنال مقصد: Journal of Process Control
-پورتال: https://www.editorialmanager.com/jprocont/
-نوع مقاله: Research paper
+اصلاح علمی ۹ دسامبر داخل دست‌نوشته اعمال شد (تعریف Uncertainty-Aware، مقایسه با تنظیم نامی و نصف‌بهره، شرح هفت حلقه، حساسیت، محدودیت داده عمومی). قانون SIMC عدد جدید ندارد.
 
-قبل از Approve این‌ها را در پورتال AEI چک کن:
-- ADVEI-D-26-14089 باید Rejected / بسته باشد.
-- اگر پیش‌نویس انتقال ناتمام به ژورنال دیگری باز است، همان را تمام نکن و این پک را به JPC ببر.
-
-فایل‌ها در همین پوشه:
-ControlTune-JPC-manuscript.docx
-cover-letter.docx
-abstract.docx
-highlights.docx
-keywords.docx
-declaration.docx
-figures/
-
-نویسنده: Mohammad Parsa Sohrabi
-وابستگی: Petro Pala Toos, Tehran, Iran
-ایمیل: oil.ms.sohrabi@gmail.com
+پوشه: controltune-upload\برای-ثبت
+نویسنده: Mohammad Parsa Sohrabi · Petro Pala Toos, Tehran, Iran · oil.ms.sohrabi@gmail.com

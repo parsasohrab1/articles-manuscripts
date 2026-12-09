@@ -1,21 +1,13 @@
-وضعیت: در دست ثبت توسط کاربر — خارج از صف آماده‌برداشت خودکار
+وضعیت ۹ دسامبر ۲۰۲۶: ثبت شد — JMADE-D-26-08860 — پرداخت Gold OA نکنید
 
-IPIND — تکمیل انتقال Materials & Design
-شماره: ADVEI-D-26-14005
-رد قبلی AEI: تناقض چکیده (نانوکری‌یر) با متن (کالیبراسیون بالینی)
-اصلاح: عنوان، چکیده، کلیدواژه، متن، نامه و اعلامیه همه فقط نانوکری‌یر هستند.
-وابستگی: Parsa International Group, Istanbul, Turkey
+IPIND — Materials & Design
+شماره جدید: JMADE-D-26-08860
+شماره قبلی انتقال: ADVEI-D-26-14005
+پورتال: https://www.editorialmanager.com/JMADE/
 
-پورتال: https://www.editorialmanager.com/JMADE
-پوشه: Submissions Sent Back to Author → Edit submission
-مهلت انتقال (ایمیل ۷ دسامبر): حدود ۷ مارس ۲۰۲۷
-ارسال جدید موازی نساز؛ همین انتقال را کامل کن.
+هشدار: Materials & Design فقط Gold OA است (APC حدود ۳۷۵۰ دلار بدون مالیات). پرداخت نکنید مگر صریحاً بخواهید.
+اگر مسیر بدون APC می‌خواهید: قبل از پرداخت از JMADE Withdraw کنید و در International Journal of Pharmaceutics فقط Subscription ثبت کنید.
+نامه این پوشه هنوز خطاب به Materials & Design است و برای IJP باید عوض شود.
 
-فایل‌ها در همین پوشه:
-IPIND-JMADE-manuscript.docx
-cover-letter.docx  abstract.docx  highlights.docx  keywords.docx  declaration.docx
-ipind-graphical-abstract.png
-figures/
-
-نویسنده: Mohammad Parsa Sohrabi
-ایمیل: oil.ms.sohrabi@gmail.com
+پک علمی این پوشه فقط مرجع است — ارسال دوم به JMADE نسازید.
+نویسنده: Mohammad Parsa Sohrabi · Parsa International Group, Istanbul, Turkey · oil.ms.sohrabi@gmail.com

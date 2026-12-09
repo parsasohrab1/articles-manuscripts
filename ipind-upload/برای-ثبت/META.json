@@ -1,7 +1,7 @@
 {
   "id": "ipind",
   "manuscript_id": "ADVEI-D-26-14005",
-  "action": "complete_open_transfer",
+  "action": "registered_do_not_pay_oa_optional_ijpharm",
   "host": "Materials & Design",
   "portal": "https://www.editorialmanager.com/JMADE",
   "author": "Mohammad Parsa Sohrabi",
@@ -9,7 +9,9 @@
   "email": "oil.ms.sohrabi@gmail.com",
   "ms": "IPIND-JMADE-manuscript.docx",
   "consistency_fix": "nanocarrier-only; no clinical calibration body",
-  "status": "in_submission_by_user",
+  "portal_id": "JMADE-D-26-08860",
+  "status": "registered",
   "pickup_queue": false,
-  "note_fa": "در دست ثبت توسط کاربر — خارج از صف آماده‌برداشت"
+  "next_task_fa": "پرداخت Gold OA / APC نکنید. اگر IJP Subscription می‌خواهید قبل از پرداخت از JMADE Withdraw کنید.",
+  "note_fa": "ثبت شد ۹ دسامبر ۲۰۲۶ — JMADE-D-26-08860. Materials & Design فقط Gold OA است (~۳۷۵۰ دلار). ارسال دوم نسازید."
 }

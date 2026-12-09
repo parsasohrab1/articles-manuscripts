@@ -1,4 +1,4 @@
-وضعیت: در دست ثبت توسط کاربر — خارج از صف آماده‌برداشت خودکار
+وضعیت ۹ دسامبر ۲۰۲۶: هنوز Confirming Measurement نیست — باید ثبت شود (با MEAS-D-26-26460 قاطی نشود)
 
 UAVGuard — برای ثبت
 رد قبلی: ADVEI-D-26-14095 (Advanced Engineering Informatics، ۱ دسامبر ۲۰۲۶)

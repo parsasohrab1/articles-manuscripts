@@ -9,7 +9,7 @@
   "ms": "ControlTune-JPC-manuscript.docx",
   "intended_host": "Journal of Process Control",
   "portal_id_wrong_journal": "JGGC-D-26-01308",
-  "status": "in_submission_by_user",
+  "status": "wrong_journal_needs_withdraw_then_jpc",
   "pickup_queue": false,
-  "note_fa": "در دست ثبت توسط کاربر — خارج از صف آماده‌برداشت"
+  "note_fa": "JGGC-D-26-01308 ژورنال اشتباه است — Withdraw در jggc سپس ثبت در jprocont. اصلاح علمی ۹ دسامبر در دست‌نوشته اعمال شده. صف خودکار باز نشود."
 }
