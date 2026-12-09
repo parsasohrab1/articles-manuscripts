@@ -1061,7 +1061,7 @@ def build_grid():
         f"Overall coverage sits at the target for all three classifiers. The perceptron has the highest point "
         f"accuracy ({ns['mlp']['accuracy']:.3f}) and the lowest referral ({ns['mlp']['referred']:.3f}). "
         f"Logistic regression refers {ns['logistic']['referred']:.3f} of points to reach a similar coverage. "
-        f"Unsafe automation stays near {ns['gb']['unstable_called_stable']:.3f} even for the strongest classifier. "
+        f"Unsafe automation stays near {ns['mlp']['unstable_called_stable']:.3f} even for the strongest classifier. "
         "Exchangeability is the setting in which the class-wise rule does what it is constructed to do.",
     )
     add_fig(doc, figs[1], "Figure 2. Class-wise coverage without a designed shift.")
@@ -1129,7 +1129,7 @@ def build_grid():
     add_fig(doc, figs[2], "Figure 3. Stable-class coverage under a reaction-time tilt with β = 2.")
     add_fig(doc, figs[3], "Figure 4. Stable-class coverage under a price-elasticity tilt with β = 2.")
     add_fig(doc, figs[4], "Figure 5. Referral rate when class-wise weighting is applied.")
-    add_fig(doc, figs[6], "Figure 7. Stable-class coverage across classifiers and rules.")
+    add_fig(doc, figs[6], "Figure 6. Stable-class coverage across classifiers and rules.")
 
     add_h(doc, "3.3 Disjoint reaction-time range", level=2)
     d = data["disjoint"]
@@ -1144,7 +1144,7 @@ def build_grid():
         "should show when the test margin lies outside the calibration range, and it is a different outcome "
         "from a pooled accuracy number on a random split.",
     )
-    add_fig(doc, figs[5], "Figure 6. Disjoint-range behaviour of the weighted class-wise rule: full referral.")
+    add_fig(doc, figs[5], "Figure 7. Disjoint-range behaviour of the weighted class-wise rule: full referral.")
 
     add_h(doc, "4. Discussion")
     add_p(
@@ -1511,7 +1511,7 @@ def build_co2():
     add_h(doc, "5. Conclusions")
     add_p(
         doc,
-        f"In CO2StoP, {aud['within_10pct']:.0%} of audited capacities match the volumetric product of their stored "
+        f"In CO2StoP, {aud['within_10pct']:.1%} of audited capacities match the volumetric product of their stored "
         f"inputs within 10 percent, and the median ratio is {aud['median_ratio']:.2f}. "
         f"Ridge conformal intervals cover {ridge['coverage']:.0%} of randomly held-out units at a width of "
         f"{ridge['width']:.1f} decades. Leave-one-country-out coverage falls to "

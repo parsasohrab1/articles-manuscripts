@@ -45,15 +45,19 @@ def remake_npp_figures():
     fig.savefig(parent_figs / "fig1_timing.png")
     plt.close(fig)
 
-    xs = [20, 60, 90, 120, 180, 300, 600]
-    ys = [cs[str(x)]["singleton_correct"][0] for x in xs]
+    xs = [60, 120, 600]
+    ys = [
+        first["share_resolved_by_60s"],
+        first["share_resolved_by_120s"],
+        1.0 - first["share_never_resolved_by_600s"],
+    ]
     fig, ax = plt.subplots(figsize=(7.2, 4.2), dpi=160)
     ax.plot(xs, ys, "o-", color="#1f4e79")
     ax.axvline(120, color="crimson", ls="--", lw=0.9, label="120 s")
     ax.set_xlabel("Time (s)")
-    ax.set_ylabel("Correct-singleton share")
+    ax.set_ylabel("Share of runs resolved by time")
     ax.set_title(
-        f"Correct singleton by time (by 120 s: {first['share_resolved_by_120s']:.3f}; "
+        f"Cumulative correct singleton (by 120 s: {first['share_resolved_by_120s']:.3f}; "
         f"never by 600 s: {first['share_never_resolved_by_600s']:.3f})"
     )
     ax.legend(frameon=False)
