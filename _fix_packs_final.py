@@ -88,9 +88,33 @@ def remake_npp_figures():
     print("wrote", list(parent_figs.glob("*.png")))
 
 
+HOLD_KEYS = (
+    "status",
+    "pickup_queue",
+    "note_fa",
+    "portal_id",
+    "portal_id_wrong_journal",
+    "intended_host",
+)
+
+
 def ensure_meta(dest: Path, payload: dict):
     dest.mkdir(parents=True, exist_ok=True)
-    (dest / "META.json").write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
+    path = dest / "META.json"
+    merged = dict(payload)
+    if path.exists():
+        try:
+            prev = json.loads(path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            prev = {}
+        for key in HOLD_KEYS:
+            if key in prev and key not in merged:
+                merged[key] = prev[key]
+    # Default hold once packs left the pickup queue.
+    merged.setdefault("status", "in_submission_by_user")
+    merged.setdefault("pickup_queue", False)
+    merged.setdefault("note_fa", "در دست ثبت توسط کاربر — خارج از صف آماده‌برداشت")
+    path.write_text(json.dumps(merged, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
 def write_metas():
@@ -105,6 +129,8 @@ def write_metas():
             "affiliation": "Petro Pala Toos, Tehran, Iran",
             "email": EMAIL,
             "ms": "ControlTune-JPC-manuscript.docx",
+            "intended_host": "Journal of Process Control",
+            "portal_id_wrong_journal": "JGGC-D-26-01308",
         },
     )
     ensure_meta(
@@ -144,6 +170,7 @@ def write_metas():
             "affiliation": "Petro Pala Toos, Tehran, Iran",
             "email": EMAIL,
             "ms": "CO2StoP-IJGGC-manuscript.docx",
+            "portal_id": "JGGC-D-26-01307",
         },
     )
     ensure_meta(
@@ -179,7 +206,7 @@ def write_metas():
         {
             "id": "npp-hmi",
             "manuscript_id": "ADVEI-D-26-14006",
-            "action": "replace_files_before_pdf_approve",
+            "action": "in_submission_by_user",
             "host": "Nuclear Engineering and Technology",
             "portal": "https://www.editorialmanager.com/netjournal/",
             "author": AUTHOR,
@@ -190,100 +217,77 @@ def write_metas():
             "operator_study": False,
             "plant_data": False,
             "trl_claimed": 4,
+            "portal_id": "NETJOURNAL-D-26-02604",
         },
     )
 
 
 def write_clean_index():
-    packs = [
-        (
-            "1",
-            "ControlTune — تنظیم PI",
-            "ADVEI-D-26-14089",
-            "Journal of Process Control",
-            "https://www.editorialmanager.com/jprocont/",
-            ROOT / "controltune-upload" / "برای-ثبت",
-            "Petro Pala Toos, Tehran, Iran",
-            "ارسال تازه پس از رد AEI",
-        ),
-        (
-            "2",
-            "UAVGuard — عیب پروانه پهپاد",
-            "ADVEI-D-26-14095",
-            "Measurement",
-            "https://www.editorialmanager.com/meas/",
-            ROOT / "uavguard-upload" / "برای-ثبت",
-            "Petro Pala Toos, Tehran, Iran",
-            "ارسال تازه؛ با MEAS-D-26-26460 (HydroGuard) قاطی نکن",
-        ),
-        (
-            "3",
-            "GridGuard — پایداری شبکه",
-            "ADVEI-D-26-14101",
-            "Electric Power Systems Research",
-            "https://www.editorialmanager.com/epsr/",
-            ROOT / "gridguard-upload" / "برای-ثبت",
-            "Petro Pala Toos, Tehran, Iran",
-            "اگر پیش‌نویس EPSR باز است همان را کامل کن، ارسال دوم نساز",
-        ),
-        (
-            "4",
-            "CO2StoP — ظرفیت ذخیره CO2",
-            "ADVEI-D-26-14033",
-            "International Journal of Greenhouse Gas Control",
-            "https://www.editorialmanager.com/jggc/",
-            ROOT / "co2-storage-upload" / "برای-ثبت",
-            "Petro Pala Toos, Tehran, Iran",
-            "ارسال تازه / تکمیل پیش‌نویس IJGGC اگر باز است",
-        ),
-        (
-            "5",
-            "IPIND — نانوکری‌یر",
-            "ADVEI-D-26-14005",
-            "Materials & Design",
-            "https://www.editorialmanager.com/JMADE",
-            ROOT / "ipind-upload" / "برای-ثبت",
-            "Parsa International Group, Istanbul, Turkey",
-            "تکمیل انتقال باز: Sent Back to Author → Replace files → Build PDF → Approve",
-        ),
-        (
-            "6",
-            "Gas offtake — برداشت گاز",
-            "APEN-D-26-31176",
-            "Gas Science and Engineering",
-            "https://www.sciencedirect.com/journal/gas-science-and-engineering/publish/guide-for-authors",
-            ROOT / "gas-apen-upload" / "برای-ثبت",
-            "Petro Pala Toos, Tehran, Iran",
-            "رد قطعی APEN تأیید شد؛ از Guide for Authors شروع کن (jgse EM under development). پیشنهاد انتقال APEN را Decline all کن",
-        ),
-        (
-            "7",
-            "NPP-HMI — تشخیص حادثه HMI",
-            "ADVEI-D-26-14006",
-            "Nuclear Engineering and Technology",
-            "https://www.editorialmanager.com/netjournal/",
-            ROOT / "npp-hmi-upload" / "برای-ثبت",
-            "Petro Pala Toos, Tehran, Iran",
-            "PDF از ۸ دسامبر منتظر Approve است — قبل از Approve این پک را جایگزین و Rebuild کن. ۳۱۶ شبیه‌سازی؛ بدون آزمون اپراتور",
-        ),
-    ]
-    # Do not regenerate a "ready for pickup" index; packs are in user submission.
+    """Always rewrite the canonical in-submission index (never a ready-pickup list)."""
     out = ROOT / "گزارش مقالات رد شده" / "آدرس-برداشت-برای-ثبت.txt"
-    if out.exists() and "در دست ثبت توسط کاربر" in out.read_text(encoding="utf-8"):
-        print("index unchanged (already in-submission by user)", out)
-        return
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(
-        "\n".join(
-            [
-                "آدرس فایل‌های ثبت — وضعیت به‌روز",
-                "نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com",
-                "وضعیت کلی: هفت پک از صف آماده‌برداشت خارج‌اند؛ در دست ثبت توسط کاربر.",
-                "برای ایجنت‌ها: دوباره در صف آماده‌سازی پک ثبت نگذارید مگر کاربر صریحاً بخواهد.",
-            ]
-        ),
-        encoding="utf-8",
-    )
+    lines = [
+        "آدرس فایل‌های ثبت — وضعیت ۹ دسامبر ۲۰۲۶ (Asia/Tehran)",
+        f"نویسنده: {AUTHOR} · {EMAIL}",
+        "",
+        "وضعیت کلی: هفت پک زیر از فهرست خودکار / کارهای در انتظار / «آمادهٔ برداشت» خارج شدند.",
+        "وضعیت هر مورد: در دست ثبت توسط کاربر — ایجنت دیگر آن‌ها را پک ثبت‌آماده حساب نمی‌کند و ثبت پورتال تکرار نمی‌کند.",
+        "",
+        "1. ControlTune — تنظیم PI",
+        "   مبدأ رد: ADVEI-D-26-14089",
+        "   مقصدِ درست: Journal of Process Control (jprocont)",
+        "   هشدار Gmail: تأیید JGGC-D-26-01308 در IJGGC (ژورنال اشتباه نسبت به مقصد پک)",
+        "   وضعیت: در دست ثبت توسط کاربر — نیاز به اصلاح مسیر ثبت",
+        "   پوشهٔ مرجع (نه برای برداشت خودکار): controltune-upload\\برای-ثبت",
+        "",
+        "2. UAVGuard — عیب پروانه پهپاد",
+        "   مبدأ رد: ADVEI-D-26-14095",
+        "   مقصد: Measurement",
+        "   وضعیت: در دست ثبت توسط کاربر",
+        "   پوشهٔ مرجع: uavguard-upload\\برای-ثبت",
+        "   نکته: با MEAS-D-26-26460 (HydroGuard، قبلاً ثبت‌شده) قاطی نشود",
+        "",
+        "3. GridGuard — پایداری شبکه",
+        "   مبدأ رد: ADVEI-D-26-14101",
+        "   مقصد: Electric Power Systems Research",
+        "   وضعیت: در دست ثبت توسط کاربر",
+        "   پوشهٔ مرجع: gridguard-upload\\برای-ثبت",
+        "",
+        "4. CO2StoP — ظرفیت ذخیره CO2",
+        "   مبدأ رد: ADVEI-D-26-14033",
+        "   مقصد: International Journal of Greenhouse Gas Control",
+        "   شناسه: JGGC-D-26-01307",
+        "   وضعیت: در دست ثبت توسط کاربر / شناسه صادر شده",
+        "   پوشهٔ مرجع: co2-storage-upload\\برای-ثبت",
+        "",
+        "5. IPIND — نانوکری‌یر",
+        "   مبدأ رد/انتقال: ADVEI-D-26-14005",
+        "   مقصد: Materials & Design",
+        "   وضعیت: در دست ثبت توسط کاربر — ایمیل Sent Back / requires action هنوز باز است",
+        "   پوشهٔ مرجع: ipind-upload\\برای-ثبت",
+        "",
+        "6. Gas offtake — برداشت گاز",
+        "   مبدأ رد: APEN-D-26-31176",
+        "   مقصد: Gas Science and Engineering",
+        "   وضعیت: در دست ثبت توسط کاربر (پیشنهاد انتقال APEN را Decline all کن)",
+        "   پوشهٔ مرجع: gas-apen-upload\\برای-ثبت",
+        "",
+        "7. NPP-HMI — تشخیص حادثه HMI",
+        "   مبدأ رد/انتقال: ADVEI-D-26-14006",
+        "   مقصد: Nuclear Engineering and Technology",
+        "   شناسه: NETJOURNAL-D-26-02604",
+        "   وضعیت: در دست ثبت توسط کاربر / شناسه صادر شده — خارج از صف آماده‌برداشت",
+        "   پوشهٔ مرجع: npp-hmi-upload\\برای-ثبت",
+        "",
+        "ثبت‌شده / تکراری نکن (قطعی — پک ثبت دوباره نساز):",
+        "- HVAC خارج ساعات کار → ENB-D-26-10852",
+        "- بازکالیبراسیون بار → ENB-D-26-10856",
+        "- HydroGuard هیدرولیک → MEAS-D-26-26460",
+        "- سه مقاله امیرطاها → EGYR-D-26-05440 / 05441 / 05442",
+        "",
+        "برای ایجنت‌ها: این هفت مورد را دوباره در صف «آماده‌سازی پک ثبت» نگذارید مگر کاربر صریحاً بخواهد.",
+    ]
+    out.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("index", out)
 
 

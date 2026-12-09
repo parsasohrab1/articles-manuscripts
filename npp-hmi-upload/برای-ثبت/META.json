@@ -1,7 +1,7 @@
 {
   "id": "npp-hmi",
   "manuscript_id": "ADVEI-D-26-14006",
-  "action": "replace_files_before_pdf_approve",
+  "action": "in_submission_by_user",
   "host": "Nuclear Engineering and Technology",
   "portal": "https://www.editorialmanager.com/netjournal/",
   "author": "Mohammad Parsa Sohrabi",
@@ -12,8 +12,8 @@
   "operator_study": false,
   "plant_data": false,
   "trl_claimed": 4,
+  "portal_id": "NETJOURNAL-D-26-02604",
   "status": "in_submission_by_user",
   "pickup_queue": false,
-  "note_fa": "در دست ثبت توسط کاربر — خارج از صف آماده‌برداشت",
-  "portal_id": "NETJOURNAL-D-26-02604"
+  "note_fa": "در دست ثبت توسط کاربر — خارج از صف آماده‌برداشت"
 }

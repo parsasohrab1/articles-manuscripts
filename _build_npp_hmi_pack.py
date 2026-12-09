@@ -487,16 +487,13 @@ def main():
     (dest / "00-بردار-برای-ثبت.txt").write_text(
         "\n".join(
             [
-                "NPP-HMI — تکمیل انتقال Nuclear Engineering and Technology",
-                "شماره: ADVEI-D-26-14006",
-                "وضعیت ایمیل:",
-                "- ۷ دسامبر: Sent Back to Author / Complete Your Submission",
-                "- ۸ دسامبر: PDF ساخته شده و منتظر Approve نویسنده است",
+                "وضعیت: در دست ثبت توسط کاربر — خارج از صف آماده‌برداشت خودکار",
                 "",
+                "NPP-HMI — Nuclear Engineering and Technology",
+                "شماره مبدأ: ADVEI-D-26-14006",
+                "شناسه پورتال: NETJOURNAL-D-26-02604",
                 "پورتال: https://www.editorialmanager.com/netjournal/",
-                "قبل از Approve: فایل‌های قدیمی را با این پک عوض کن، PDF را دوباره Build کن، بعد Approve.",
-                "اگر PDF فعلی همان محتوای کوتاه/ناقص است، Approve نکن تا جایگزین شود.",
-                "ارسال موازی به RESS نساز.",
+                "ارسال موازی به RESS نساز؛ پک ثبت دوباره در صف خودکار نگذار.",
                 "",
                 "محدودیت‌های صریح در متن:",
                 "- ۳۱۶ اجرای شبیه‌سازی NPPAD (نه دادهٔ واقعی نیروگاه)",
@@ -516,51 +513,46 @@ def main():
         ),
         encoding="utf-8",
     )
-    (dest / "META.json").write_text(
-        json.dumps(
-            {
-                "manuscript_id": "ADVEI-D-26-14006",
-                "action": "complete_open_transfer_before_pdf_approve",
-                "host": "Nuclear Engineering and Technology",
-                "portal": "https://www.editorialmanager.com/netjournal/",
-                "pdf_waiting_approval_email": "2026-12-08",
-                "author": AUTHOR,
-                "affiliation": AFFIL,
-                "email": EMAIL,
-                "n_runs": d["n_runs"],
-                "operator_study": False,
-                "plant_data": False,
-                "trl_claimed": 4,
-                "pack_dir": str(dest),
-            },
-            indent=2,
-        ),
-        encoding="utf-8",
-    )
+    meta_path = dest / "META.json"
+    meta = {
+        "id": "npp-hmi",
+        "manuscript_id": "ADVEI-D-26-14006",
+        "portal_id": "NETJOURNAL-D-26-02604",
+        "action": "in_submission_by_user",
+        "host": "Nuclear Engineering and Technology",
+        "portal": "https://www.editorialmanager.com/netjournal/",
+        "author": AUTHOR,
+        "affiliation": AFFIL,
+        "email": EMAIL,
+        "ms": "NPP-HMI-NET-manuscript.docx",
+        "n_runs": d["n_runs"],
+        "operator_study": False,
+        "plant_data": False,
+        "trl_claimed": 4,
+        "status": "in_submission_by_user",
+        "pickup_queue": False,
+        "note_fa": "در دست ثبت توسط کاربر — خارج از صف آماده‌برداشت",
+        "pack_dir": str(dest),
+    }
+    if meta_path.exists():
+        try:
+            prev = json.loads(meta_path.read_text(encoding="utf-8"))
+            for key in (
+                "status",
+                "pickup_queue",
+                "note_fa",
+                "portal_id",
+                "portal_id_wrong_journal",
+                "intended_host",
+            ):
+                if key in prev and key not in meta:
+                    meta[key] = prev[key]
+        except json.JSONDecodeError:
+            pass
+    meta_path.write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
-    # update index note
-    index = ROOT / "گزارش مقالات رد شده" / "آدرس-برداشت-برای-ثبت.txt"
-    extra = (
-        f"\n\n--- به‌روزرسانی NPP-HMI ---\n"
-        f"۹. HMI نیروگاه (ADVEI-D-26-14006)\n"
-        f"   انتقال NET باز است؛ PDF از ۸ دسامبر منتظر Approve است.\n"
-        f"   پک به‌روز با محدودیت ۳۱۶ شبیه‌سازی / بدون اپراتور:\n"
-        f"   {dest}\n"
-        f"   پورتال: https://www.editorialmanager.com/netjournal/\n"
-    )
-    if index.exists():
-        text = index.read_text(encoding="utf-8")
-        text = text.replace(
-            "۹. زمان تشخیص حادثه در HMI نیروگاه\n"
-            "   انتقال ADVEI-D-26-14006 به Nuclear Engineering and Technology باز است. ارسال موازی نساز.\n"
-            "   دادهٔ ریپو همان ۳۱۶ اجرای شبیه‌سازی است و آزمون اپراتور ندارد؛ توسعهٔ متن این کمبود را پر نمی‌کند.",
-            "۹. زمان تشخیص حادثه در HMI نیروگاه\n"
-            "   انتقال ADVEI-D-26-14006 به NET باز است؛ PDF منتظر Approve (۸ دسامبر).\n"
-            "   پک به‌روز آماده است — قبل از Approve جایگزین کن (آدرس پایین).",
-        )
-        index.write_text(text + extra, encoding="utf-8")
-    else:
-        index.write_text(extra, encoding="utf-8")
+    # Do not append stale ready/Approve pickup blocks to the shared address index.
+    # Canonical in-submission index is owned by _fix_packs_final.write_clean_index().
 
     import zipfile
     import xml.etree.ElementTree as ET
