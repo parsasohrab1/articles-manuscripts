@@ -278,7 +278,7 @@ def write_clean_index():
         "   شناسه: NETJOURNAL-D-26-02604",
         "   وضعیت: در دست ثبت توسط کاربر / شناسه صادر شده — خارج از صف آماده‌برداشت",
         "   اگر Waiting for Approval یا Sent Back باز است: Replace → Build PDF → Approve؛ اگر Being Processed است Approve روی PDF کهنه نکن",
-        "   Title page جدا: title-page.docx (عنوان، نویسنده، وابستگی، مسئول، کلیدواژه، تعداد کلمات، Funding/COI)",
+        "   Title page جدا: title-page.docx (عنوان، نویسنده، وابستگی، مسئول، کلیدواژه، تعداد کلمات/جدول/شکل مطابق NET، Funding/COI)",
         "   پوشهٔ مرجع: npp-hmi-upload\\برای-ثبت",
         "",
         "ثبت‌شده / تکراری نکن (قطعی — پک ثبت دوباره نساز):",
