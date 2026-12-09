@@ -267,40 +267,23 @@ def write_clean_index():
             "PDF از ۸ دسامبر منتظر Approve است — قبل از Approve این پک را جایگزین و Rebuild کن. ۳۱۶ شبیه‌سازی؛ بدون آزمون اپراتور",
         ),
     ]
-    lines = [
-        "آدرس فایل‌های ثبت — هفت پک آماده (بازبینی نهایی ۹ دسامبر ۲۰۲۶)",
-        "نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com",
-        "ثبت پورتال با کاربر است؛ ایجنت ثبت نمی‌کند.",
-        "مدارک هر پوشه: manuscript + cover-letter + abstract + highlights + keywords + declaration + figures + 00-بردار-برای-ثبت.txt + META.json",
-        "",
-    ]
-    for num, title, reject, host, portal, folder, affil, note in packs:
-        lines += [
-            f"{num}. {title}",
-            f"   رد/انتقال: {reject}",
-            f"   مقصد: {host}",
-            f"   پورتال: {portal}",
-            f"   وابستگی: {affil}",
-            f"   پوشه: {folder}",
-            f"   نکته: {note}",
-            "",
-        ]
-    lines += [
-        "ثبت نکن / تکراری نکن:",
-        "- HVAC خارج ساعات کار → قبلاً ENB-D-26-10852",
-        "- بازکالیبراسیون بار → قبلاً ENB-D-26-10856",
-        "- سه مقاله امیرطاها → EGYR-D-26-05440/05441/05442",
-        "",
-        "بازبینی نهایی این دور:",
-        "- عددها با outputs ریپو برای هفت پک چک شد",
-        "- IPIND: اشاره به کالیبراسیون بالینی فقط به‌صورت نفی اصلاح تناقض AEI است (بدنه نانوکری‌یر است)",
-        "- شکل‌های NPP-HMI بازتولید و داخل پک جاگذاری شد",
-        "- META.json برای هر هفت پک هم‌تراز شد",
-        "- این فهرست یکدست شد",
-    ]
+    # Do not regenerate a "ready for pickup" index; packs are in user submission.
     out = ROOT / "گزارش مقالات رد شده" / "آدرس-برداشت-برای-ثبت.txt"
+    if out.exists() and "در دست ثبت توسط کاربر" in out.read_text(encoding="utf-8"):
+        print("index unchanged (already in-submission by user)", out)
+        return
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text("\n".join(lines), encoding="utf-8")
+    out.write_text(
+        "\n".join(
+            [
+                "آدرس فایل‌های ثبت — وضعیت به‌روز",
+                "نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com",
+                "وضعیت کلی: هفت پک از صف آماده‌برداشت خارج‌اند؛ در دست ثبت توسط کاربر.",
+                "برای ایجنت‌ها: دوباره در صف آماده‌سازی پک ثبت نگذارید مگر کاربر صریحاً بخواهد.",
+            ]
+        ),
+        encoding="utf-8",
+    )
     print("index", out)
 
 

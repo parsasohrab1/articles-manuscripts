@@ -11,5 +11,9 @@
   "n_runs": 316,
   "operator_study": false,
   "plant_data": false,
-  "trl_claimed": 4
+  "trl_claimed": 4,
+  "status": "in_submission_by_user",
+  "pickup_queue": false,
+  "note_fa": "در دست ثبت توسط کاربر — خارج از صف آماده‌برداشت",
+  "portal_id": "NETJOURNAL-D-26-02604"
 }
