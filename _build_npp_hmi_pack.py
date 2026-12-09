@@ -429,16 +429,33 @@ def main():
         ],
     )
 
-    # Word count for title page (main manuscript body).
+    # NET title-page counts: text excluding abstract/keywords/tables/captions/references.
     ms_path = dest / "NPP-HMI-NET-manuscript.docx"
-    with zipfile.ZipFile(ms_path) as z:
-        _root = ET.fromstring(z.read("word/document.xml"))
-    word_count = len(
-        " ".join(
-            t.text
-            for t in _root.iter("{http://schemas.openxmlformats.org/wordprocessingml/2006/main}t")
-            if t.text
-        ).split()
+    ms_doc = Document(ms_path)
+    counting = False
+    counted_bits: list[str] = []
+    for para in ms_doc.paragraphs:
+        text = (para.text or "").strip()
+        if not text:
+            continue
+        if text == "1. Introduction":
+            counting = True
+        if text in ("References", "Data and code"):
+            counting = False
+            if text == "References":
+                break
+            continue
+        if not counting:
+            continue
+        if text.startswith("Table ") or text.startswith("Figure "):
+            continue
+        counted_bits.append(text)
+    word_count = len(" ".join(counted_bits).split())
+    n_tables = len(ms_doc.tables)
+    n_figures = sum(
+        1
+        for para in ms_doc.paragraphs
+        if (para.text or "").strip().startswith("Figure ")
     )
     keywords_line = (
         "nuclear power plant; accident diagnosis; conformal prediction; human–machine interface; "
@@ -457,11 +474,14 @@ def main():
     add_p(title_page, "Prior / transfer ID: ADVEI-D-26-14006")
     add_p(title_page, "Keywords", bold=True, size=12)
     add_p(title_page, keywords_line)
-    add_p(title_page, "Word count", bold=True, size=12)
+    add_p(title_page, "Manuscript counts", bold=True, size=12)
     add_p(
         title_page,
-        f"Main text (manuscript body, including abstract and section headings): {word_count} words.",
+        f"Word count (text only, excluding abstract, keywords, tables, figure/table legends, "
+        f"and references): {word_count}.",
     )
+    add_p(title_page, f"Number of tables: {n_tables}.")
+    add_p(title_page, f"Number of figures: {n_figures}.")
     add_p(title_page, "Declarations (title-page summary)", bold=True, size=12)
     add_p(title_page, "Funding: None.")
     add_p(

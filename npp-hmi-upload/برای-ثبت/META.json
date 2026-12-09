@@ -1,6 +1,7 @@
 {
   "id": "npp-hmi",
   "manuscript_id": "ADVEI-D-26-14006",
+  "portal_id": "NETJOURNAL-D-26-02604",
   "action": "in_submission_by_user",
   "host": "Nuclear Engineering and Technology",
   "portal": "https://www.editorialmanager.com/netjournal/",
@@ -8,12 +9,13 @@
   "affiliation": "Petro Pala Toos, Tehran, Iran",
   "email": "oil.ms.sohrabi@gmail.com",
   "ms": "NPP-HMI-NET-manuscript.docx",
+  "title_page": "title-page.docx",
   "n_runs": 316,
   "operator_study": false,
   "plant_data": false,
   "trl_claimed": 4,
-  "portal_id": "NETJOURNAL-D-26-02604",
   "status": "in_submission_by_user",
   "pickup_queue": false,
-  "note_fa": "در دست ثبت توسط کاربر — خارج از صف آماده‌برداشت"
+  "note_fa": "در دست ثبت توسط کاربر — خارج از صف آماده‌برداشت",
+  "pack_dir": "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\articles-products-dev\\npp-hmi-upload\\برای-ثبت"
 }
