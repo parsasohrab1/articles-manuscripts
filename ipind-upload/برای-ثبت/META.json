@@ -1,0 +1,12 @@
+{
+  "id": "ipind",
+  "manuscript_id": "ADVEI-D-26-14005",
+  "action": "complete_open_transfer",
+  "host": "Materials & Design",
+  "portal": "https://www.editorialmanager.com/JMADE",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Parsa International Group, Istanbul, Turkey",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "ms": "IPIND-JMADE-manuscript.docx",
+  "consistency_fix": "nanocarrier-only; no clinical calibration body"
+}

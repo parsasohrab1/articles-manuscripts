@@ -1,0 +1,25 @@
+NPP-HMI — تکمیل انتقال Nuclear Engineering and Technology
+شماره: ADVEI-D-26-14006
+وضعیت ایمیل:
+- ۷ دسامبر: Sent Back to Author / Complete Your Submission
+- ۸ دسامبر: PDF ساخته شده و منتظر Approve نویسنده است
+
+پورتال: https://www.editorialmanager.com/netjournal/
+قبل از Approve: فایل‌های قدیمی را با این پک عوض کن، PDF را دوباره Build کن، بعد Approve.
+اگر PDF فعلی همان محتوای کوتاه/ناقص است، Approve نکن تا جایگزین شود.
+ارسال موازی به RESS نساز.
+
+محدودیت‌های صریح در متن:
+- ۳۱۶ اجرای شبیه‌سازی NPPAD (نه دادهٔ واقعی نیروگاه)
+- بدون آزمون اپراتور
+- نمایشگر safety-class نیست
+- نتیجهٔ open-set منفی است (singleton غلط ≈ ۰٫۶۸)
+
+فایل‌ها:
+NPP-HMI-NET-manuscript.docx
+cover-letter.docx abstract.docx highlights.docx keywords.docx declaration.docx
+figures/
+
+نویسنده: Mohammad Parsa Sohrabi
+وابستگی: Petro Pala Toos, Tehran, Iran
+ایمیل: oil.ms.sohrabi@gmail.com

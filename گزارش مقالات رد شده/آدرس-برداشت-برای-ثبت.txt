@@ -1,0 +1,72 @@
+آدرس فایل‌های ثبت — هفت پک آماده (بازبینی نهایی ۹ دسامبر ۲۰۲۶)
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+ثبت پورتال با کاربر است؛ ایجنت ثبت نمی‌کند.
+مدارک هر پوشه: manuscript + cover-letter + abstract + highlights + keywords + declaration + figures + 00-بردار-برای-ثبت.txt + META.json
+
+1. ControlTune — تنظیم PI
+   رد/انتقال: ADVEI-D-26-14089
+   مقصد: Journal of Process Control
+   پورتال: https://www.editorialmanager.com/jprocont/
+   وابستگی: Petro Pala Toos, Tehran, Iran
+   پوشه: C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\controltune-upload\برای-ثبت
+   نکته: ارسال تازه پس از رد AEI
+
+2. UAVGuard — عیب پروانه پهپاد
+   رد/انتقال: ADVEI-D-26-14095
+   مقصد: Measurement
+   پورتال: https://www.editorialmanager.com/meas/
+   وابستگی: Petro Pala Toos, Tehran, Iran
+   پوشه: C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\uavguard-upload\برای-ثبت
+   نکته: ارسال تازه؛ با MEAS-D-26-26460 (HydroGuard) قاطی نکن
+
+3. GridGuard — پایداری شبکه
+   رد/انتقال: ADVEI-D-26-14101
+   مقصد: Electric Power Systems Research
+   پورتال: https://www.editorialmanager.com/epsr/
+   وابستگی: Petro Pala Toos, Tehran, Iran
+   پوشه: C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\gridguard-upload\برای-ثبت
+   نکته: اگر پیش‌نویس EPSR باز است همان را کامل کن، ارسال دوم نساز
+
+4. CO2StoP — ظرفیت ذخیره CO2
+   رد/انتقال: ADVEI-D-26-14033
+   مقصد: International Journal of Greenhouse Gas Control
+   پورتال: https://www.editorialmanager.com/jggc/
+   وابستگی: Petro Pala Toos, Tehran, Iran
+   پوشه: C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\co2-storage-upload\برای-ثبت
+   نکته: ارسال تازه / تکمیل پیش‌نویس IJGGC اگر باز است
+
+5. IPIND — نانوکری‌یر
+   رد/انتقال: ADVEI-D-26-14005
+   مقصد: Materials & Design
+   پورتال: https://www.editorialmanager.com/JMADE
+   وابستگی: Parsa International Group, Istanbul, Turkey
+   پوشه: C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\ipind-upload\برای-ثبت
+   نکته: تکمیل انتقال باز: Sent Back to Author → Replace files → Build PDF → Approve
+
+6. Gas offtake — برداشت گاز
+   رد/انتقال: APEN-D-26-31176
+   مقصد: Gas Science and Engineering
+   پورتال: https://www.sciencedirect.com/journal/gas-science-and-engineering/publish/guide-for-authors
+   وابستگی: Petro Pala Toos, Tehran, Iran
+   پوشه: C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\gas-apen-upload\برای-ثبت
+   نکته: رد قطعی APEN تأیید شد؛ از Guide for Authors شروع کن (jgse EM under development). پیشنهاد انتقال APEN را Decline all کن
+
+7. NPP-HMI — تشخیص حادثه HMI
+   رد/انتقال: ADVEI-D-26-14006
+   مقصد: Nuclear Engineering and Technology
+   پورتال: https://www.editorialmanager.com/netjournal/
+   وابستگی: Petro Pala Toos, Tehran, Iran
+   پوشه: C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\npp-hmi-upload\برای-ثبت
+   نکته: PDF از ۸ دسامبر منتظر Approve است — قبل از Approve این پک را جایگزین و Rebuild کن. ۳۱۶ شبیه‌سازی؛ بدون آزمون اپراتور
+
+ثبت نکن / تکراری نکن:
+- HVAC خارج ساعات کار → قبلاً ENB-D-26-10852
+- بازکالیبراسیون بار → قبلاً ENB-D-26-10856
+- سه مقاله امیرطاها → EGYR-D-26-05440/05441/05442
+
+بازبینی نهایی این دور:
+- عددها با outputs ریپو برای هفت پک چک شد
+- IPIND: اشاره به کالیبراسیون بالینی فقط به‌صورت نفی اصلاح تناقض AEI است (بدنه نانوکری‌یر است)
+- شکل‌های NPP-HMI بازتولید و داخل پک جاگذاری شد
+- META.json برای هر هفت پک هم‌تراز شد
+- این فهرست یکدست شد

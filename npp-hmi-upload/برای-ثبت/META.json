@@ -1,0 +1,15 @@
+{
+  "id": "npp-hmi",
+  "manuscript_id": "ADVEI-D-26-14006",
+  "action": "replace_files_before_pdf_approve",
+  "host": "Nuclear Engineering and Technology",
+  "portal": "https://www.editorialmanager.com/netjournal/",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "ms": "NPP-HMI-NET-manuscript.docx",
+  "n_runs": 316,
+  "operator_study": false,
+  "plant_data": false,
+  "trl_claimed": 4
+}

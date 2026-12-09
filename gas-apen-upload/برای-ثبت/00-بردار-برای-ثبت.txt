@@ -1,0 +1,16 @@
+گاز / offtake — برای ثبت
+رد قطعی Applied Energy: APEN-D-26-31176 (۵ دسامبر ۲۰۲۶، غربالگری: کمبود نوآوری/اصالت)
+ایمیل انتقال Elsevier هم آمده؛ این پک برای ثبت تازه در Gas Science and Engineering است.
+وابستگی: Petro Pala Toos, Tehran, Iran
+
+شروع ثبت: https://www.sciencedirect.com/journal/gas-science-and-engineering/publish/guide-for-authors
+Submit Your Paper از همان صفحه. editorialmanager.com/jgse الان under development است؛ از آن استفاده نکن.
+اگر هنوز پیشنهاد انتقال APEN باز است، Decline all بزن تا ارسال موازی ساخته نشود.
+
+فایل‌ها:
+GasOfftake-GSE-manuscript.docx
+cover-letter.docx abstract.docx highlights.docx keywords.docx declaration.docx
+figures/
+
+نویسنده: Mohammad Parsa Sohrabi
+ایمیل: oil.ms.sohrabi@gmail.com
