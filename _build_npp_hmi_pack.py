@@ -440,11 +440,8 @@ def main():
             continue
         if text == "1. Introduction":
             counting = True
-        if text in ("References", "Data and code"):
-            counting = False
-            if text == "References":
-                break
-            continue
+        if text == "References":
+            break
         if not counting:
             continue
         if text.startswith("Table ") or text.startswith("Figure "):

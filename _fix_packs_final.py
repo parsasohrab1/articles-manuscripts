@@ -95,6 +95,8 @@ HOLD_KEYS = (
     "portal_id",
     "portal_id_wrong_journal",
     "intended_host",
+    "title_page",
+    "pack_dir",
 )
 
 
@@ -213,6 +215,8 @@ def write_metas():
             "affiliation": "Petro Pala Toos, Tehran, Iran",
             "email": EMAIL,
             "ms": "NPP-HMI-NET-manuscript.docx",
+            "title_page": "title-page.docx",
+            "pack_dir": str(ROOT / "npp-hmi-upload" / "برای-ثبت"),
             "n_runs": 316,
             "operator_study": False,
             "plant_data": False,
