@@ -428,27 +428,30 @@ def main():
     )
 
     cover = new_doc()
-    add_p(cover, "Cover letter — complete Nuclear Engineering and Technology transfer", bold=True, size=15)
+    add_p(cover, "Cover letter — Nuclear Engineering and Technology (reference copy)", bold=True, size=15)
     add_p(cover, "To the Editors, Nuclear Engineering and Technology")
     add_p(cover, f"From: {AUTHOR}, {AFFIL}")
     add_p(cover, f"Email: {EMAIL}")
     add_p(cover, f"Title: {title}")
     add_p(cover, "Prior / transfer ID: ADVEI-D-26-14006")
+    add_p(cover, "Portal manuscript number: NETJOURNAL-D-26-02604")
     add_p(
         cover,
-        "Please use these replacement files for the open Nuclear Engineering and Technology transfer of "
-        "ADVEI-D-26-14006. AEI rejected the earlier submission for limited simulator scope, lack of plant "
-        "and operator evaluation, and a non-safety-class display. This manuscript keeps those limits "
-        "explicit, reports the closed-set timing and the open-set negative result from outputs/results.json, "
-        "and does not claim a deployable HMI.",
+        "This pack is the author’s reference copy for the Nuclear Engineering and Technology transfer of "
+        "ADVEI-D-26-14006 (now NETJOURNAL-D-26-02604). AEI rejected the earlier submission for limited "
+        "simulator scope, lack of plant and operator evaluation, and a non-safety-class display. "
+        "This manuscript keeps those limits explicit, reports the closed-set timing and the open-set "
+        "negative result from outputs/results.json, and does not claim a deployable HMI.",
     )
     add_p(
         cover,
-        "Portal status as of 8 December 2026: a PDF was already built and is waiting for author’s approval. "
-        "Before Approve: log into https://www.editorialmanager.com/netjournal/ → "
-        "if needed Edit Submission / replace outdated files with this pack → Build PDF again → "
-        "then Approve from “Submissions Waiting for Author's Approval”. "
-        "Do not open a parallel new submission elsewhere for the same study.",
+        "Portal status: in submission by the author under NETJOURNAL-D-26-02604 "
+        "(https://www.editorialmanager.com/netjournal/). "
+        "Do not open a parallel new submission elsewhere for the same study. "
+        "If Editorial Manager still shows “Submissions Waiting for Author's Approval” or "
+        "“Sent Back to Author”, replace outdated files with this pack, rebuild the PDF, then Approve; "
+        "if the manuscript is already under “Submissions Being Processed”, treat this folder as archive "
+        "only and do not Approve an older PDF.",
     )
     add_p(cover, "Files: NPP-HMI-NET-manuscript.docx, abstract, highlights, keywords, declaration, cover letter, figures/.")
     add_p(cover, f"Sincerely,\n{AUTHOR}\n{AFFIL}\n{EMAIL}")
@@ -493,6 +496,8 @@ def main():
                 "شماره مبدأ: ADVEI-D-26-14006",
                 "شناسه پورتال: NETJOURNAL-D-26-02604",
                 "پورتال: https://www.editorialmanager.com/netjournal/",
+                "اگر پوشه Waiting for Approval / Sent Back هنوز باز است: Replace → Build PDF → Approve.",
+                "اگر Submissions Being Processed است: فقط آرشیو مرجع؛ Approve روی PDF کهنه نکن.",
                 "ارسال موازی به RESS نساز؛ پک ثبت دوباره در صف خودکار نگذار.",
                 "",
                 "محدودیت‌های صریح در متن:",

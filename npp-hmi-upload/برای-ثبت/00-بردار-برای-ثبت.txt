@@ -4,6 +4,8 @@ NPP-HMI — Nuclear Engineering and Technology
 شماره مبدأ: ADVEI-D-26-14006
 شناسه پورتال: NETJOURNAL-D-26-02604
 پورتال: https://www.editorialmanager.com/netjournal/
+اگر پوشه Waiting for Approval / Sent Back هنوز باز است: Replace → Build PDF → Approve.
+اگر Submissions Being Processed است: فقط آرشیو مرجع؛ Approve روی PDF کهنه نکن.
 ارسال موازی به RESS نساز؛ پک ثبت دوباره در صف خودکار نگذار.
 
 محدودیت‌های صریح در متن:
