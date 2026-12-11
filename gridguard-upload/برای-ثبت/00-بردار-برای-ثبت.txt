@@ -1,0 +1,25 @@
+وضعیت ۹ دسامبر ۲۰۲۶: هنوز Confirming EPSR نیست — باید در EPSR ثبت شود (به AEI برنگردد)
+
+GridGuard — برای ثبت
+رد قبلی: ADVEI-D-26-14101 (Advanced Engineering Informatics، ۱ دسامبر ۲۰۲۶)
+دلیل رد: نوآوری کافی برای آن ژورنال نداشت.
+کار انجام‌شده: دست‌نوشته از conformal.py و outputs/results.json ریپوی articles-GridGuard نوشته شد.
+جدول β=۲ برای زمان واکنش و کشش قیمت، سه مدل و سه قاعده، داخل متن است.
+نتیجهٔ فنی: پوشش کلی می‌تواند نزدیک ۰٫۹۵ بماند در حالی که پوشش کلاس پایدار تا ۰٫۳۲ بیفتد؛
+وزن کلاس‌به‌کلاس پوشش را برمی‌گرداند و نرخ تصمیم ناامن را بالا می‌برد؛ خارج از بازه، ارجاع کامل است.
+
+ژورنال مقصد: Electric Power Systems Research
+پورتال: https://www.editorialmanager.com/epsr/
+نوع مقاله: Research paper
+
+قبل از Approve: در پورتال AEI مطمئن شو ADVEI-D-26-14101 بسته است
+و پیش‌نویس ناتمام EPSR از قبل باز نیست. اگر پیش‌نویس باز است، فایل‌های همین پوشه را در همان پیش‌نویس بگذار، ارسال دوم نساز.
+
+فایل‌ها:
+GridGuard-EPSR-manuscript.docx
+cover-letter.docx  abstract.docx  highlights.docx  keywords.docx  declaration.docx
+figures/
+
+نویسنده: Mohammad Parsa Sohrabi
+وابستگی: Petro Pala Toos, Tehran, Iran
+ایمیل: oil.ms.sohrabi@gmail.com

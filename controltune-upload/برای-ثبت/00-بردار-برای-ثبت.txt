@@ -1,0 +1,11 @@
+وضعیت ۹ دسامبر ۲۰۲۶: ژورنال اشتباه JGGC-D-26-01308 — Withdraw سپس ثبت در Journal of Process Control
+
+ControlTune — برای ثبت
+رد قبلی: ADVEI-D-26-14089 (Advanced Engineering Informatics)
+مقصد درست: Journal of Process Control — https://www.editorialmanager.com/jprocont/
+شناسه اشتباه: JGGC-D-26-01308 در International Journal of Greenhouse Gas Control — ادامه ندهید؛ Withdraw کنید.
+
+اصلاح علمی ۹ دسامبر داخل دست‌نوشته اعمال شد (تعریف Uncertainty-Aware، مقایسه با تنظیم نامی و نصف‌بهره، شرح هفت حلقه، حساسیت، محدودیت داده عمومی). قانون SIMC عدد جدید ندارد.
+
+پوشه: controltune-upload\برای-ثبت
+نویسنده: Mohammad Parsa Sohrabi · Petro Pala Toos, Tehran, Iran · oil.ms.sohrabi@gmail.com

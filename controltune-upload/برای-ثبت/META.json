@@ -1,0 +1,15 @@
+{
+  "id": "controltune",
+  "reject": "ADVEI-D-26-14089",
+  "host": "Journal of Process Control",
+  "portal": "https://www.editorialmanager.com/jprocont/",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "ms": "ControlTune-JPC-manuscript.docx",
+  "intended_host": "Journal of Process Control",
+  "portal_id_wrong_journal": "JGGC-D-26-01308",
+  "status": "wrong_journal_needs_withdraw_then_jpc",
+  "pickup_queue": false,
+  "note_fa": "JGGC-D-26-01308 ژورنال اشتباه است — Withdraw در jggc سپس ثبت در jprocont. اصلاح علمی ۹ دسامبر در دست‌نوشته اعمال شده. صف خودکار باز نشود."
+}
