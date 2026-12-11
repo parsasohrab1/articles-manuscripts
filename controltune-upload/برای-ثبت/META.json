@@ -9,7 +9,10 @@
   "ms": "ControlTune-JPC-manuscript.docx",
   "intended_host": "Journal of Process Control",
   "portal_id_wrong_journal": "JGGC-D-26-01308",
-  "status": "wrong_journal_needs_withdraw_then_jpc",
+  "status": "withdrawal_requested_awaiting_portal",
   "pickup_queue": false,
-  "note_fa": "JGGC-D-26-01308 ژورنال اشتباه است — Withdraw در jggc سپس ثبت در jprocont. اصلاح علمی ۹ دسامبر در دست‌نوشته اعمال شده. صف خودکار باز نشود."
+  "withdrawal_requested_on": "2026-12-11",
+  "withdrawal_to": "s.krevor@imperial.ac.uk",
+  "portal_status": "With Editor",
+  "note_fa": "درخواست پس‌گرفتن JGGC-D-26-01308 در ۱۱ دسامبر ۲۰۲۶ برای دکتر Sam Krevor فرستاده شد. شناسه هنوز With Editor است. تا وقتی در پورتال پس گرفته نشود، در Journal of Process Control ثبت نشود. JGGC-D-26-01307 دست نخورد. اصلاح علمی ۹ دسامبر در دست‌نوشته است."
 }
