@@ -1,4 +1,4 @@
-وضعیت ۹ دسامبر ۲۰۲۶: هنوز Confirming Measurement نیست — باید ثبت شود (با MEAS-D-26-26460 قاطی نشود)
+وضعیت ۱۱ دسامبر ۲۰۲۶: ثبت شد. شناسه MEAS-D-26-26938، وضعیت Submitted to Journal. گزینه انتشار Subscription (بدون هزینه). ارسال دوباره نشود. با MEAS-D-26-26460 (HydroGuard) قاطی نشود.
 
 UAVGuard — برای ثبت
 رد قبلی: ADVEI-D-26-14095 (Advanced Engineering Informatics، ۱ دسامبر ۲۰۲۶)
