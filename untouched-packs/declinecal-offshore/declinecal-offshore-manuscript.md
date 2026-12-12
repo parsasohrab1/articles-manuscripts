@@ -1,24 +1,23 @@
-# Conformal Decline-Curve Calibration on Public Norwegian Offshore Production with Volve External Validation
+# Conformal Decline-Curve Calibration on Public Norwegian Offshore Production with Equinor Volve External Validation
 
 Mohammad Parsa Sohrabi
 Petro Pala Toos, Tehran, Iran
 Parsa International Group, Istanbul, Türkiye
 oil.ms.sohrabi@gmail.com
-ORCID: not available in author records (placeholder — do not invent an ORCID iD).
+ORCID: not available in author records (do not invent).
 
 ## Abstract
-We present an integrated software prototype for declinecal-offshore and evaluate it on full public datasets with temporal and/or leave-one-unit-out splits, at least one independent external real dataset or site, and a rolling operational replay that reports latency, drift, and failure cases. TRL5: conformal decline forecasting validated on full public SODIR/NOD monthly field production with leave-one-field-out generalization and independent Equinor Volve daily well production; operational monthly rolling replay reports latency, drift, and conformal coverage failures. Live NPD/SODIR API streaming was not used beyond reproducible CSV download. All numeric claims are taken from the reproducible run in the product repository (https://github.com/parsasohrab1/articles-declinecal-offshore); nothing was fabricated for this pack.
+We report an integrated software prototype (declinecal-offshore) validated on full public datasets with held-out temporal and/or leave-one-unit-out splits, external independent real data, and rolling operational replay (latency, drift, failure reporting). TRL5: conformal decline forecasting validated on full public SODIR/NOD monthly field production with leave-one-field-out generalization and independent Equinor Volve daily well production; operational monthly rolling replay reports latency, drift, and conformal coverage failures. Live NPD/SODIR API streaming was not used beyond reproducible CSV download. Numeric claims are from the reproducible product run (https://github.com/parsasohrab1/articles-declinecal-offshore); nothing was fabricated.
 
 ## 1. Introduction
-Operational decision support requires more than a single offline accuracy number: ingest, training, inference, alerts, and replay under shifting conditions must be demonstrated on real public data. This manuscript documents that integrated path.
-Target venue for this pack: Heliyon (Cell Press) — Energy / Engineering section as assigned at EM. Choice: Heliyon. Justification: No petroleum/energy-engineering PCI exists; petroleum decline conformal study is outside Ecology/Ecotox/StatML core remits. Heliyon is the honest OA host. eLife N/A. Fallback: PCI Statistics and Machine Learning only if heavily reframed as a pure conformal-prediction methods note (would drop petroleum engineering contribution).
+This manuscript is prepared for Geoenergy Science and Engineering on the subscription / fee-free path (SUB-0). Scimago Q1 geoenergy hybrid; SUB-0. Frame as decline/conformal production ML on public SODIR+Volve — not a rebrand of rejected GEOEN OOS packs (e.g. iLift/global-EOR).
+Dual-submission note: Do not dual with registered/rejected GEOEN siblings (iLift GEOEN47720 / GEOEN47914, global-EOR GEOEN47559). New decline-curve conformal study only.
 
 ## 2. Methods
-Data download scripts pull full public releases (not synthetic samples). Preprocessing, model training, inference, evaluation, and alert/decision outputs are implemented in the product repository. Validation uses held-out temporal splits and/or leave-one-unit-out plus external independent data. Operational replay walks forward in time with latency, drift, and failure logging.
-Author contributions: sole author conceptualization, software, validation, writing.
+Public-data download, preprocessing, model training/inference, evaluation, alert/decision outputs, and operational walk-forward replay are implemented in the product repository. Validation protocol and honesty limits are documented in results.json and the README evidence table.
 
 ## 3. Results
-Measured artifacts are stored in results/results.json and figures/ of the product repo and copied into this pack. Key excerpt (truncated JSON):
+Measured metrics and figures accompany this pack (results.json, figures/). Key JSON excerpt (truncated):
 {
   "datasets": {
     "sodir_rows": 24581,
@@ -147,33 +146,18 @@ Measured artifacts are stored in results/results.json and figures/ of the produc
       },
       {
         "field": "EDVARD GRIEG",
-        "coverage": 0.0,
-        "mae": 0.290196807594509,
-        "decline_d": 1.0000000000004053e-06
-      }
-    ]
-  },
-  "external_volve": {
-    "n_wells": 6,
-    "mean_coverage": 0.6792082656554453,
-    "mean_mae": 260.1073800453649,
-    "per_well": [
-      {
-        "well": "NO 15/9-F-1 C",
-        "coverag
+        "cove
 
 ## 4. Discussion and limitations
 TRL5: conformal decline forecasting validated on full public SODIR/NOD monthly field production with leave-one-field-out generalization and independent Equinor Volve daily well production; operational monthly rolling replay reports latency, drift, and conformal coverage failures. Live NPD/SODIR API streaming was not used beyond reproducible CSV download.
-Limitations are stated in the product README evidence table. Do not extrapolate to operator SCADA, airline OCC, live QPU queues, or municipal flood desks without new evidence.
+Do not extrapolate beyond the scoped relevant environment stated above.
 
 ## 5. Data and code availability
-Code: https://github.com/parsasohrab1/articles-declinecal-offshore. Public data sources are cited in the repository download scripts. Pack includes results.json and figures from the measured run.
+Code and download scripts: https://github.com/parsasohrab1/articles-declinecal-offshore. Public dataset URLs are in the repository.
 
 ## Declarations
-Conflicts of interest: None declared. The author is founder/CEO of Petro Pala Toos; Parsa International Group affiliation is disclosed. No patent claims are evaluated here.
+Author contributions: sole author — Mohammad Parsa Sohrabi.
 Funding: None.
-AI use: generative AI assisted manuscript/pack formatting; all numeric results come from executed product pipelines on public data.
-Ethics: public datasets only; no human subjects / no clinical intervention.
-
-## References
-See product README and download scripts for dataset DOIs/URLs.
+Conflicts of interest: None declared. Founder/CEO Petro Pala Toos; Parsa International Group disclosed.
+AI use: generative AI assisted pack formatting; all numbers from executed pipelines.
+Ethics: public datasets only.

@@ -1,0 +1,6 @@
+SUPERSEDED VENUE FILES — DO NOT UPLOAD THESE TO THE CURRENT JOURNAL
+Updated: 2026-12-12 23:52 Asia/Tehran
+User decision 2026-12-13: Scimago-Q1 + fee-free only. PCI/PCJ and Heliyon dropped.
+Prior hosts (superseded): PCI / PCJ; Heliyon
+Use JOURNAL.md in this folder for the current portal and fee path.
+If any leftover PREPRINT-PCI-INSTRUCTIONS.* remain, they are archival only for Quantum arXiv step or marked superseded.

@@ -1,0 +1,18 @@
+{
+  "id": "quantumbench",
+  "title": "Reproducible Quantum Device Benchmarking from Real IBM Calibration Snapshots in Aer Noise-Model Operational Replay",
+  "host": "Heliyon (Cell Press) — Physics / Computer Science section as assigned at EM",
+  "choice": "Heliyon",
+  "justification": "No quantum-computing PCI exists; live-QPU-free calibration-snapshot benchmarking is applied physics/CS methods. Heliyon fits; eLife N/A (not biomedical).",
+  "fallback": "PCI Statistics and Machine Learning only as a narrow reproducibility/benchmarking methods note (secondary).",
+  "portal": "https://www.editorialmanager.com/heliyon/",
+  "ms": "quantumbench-manuscript.docx",
+  "status": "pack_ready",
+  "trl": "TRL5 (scoped): calibration-conditioned benchmark and operational replay validated on real IBM device calibration property snapshots embedded in qiskit_ibm_runtime fake_provider (FakeSherbrooke, FakeKyoto) executed in Qiskit Aer noisy simulation. Live exclusive IBM Quantum QPU jobs were NOT executed in this repository run.",
+  "product_repo": "https://github.com/parsasohrab1/articles-QuantumBench",
+  "kind": "heliyon",
+  "updated": "2026-12-12 23:38 Asia/Tehran",
+  "executed_by": "AI agent",
+  "shard": "B",
+  "apc_note": "APC (published): USD $2,270 excluding taxes (Cell Press Open Access / Heliyon open-access page)."
+}

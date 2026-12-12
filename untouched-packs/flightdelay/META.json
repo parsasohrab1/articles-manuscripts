@@ -1,18 +1,21 @@
 {
   "id": "flightdelay",
-  "title": "Operational Flight-Delay Classification on Full BTS On-Time Performance Months: Temporal, Carrier-Held-Out, and Cross-Season Validation",
-  "host": "Peer Community In Statistics and Machine Learning → optional PCJ",
-  "choice": "PCI Statistics and Machine Learning",
-  "justification": "Core contribution is supervised classification with temporal/carrier external validation and operational replay — squarely within PCI StatML.",
-  "fallback": "Heliyon (Computer Science / Decision Sciences) if no StatML recommender handles it.",
-  "portal": "https://statml.peercommunityin.org/",
+  "title": "Operational Flight-Delay Risk Classification on Full BTS On-Time Performance: Temporal, Carrier-Held-Out, and Cross-Season Validation with Daily Replay",
+  "host": "Safety Science",
+  "portal": "https://www.editorialmanager.com/safsci/",
+  "scimago": "Scimago Q1 Safety Research / Safety, Risk",
+  "apc_status": "SUB-0",
+  "fallback": "Engineering Applications of Artificial Intelligence (SUB-0 Q1) — only if Safety Science declines; do not dual with registered xai-clinical EAAI-26-40341",
+  "justification": "Scimago Q1 safety research; delay ops risk / alert replay fits Safety Science. Prefer over EAAI to avoid traffic with registered xai-clinical. Distinct from AvGuard NTSB Safety Science pack.",
+  "dual": "Do not dual with AvGuard Safety Science pack (NTSB claims). Do not open a second EAAI track while xai-clinical EAAI-26-40341 is registered. Fallback EAAI only as a different title after Safety Science decision.",
   "ms": "flightdelay-manuscript.docx",
-  "status": "pack_ready",
+  "status": "pack_ready_q1_free",
   "trl": "TRL5: departure delay (>15 min) classification validated on full BTS On-Time Performance months Jan and Jul 2023 with temporal day holdout within January, independent July season external test, leave-one-carrier-out checks, and daily rolling operational replay with latency/drift/failure reporting.",
   "product_repo": "https://github.com/parsasohrab1/articles-FlightDelay",
-  "kind": "pci",
-  "updated": "2026-12-12 23:38 Asia/Tehran",
-  "executed_by": "AI agent",
-  "shard": "B",
-  "apc_note": "Fees: PCI evaluation is free. Peer Community Journal is diamond OA (no APC for authors or readers) after PCI recommendation."
+  "supersedes": [
+    "PCI/PCJ",
+    "Heliyon"
+  ],
+  "updated": "2026-12-12 23:52 Asia/Tehran",
+  "shard": "B"
 }

@@ -1,24 +1,23 @@
-# Operational Flight-Delay Classification on Full BTS On-Time Performance Months: Temporal, Carrier-Held-Out, and Cross-Season Validation
+# Operational Flight-Delay Risk Classification on Full BTS On-Time Performance: Temporal, Carrier-Held-Out, and Cross-Season Validation with Daily Replay
 
 Mohammad Parsa Sohrabi
 Petro Pala Toos, Tehran, Iran
 Parsa International Group, Istanbul, Türkiye
 oil.ms.sohrabi@gmail.com
-ORCID: not available in author records (placeholder — do not invent an ORCID iD).
+ORCID: not available in author records (do not invent).
 
 ## Abstract
-We present an integrated software prototype for flightdelay and evaluate it on full public datasets with temporal and/or leave-one-unit-out splits, at least one independent external real dataset or site, and a rolling operational replay that reports latency, drift, and failure cases. TRL5: departure delay (>15 min) classification validated on full BTS On-Time Performance months Jan and Jul 2023 with temporal day holdout within January, independent July season external test, leave-one-carrier-out checks, and daily rolling operational replay with latency/drift/failure reporting. All numeric claims are taken from the reproducible run in the product repository (https://github.com/parsasohrab1/articles-FlightDelay); nothing was fabricated for this pack.
+We report an integrated software prototype (flightdelay) validated on full public datasets with held-out temporal and/or leave-one-unit-out splits, external independent real data, and rolling operational replay (latency, drift, failure reporting). TRL5: departure delay (>15 min) classification validated on full BTS On-Time Performance months Jan and Jul 2023 with temporal day holdout within January, independent July season external test, leave-one-carrier-out checks, and daily rolling operational replay with latency/drift/failure reporting. Numeric claims are from the reproducible product run (https://github.com/parsasohrab1/articles-FlightDelay); nothing was fabricated.
 
 ## 1. Introduction
-Operational decision support requires more than a single offline accuracy number: ingest, training, inference, alerts, and replay under shifting conditions must be demonstrated on real public data. This manuscript documents that integrated path.
-Target venue for this pack: Peer Community In Statistics and Machine Learning → optional PCJ. Choice: PCI Statistics and Machine Learning. Justification: Core contribution is supervised classification with temporal/carrier external validation and operational replay — squarely within PCI StatML. Fallback: Heliyon (Computer Science / Decision Sciences) if no StatML recommender handles it.
+This manuscript is prepared for Safety Science on the subscription / fee-free path (SUB-0). Scimago Q1 safety research; delay ops risk / alert replay fits Safety Science. Prefer over EAAI to avoid traffic with registered xai-clinical. Distinct from AvGuard NTSB Safety Science pack.
+Dual-submission note: Do not dual with AvGuard Safety Science pack (NTSB claims). Do not open a second EAAI track while xai-clinical EAAI-26-40341 is registered. Fallback EAAI only as a different title after Safety Science decision.
 
 ## 2. Methods
-Data download scripts pull full public releases (not synthetic samples). Preprocessing, model training, inference, evaluation, and alert/decision outputs are implemented in the product repository. Validation uses held-out temporal splits and/or leave-one-unit-out plus external independent data. Operational replay walks forward in time with latency, drift, and failure logging.
-Author contributions: sole author conceptualization, software, validation, writing.
+Public-data download, preprocessing, model training/inference, evaluation, alert/decision outputs, and operational walk-forward replay are implemented in the product repository. Validation protocol and honesty limits are documented in results.json and the README evidence table.
 
 ## 3. Results
-Measured artifacts are stored in results/results.json and figures/ of the product repo and copied into this pack. Key excerpt (truncated JSON):
+Measured metrics and figures accompany this pack (results.json, figures/). Key JSON excerpt (truncated):
 {
   "datasets": {
     "jan_rows": 527197,
@@ -131,21 +130,18 @@ Measured artifacts are stored in results/results.json and figures/ of the produc
     "count": 0,
     "samples": []
   },
-  "trl_scope": "TRL5: departure delay (>15 min) classification validated on full BTS On-Time Performance months Jan and Jul 2023 with temporal day holdout within January, independent July season external test, leave-one-carrier-out checks, and daily rolling operational replay with latency/drift/failure reporting."
-}
+  "trl_scope": "TRL5: departure delay (>15 min) classification validated on full BTS On-Time Performance months Jan and
 
 ## 4. Discussion and limitations
 TRL5: departure delay (>15 min) classification validated on full BTS On-Time Performance months Jan and Jul 2023 with temporal day holdout within January, independent July season external test, leave-one-carrier-out checks, and daily rolling operational replay with latency/drift/failure reporting.
-Limitations are stated in the product README evidence table. Do not extrapolate to operator SCADA, airline OCC, live QPU queues, or municipal flood desks without new evidence.
+Do not extrapolate beyond the scoped relevant environment stated above.
 
 ## 5. Data and code availability
-Code: https://github.com/parsasohrab1/articles-FlightDelay. Public data sources are cited in the repository download scripts. Pack includes results.json and figures from the measured run.
+Code and download scripts: https://github.com/parsasohrab1/articles-FlightDelay. Public dataset URLs are in the repository.
 
 ## Declarations
-Conflicts of interest: None declared. The author is founder/CEO of Petro Pala Toos; Parsa International Group affiliation is disclosed. No patent claims are evaluated here.
+Author contributions: sole author — Mohammad Parsa Sohrabi.
 Funding: None.
-AI use: generative AI assisted manuscript/pack formatting; all numeric results come from executed product pipelines on public data.
-Ethics: public datasets only; no human subjects / no clinical intervention.
-
-## References
-See product README and download scripts for dataset DOIs/URLs.
+Conflicts of interest: None declared. Founder/CEO Petro Pala Toos; Parsa International Group disclosed.
+AI use: generative AI assisted pack formatting; all numbers from executed pipelines.
+Ethics: public datasets only.

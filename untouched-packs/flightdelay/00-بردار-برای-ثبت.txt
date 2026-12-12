@@ -1,9 +1,9 @@
-برداشت برای ثبت — flightdelay → PCI Statistics and Machine Learning
-فایل اصلی: flightdelay-manuscript.docx
-پورتال: https://statml.peercommunityin.org/
-نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
-وابستگی: Petro Pala Toos, Tehran, Iran ؛ Parsa International Group, Istanbul, Türkiye
-TRL5: departure delay (>15 min) classification validated on full BTS On-Time Performance months Jan and Jul 2023 with temporal day holdout within January, independent July season external test, leave-one-carrier-out checks, and daily rolling operational replay with latency/drift/failure reporting.
-Fallback: Heliyon (Computer Science / Decision Sciences) if no StatML recommender handles it.
-ایجنت پورتال ثبت / Submit نمی‌کند.
-به‌روز: 2026-12-12 23:38 Asia/Tehran
+برداشت برای ثبت — flightdelay → Safety Science
+پورتال: https://www.editorialmanager.com/safsci/
+مسیر هزینه: SUB-0 (بدون Open Choice / بدون APC طلایی)
+Scimago: Scimago Q1 Safety Research / Safety, Risk
+TRL5: departure delay (>15 min) classification validated on full BTS On-Time Performance months Jan and Jul 2023 with temporal day holdout within January, independent July season external test, leave-one-carrier-out checks, and daily rollin
+Fallback: Engineering Applications of Artificial Intelligence (SUB-0 Q1) — only if Safety Science declines; do not dual with registered xai-clinical EAAI-26-40341
+PCI/Heliyon منسوخ — فایل‌های superseded را آپلود نکنید.
+ایجنت Submit نمی‌کند.
+به‌روز: 2026-12-12 23:52 Asia/Tehran

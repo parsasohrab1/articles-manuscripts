@@ -1,18 +1,21 @@
 {
   "id": "declinecal-offshore",
-  "title": "Conformal Decline-Curve Calibration on Public Norwegian Offshore Production with Volve External Validation",
-  "host": "Heliyon (Cell Press) — Energy / Engineering section as assigned at EM",
-  "choice": "Heliyon",
-  "justification": "No petroleum/energy-engineering PCI exists; petroleum decline conformal study is outside Ecology/Ecotox/StatML core remits. Heliyon is the honest OA host. eLife N/A.",
-  "fallback": "PCI Statistics and Machine Learning only if heavily reframed as a pure conformal-prediction methods note (would drop petroleum engineering contribution).",
-  "portal": "https://www.editorialmanager.com/heliyon/",
+  "title": "Conformal Decline-Curve Calibration on Public Norwegian Offshore Production with Equinor Volve External Validation",
+  "host": "Geoenergy Science and Engineering",
+  "portal": "https://www.editorialmanager.com/geoen/",
+  "scimago": "Scimago Q1 Energy Engineering / Geotechnical",
+  "apc_status": "SUB-0",
+  "fallback": "Energy (Elsevier SUB-0 Q1) or Fuel (SUB-0 Q1)",
+  "justification": "Scimago Q1 geoenergy hybrid; SUB-0. Frame as decline/conformal production ML on public SODIR+Volve — not a rebrand of rejected GEOEN OOS packs (e.g. iLift/global-EOR).",
+  "dual": "Do not dual with registered/rejected GEOEN siblings (iLift GEOEN47720 / GEOEN47914, global-EOR GEOEN47559). New decline-curve conformal study only.",
   "ms": "declinecal-offshore-manuscript.docx",
-  "status": "pack_ready",
+  "status": "pack_ready_q1_free",
   "trl": "TRL5: conformal decline forecasting validated on full public SODIR/NOD monthly field production with leave-one-field-out generalization and independent Equinor Volve daily well production; operational monthly rolling replay reports latency, drift, and conformal coverage failures. Live NPD/SODIR API streaming was not used beyond reproducible CSV download.",
   "product_repo": "https://github.com/parsasohrab1/articles-declinecal-offshore",
-  "kind": "heliyon",
-  "updated": "2026-12-12 23:38 Asia/Tehran",
-  "executed_by": "AI agent",
-  "shard": "B",
-  "apc_note": "APC (published): USD $2,270 excluding taxes (Cell Press Open Access / Heliyon open-access page)."
+  "supersedes": [
+    "PCI/PCJ",
+    "Heliyon"
+  ],
+  "updated": "2026-12-12 23:52 Asia/Tehran",
+  "shard": "B"
 }

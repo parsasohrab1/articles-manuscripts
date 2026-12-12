@@ -1,30 +1,38 @@
 # Journal choice — quantumbench
 
-**Chosen:** Heliyon
-**Host string:** Heliyon (Cell Press) — Physics / Computer Science section as assigned at EM
-**Portal / submission URL:** https://www.editorialmanager.com/heliyon/
-**One-line justification:** No quantum-computing PCI exists; live-QPU-free calibration-snapshot benchmarking is applied physics/CS methods. Heliyon fits; eLife N/A (not biomedical).
-**Fallback:** PCI Statistics and Machine Learning only as a narrow reproducibility/benchmarking methods note (secondary).
+**Chosen:** Quantum
+**Portal:** https://quantum-journal.org/instructions/authors/
+**Scimago:** Scimago Q1 Physics and Astronomy (misc.) / Atomic & Molecular; SJR ~2.07
+**APC status:** WAIV-100 (fee-free for author under rules below)
+**One-line justification:** Scimago Q1 quantum-science journal; published policy allows complete APC waiver with no conditions for authors without publishing funding (default fee €600 from 2025). Heliyon dropped (APC).
+**Fallback:** JAIR (DIA-0) only if reframed as general AI benchmarking methods
 
 **Author:** Mohammad Parsa Sohrabi
 **Affiliations:** Petro Pala Toos, Tehran, Iran; Parsa International Group, Istanbul, Türkiye
 **Email:** oil.ms.sohrabi@gmail.com
-**ORCID: not available in author records (placeholder — do not invent an ORCID iD).**
+**ORCID: not available in author records (do not invent).**
 
 ## TRL (honest)
 TRL5 (scoped): calibration-conditioned benchmark and operational replay validated on real IBM device calibration property snapshots embedded in qiskit_ibm_runtime fake_provider (FakeSherbrooke, FakeKyoto) executed in Qiskit Aer noisy simulation. Live exclusive IBM Quantum QPU jobs were NOT executed in this repository run.
 
-## Heliyon pathway (exact steps for the user)
-1) Register/login at Editorial Manager: https://www.editorialmanager.com/heliyon/
-2) Submit as Author → Research Article; select the closest Heliyon section when prompted.
-3) Upload manuscript.docx, title page, cover letter, figures, declarations, highlights.
-4) Enter affiliations exactly; ORCID field: leave blank or fill only a real ORCID (none on file).
-5) Agent does NOT click Submit — user registers.
+## Fee path — no OA / no APC (exact selection step)
+Quantum is diamond-leaning OA with a voluntary/default APC (€600 from 2025) that can be **completely waived with no conditions** per published Quantum money / fee-update posts.
 
-## Fees / APC / waiver (do not treat APC as a venue blocker)
-APC (published): USD $2,270 excluding taxes (Cell Press Open Access / Heliyon open-access page).
-Waiver/discount policy (published): automatic Research4Life (R4L) APC waiver/discount applies when all authors are based in R4L Group A (100%) or Group B (50%) countries. As of the Research4Life eligibility list consulted for this pack, Iran is NOT listed in Group A or Group B — therefore an automatic R4L waiver is NOT verified for Iranian affiliation. Elsevier also considers individual OA waiver requests case-by-case for fully OA journals when authors cannot pay (priority given to R4L countries). User note: author reports Iranian APCs are often waived in practice — agent does NOT assert that claim; follow the published request step below.
-Exact waiver-request step: after acceptance (or when requesting a discount), use Elsevier Journal Article Publishing Support webform → select Author → Open Access → waiver, and provide manuscript details; or email CellPressOA@cell.com. Definitive eligibility is confirmed by Elsevier after acceptance. During EM submission, enter full affiliation (Petro Pala Toos, Tehran, Iran) and funding so the personalized APC quote can be calculated.
-Country/sanctions note: no Heliyon-specific ban on Iranian authors was found in the Guide for Authors text used for this pack. Payment processing for Iranian-affiliated authors can still be affected by bank/OFAC rails even when editorial acceptance is allowed — verify with Elsevier Author Support before relying on a paid APC path. APC is not used here as a venue blocker.
+### Exact waiver-request steps
+1) Post/cross-list preprint on arXiv under quant-ph (mandatory for Quantum).
+2) Submit via Scholastica (link from quantum-journal.org author instructions) with arXiv ID + ≤3 topical keywords; suggest 2–3 Quantum editors in the suggested-referees field. No submission fee.
+3) After acceptance, upload the approved final arXiv version (published version).
+4) On the Quantum payment / publication-charges step after acceptance, select the option to waive the fee completely (published policy: complete waiver available to everyone, not bound to conditions — see quantum-journal.org/quantum-money/ and 2025 fee-update post stating reduced/waive options remain). Default list price €600 (2025) if waiver not selected.
+5) Re-check the live checkbox wording at acceptance (agent cannot click it).
 
-Updated: 2026-12-12 23:38 Asia/Tehran
+## Sanctions / country note
+No Quantum-specific Iran submission ban identified in author instructions used for this pack. Confirm Scholastica account access from your network; waiver selection occurs after acceptance.
+Scholastica entry: https://quantum-journal.scholasticahq.com/
+
+## Dual-submission
+Do not dual with other quantum packs (qkernelaudit/qsysprofile) at Quantum simultaneously without distinct titles.
+
+## Superseded venues (do not upload those packs)
+PCI / Peer Community Journal / Heliyon paths for this slug are **superseded**. See 00-SUPERSEDED-PCI-HELIYON.txt and superseded-pci-heliyon/.
+
+Updated: 2026-12-12 23:52 Asia/Tehran

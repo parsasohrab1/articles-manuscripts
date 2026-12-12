@@ -1,0 +1,18 @@
+{
+  "id": "flightdelay",
+  "title": "Operational Flight-Delay Classification on Full BTS On-Time Performance Months: Temporal, Carrier-Held-Out, and Cross-Season Validation",
+  "host": "Peer Community In Statistics and Machine Learning → optional PCJ",
+  "choice": "PCI Statistics and Machine Learning",
+  "justification": "Core contribution is supervised classification with temporal/carrier external validation and operational replay — squarely within PCI StatML.",
+  "fallback": "Heliyon (Computer Science / Decision Sciences) if no StatML recommender handles it.",
+  "portal": "https://statml.peercommunityin.org/",
+  "ms": "flightdelay-manuscript.docx",
+  "status": "pack_ready",
+  "trl": "TRL5: departure delay (>15 min) classification validated on full BTS On-Time Performance months Jan and Jul 2023 with temporal day holdout within January, independent July season external test, leave-one-carrier-out checks, and daily rolling operational replay with latency/drift/failure reporting.",
+  "product_repo": "https://github.com/parsasohrab1/articles-FlightDelay",
+  "kind": "pci",
+  "updated": "2026-12-12 23:38 Asia/Tehran",
+  "executed_by": "AI agent",
+  "shard": "B",
+  "apc_note": "Fees: PCI evaluation is free. Peer Community Journal is diamond OA (no APC for authors or readers) after PCI recommendation."
+}
