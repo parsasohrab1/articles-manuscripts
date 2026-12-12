@@ -1,0 +1,26 @@
+{
+  "id": "twindrift",
+  "host": "Peer Community in Statistics and Machine Learning (PCI StatML)",
+  "portal": "https://statml.peercommunityin.org/",
+  "fallback_host": "Heliyon (Cell Press / Elsevier)",
+  "fallback_portal": "https://www.editorialmanager.com/heliyon/",
+  "ms": "twindrift-PCI-StatML-manuscript.docx",
+  "status": "pack_ready",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "orcid": "[ORCID placeholder — add before submit]",
+  "affiliations": [
+    "Petro Pala Toos, Tehran, Iran",
+    "Parsa International Group, Istanbul, Turkey"
+  ],
+  "trl_note": "TRL5 — integrated prototype validated on real NASA PCoE Li-ion ageing cycles (primary FY08Q4 cells B0005/6/7/18) in a relevant operational-replay environment (cycle-stream twin residual monitoring with latency/drift/failure-case reporting), with external validation on independent NASA PCoE cells from other batches. Not OEM digital-twin plant deployment.",
+  "pci_justify": "PCI StatML matches residual/conformal monitoring and leave-one-unit-out ML evaluation on public ageing trajectories.",
+  "heliyon_justify": "Heliyon is the multidisciplinary OA fallback if PCI StatML declines scope/capacity.",
+  "apc_pci": "PCI evaluation: free. Peer Community Journal: diamond OA, no APC.",
+  "apc_heliyon": "USD 2,270 (excl. taxes) — published Heliyon OA page (verify at submit).",
+  "product_code_path": "untouched-products/twindrift/",
+  "product_repo_push": "403 — code kept in articles-manuscripts",
+  "built_for": "untouched-shard-A-dec13",
+  "updated": "2026-12-12 23:38 Asia/Tehran",
+  "executed_by": "AI agent"
+}

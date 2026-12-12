@@ -1,0 +1,26 @@
+{
+  "id": "pumpprognosis",
+  "host": "Peer Community in Statistics and Machine Learning (PCI StatML)",
+  "portal": "https://statml.peercommunityin.org/",
+  "fallback_host": "Heliyon (Cell Press / Elsevier)",
+  "fallback_portal": "https://www.editorialmanager.com/heliyon/",
+  "ms": "pumpprognosis-PCI-StatML-manuscript.docx",
+  "status": "pack_ready",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "orcid": "[ORCID placeholder — add before submit]",
+  "affiliations": [
+    "Petro Pala Toos, Tehran, Iran",
+    "Parsa International Group, Istanbul, Turkey"
+  ],
+  "trl_note": "TRL5 — integrated prototype validated on real water-pump sensor data (machine_status NORMAL/RECOVERING/BROKEN) in a relevant operational-replay environment (event-centered streaming scoring around labeled failures with latency/drift/failure-case reporting), with external validation on the independent UCI hydraulic-systems pump-leakage labels. Not plant SCADA deployment.",
+  "pci_justify": "PCI StatML fits supervised anomaly/prognosis evaluation design (event-centered windows, external dataset transfer).",
+  "heliyon_justify": "Heliyon Engineering fallback for applied sensor-ML case study packaging.",
+  "apc_pci": "PCI evaluation: free. Peer Community Journal: diamond OA, no APC.",
+  "apc_heliyon": "USD 2,270 (excl. taxes) — published Heliyon OA page (verify at submit).",
+  "product_code_path": "untouched-products/pumpprognosis/",
+  "product_repo_push": "403 — code kept in articles-manuscripts",
+  "built_for": "untouched-shard-A-dec13",
+  "updated": "2026-12-12 23:38 Asia/Tehran",
+  "executed_by": "AI agent"
+}

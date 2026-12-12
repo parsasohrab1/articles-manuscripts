@@ -1,0 +1,615 @@
+{
+  "product": "twindrift",
+  "trl_claim": "TRL5 \u2014 integrated prototype validated on real NASA PCoE Li-ion ageing cycles (primary FY08Q4 cells B0005/6/7/18) in a relevant operational-replay environment (cycle-stream twin residual monitoring with latency/drift/failure-case reporting), with external validation on independent NASA PCoE cells from other batches. Not OEM digital-twin plant deployment.",
+  "n_primary_rows": 636,
+  "n_external_rows": 2125,
+  "external_cells": [
+    "B0025",
+    "B0026",
+    "B0027",
+    "B0028",
+    "B0029",
+    "B0030",
+    "B0031",
+    "B0032",
+    "B0033",
+    "B0034",
+    "B0036",
+    "B0038",
+    "B0039",
+    "B0040",
+    "B0041",
+    "B0042",
+    "B0043",
+    "B0044",
+    "B0045",
+    "B0046",
+    "B0047",
+    "B0048",
+    "B0049",
+    "B0050",
+    "B0051",
+    "B0052",
+    "B0053",
+    "B0054",
+    "B0055",
+    "B0056"
+  ],
+  "leave_one_cell_out": {
+    "B0005": {
+      "n": 168,
+      "mae": 0.10420934863114435,
+      "rmse": 0.11231680920849958,
+      "interval_coverage": 0.7738095238095238,
+      "q": 0.12543967323156238,
+      "replay": {
+        "n_steps": 168,
+        "mean_infer_latency_ms": 0.005385642856887378,
+        "drift_alerts": 16,
+        "band_violations": 38,
+        "missed_end_drift_failure": 0,
+        "end_residual": 0.2126584423779263
+      }
+    },
+    "B0006": {
+      "n": 168,
+      "mae": 0.0843025671047382,
+      "rmse": 0.1754175297759346,
+      "interval_coverage": 0.8928571428571429,
+      "q": 0.10958752211318727,
+      "replay": {
+        "n_steps": 168,
+        "mean_infer_latency_ms": 0.002235059523871184,
+        "drift_alerts": 10,
+        "band_violations": 18,
+        "missed_end_drift_failure": 0,
+        "end_residual": -0.07529583825193398
+      }
+    },
+    "B0007": {
+      "n": 168,
+      "mae": 0.1705317382077122,
+      "rmse": 0.18473462500856455,
+      "interval_coverage": 0.13095238095238096,
+      "q": 0.10747823661000185,
+      "replay": {
+        "n_steps": 168,
+        "mean_infer_latency_ms": 0.0020244702381790247,
+        "drift_alerts": 96,
+        "band_violations": 146,
+        "missed_end_drift_failure": 0,
+        "end_residual": 0.33402627164604937
+      }
+    },
+    "B0018": {
+      "n": 132,
+      "mae": 0.09320549860366918,
+      "rmse": 0.11191246490874035,
+      "interval_coverage": 0.9696969696969697,
+      "q": 0.14457766998793756,
+      "replay": {
+        "n_steps": 132,
+        "mean_infer_latency_ms": 0.0023505151516749747,
+        "drift_alerts": 102,
+        "band_violations": 4,
+        "missed_end_drift_failure": 0,
+        "end_residual": -0.02077485650942812
+      }
+    }
+  },
+  "heldout_B0018": {
+    "n": 132,
+    "mae": 0.09320549860366918,
+    "rmse": 0.11191246490874035,
+    "interval_coverage": 0.9696969696969697,
+    "q": 0.14457766998793756,
+    "replay": {
+      "n_steps": 132,
+      "mean_infer_latency_ms": 0.0024408863636567316,
+      "drift_alerts": 102,
+      "band_violations": 4,
+      "missed_end_drift_failure": 0,
+      "end_residual": -0.02077485650942812
+    }
+  },
+  "external_validation": {
+    "n_cells": 29,
+    "macro_mae": 0.5292872878414598,
+    "macro_coverage": 0.30752018579567963,
+    "cells": [
+      {
+        "n": 28,
+        "mae": 0.1748704116007242,
+        "rmse": 0.24856098913129354,
+        "interval_coverage": 0.7857142857142857,
+        "q": 0.14457766998793756,
+        "cell": "B0025",
+        "batch": "25-28",
+        "replay": {
+          "n_steps": 28,
+          "mean_infer_latency_ms": 0.0110704642842003,
+          "drift_alerts": 0,
+          "band_violations": 6,
+          "missed_end_drift_failure": 0,
+          "end_residual": -0.8777762924605004
+        }
+      },
+      {
+        "n": 28,
+        "mae": 0.2043481375366157,
+        "rmse": 0.29442612040131255,
+        "interval_coverage": 0.6428571428571429,
+        "q": 0.14457766998793756,
+        "cell": "B0026",
+        "batch": "25-28",
+        "replay": {
+          "n_steps": 28,
+          "mean_infer_latency_ms": 0.01048196428752947,
+          "drift_alerts": 0,
+          "band_violations": 10,
+          "missed_end_drift_failure": 0,
+          "end_residual": -0.8653759751937347
+        }
+      },
+      {
+        "n": 28,
+        "mae": 0.1344160940253814,
+        "rmse": 0.22383677787214182,
+        "interval_coverage": 0.8571428571428571,
+        "q": 0.14457766998793756,
+        "cell": "B0027",
+        "batch": "25-28",
+        "replay": {
+          "n_steps": 28,
+          "mean_infer_latency_ms": 0.011346999999415987,
+          "drift_alerts": 0,
+          "band_violations": 4,
+          "missed_end_drift_failure": 0,
+          "end_residual": -0.8360936330031363
+        }
+      },
+      {
+        "n": 28,
+        "mae": 0.15123382581469147,
+        "rmse": 0.23564661966268557,
+        "interval_coverage": 0.8571428571428571,
+        "q": 0.14457766998793756,
+        "cell": "B0028",
+        "batch": "25-28",
+        "replay": {
+          "n_steps": 28,
+          "mean_infer_latency_ms": 0.011127428572470828,
+          "drift_alerts": 0,
+          "band_violations": 4,
+          "missed_end_drift_failure": 0,
+          "end_residual": -0.8670032327926405
+        }
+      },
+      {
+        "n": 39,
+        "mae": 0.16947260130374378,
+        "rmse": 0.17105895863168116,
+        "interval_coverage": 0.10256410256410256,
+        "q": 0.14457766998793756,
+        "cell": "B0029",
+        "batch": "29-32",
+        "replay": {
+          "n_steps": 39,
+          "mean_infer_latency_ms": 0.0077462820513574115,
+          "drift_alerts": 30,
+          "band_violations": 35,
+          "missed_end_drift_failure": 0,
+          "end_residual": -0.1964096381227891
+        }
+      },
+      {
+        "n": 40,
+        "mae": 0.21861903030122393,
+        "rmse": 0.2198786440530365,
+        "interval_coverage": 0.0,
+        "q": 0.14457766998793756,
+        "cell": "B0030",
+        "batch": "29-32",
+        "replay": {
+          "n_steps": 40,
+          "mean_infer_latency_ms": 0.008160699999848475,
+          "drift_alerts": 31,
+          "band_violations": 40,
+          "missed_end_drift_failure": 0,
+          "end_residual": -0.22468676050904324
+        }
+      },
+      {
+        "n": 40,
+        "mae": 0.11051504491571063,
+        "rmse": 0.1163972764058352,
+        "interval_coverage": 0.925,
+        "q": 0.14457766998793756,
+        "cell": "B0031",
+        "batch": "29-32",
+        "replay": {
+          "n_steps": 40,
+          "mean_infer_latency_ms": 0.007903499999883934,
+          "drift_alerts": 0,
+          "band_violations": 3,
+          "missed_end_drift_failure": 0,
+          "end_residual": -0.08797144052571637
+        }
+      },
+      {
+        "n": 39,
+        "mae": 0.07523459420508655,
+        "rmse": 0.0798726156485339,
+        "interval_coverage": 0.9743589743589743,
+        "q": 0.14457766998793756,
+        "cell": "B0032",
+        "batch": "29-32",
+        "replay": {
+          "n_steps": 39,
+          "mean_infer_latency_ms": 0.008305358975144955,
+          "drift_alerts": 0,
+          "band_violations": 1,
+          "missed_end_drift_failure": 0,
+          "end_residual": -0.1058526484427098
+        }
+      },
+      {
+        "n": 197,
+        "mae": 0.2280207226391961,
+        "rmse": 0.34210082583859885,
+        "interval_coverage": 0.4263959390862944,
+        "q": 0.14457766998793756,
+        "cell": "B0033",
+        "batch": "33-36",
+        "replay": {
+          "n_steps": 197,
+          "mean_infer_latency_ms": 0.0015806091369086062,
+          "drift_alerts": 0,
+          "band_violations": 113,
+          "missed_end_drift_failure": 0,
+          "end_residual": 0.1998858347539083
+        }
+      },
+      {
+        "n": 197,
+        "mae": 0.2110473008808297,
+        "rmse": 0.2583607639691739,
+        "interval_coverage": 0.39593908629441626,
+        "q": 0.14457766998793756,
+        "cell": "B0034",
+        "batch": "33-36",
+        "replay": {
+          "n_steps": 197,
+          "mean_infer_latency_ms": 0.0016893451777320067,
+          "drift_alerts": 11,
+          "band_violations": 119,
+          "missed_end_drift_failure": 0,
+          "end_residual": 0.162379139828982
+        }
+      },
+      {
+        "n": 196,
+        "mae": 0.23797557393684146,
+        "rmse": 0.2926260919272718,
+        "interval_coverage": 0.37755102040816324,
+        "q": 0.14457766998793756,
+        "cell": "B0036",
+        "batch": "33-36",
+        "replay": {
+          "n_steps": 196,
+          "mean_infer_latency_ms": 0.001632698979624458,
+          "drift_alerts": 116,
+          "band_violations": 122,
+          "missed_end_drift_failure": 0,
+          "end_residual": 0.5000549613833425
+        }
+      },
+      {
+        "n": 46,
+        "mae": 0.2795015975081369,
+        "rmse": 0.442243906105259,
+        "interval_coverage": 0.6739130434782609,
+        "q": 0.14457766998793756,
+        "cell": "B0038",
+        "batch": "38-40",
+        "replay": {
+          "n_steps": 46,
+          "mean_infer_latency_ms": 0.006530891304780949,
+          "drift_alerts": 0,
+          "band_violations": 15,
+          "missed_end_drift_failure": 0,
+          "end_residual": -0.23118658749936416
+        }
+      },
+      {
+        "n": 47,
+        "mae": 0.45664050214458285,
+        "rmse": 0.7606333685140794,
+        "interval_coverage": 0.6595744680851063,
+        "q": 0.14457766998793756,
+        "cell": "B0039",
+        "batch": "38-40",
+        "replay": {
+          "n_steps": 47,
+          "mean_infer_latency_ms": 0.006532042553491455,
+          "drift_alerts": 0,
+          "band_violations": 16,
+          "missed_end_drift_failure": 0,
+          "end_residual": -0.40620024399051924
+        }
+      },
+      {
+        "n": 47,
+        "mae": 0.402516102703852,
+        "rmse": 0.6404307356948887,
+        "interval_coverage": 0.6595744680851063,
+        "q": 0.14457766998793756,
+        "cell": "B0040",
+        "batch": "38-40",
+        "replay": {
+          "n_steps": 47,
+          "mean_infer_latency_ms": 0.006988957446741009,
+          "drift_alerts": 0,
+          "band_violations": 16,
+          "missed_end_drift_failure": 0,
+          "end_residual": -1.1361601862979334
+        }
+      },
+      {
+        "n": 67,
+        "mae": 1.4206508718719542,
+        "rmse": 1.506970784670021,
+        "interval_coverage": 0.0,
+        "q": 0.14457766998793756,
+        "cell": "B0041",
+        "batch": "41-44",
+        "replay": {
+          "n_steps": 67,
+          "mean_infer_latency_ms": 0.004807164178947093,
+          "drift_alerts": 58,
+          "band_violations": 67,
+          "missed_end_drift_failure": 0,
+          "end_residual": -0.8317985972519326
+        }
+      },
+      {
+        "n": 112,
+        "mae": 0.7637817223353611,
+        "rmse": 1.0402092774680183,
+        "interval_coverage": 0.21428571428571427,
+        "q": 0.14457766998793756,
+        "cell": "B0042",
+        "batch": "41-44",
+        "replay": {
+          "n_steps": 112,
+          "mean_infer_latency_ms": 0.0026947857147011484,
+          "drift_alerts": 44,
+          "band_violations": 88,
+          "missed_end_drift_failure": 0,
+          "end_residual": -0.13165021247492237
+        }
+      },
+      {
+        "n": 112,
+        "mae": 0.7690183711930264,
+        "rmse": 1.0315962613199394,
+        "interval_coverage": 0.19642857142857142,
+        "q": 0.14457766998793756,
+        "cell": "B0043",
+        "batch": "41-44",
+        "replay": {
+          "n_steps": 112,
+          "mean_infer_latency_ms": 0.0029051249999919753,
+          "drift_alerts": 45,
+          "band_violations": 90,
+          "missed_end_drift_failure": 0,
+          "end_residual": -0.16038643106468076
+        }
+      },
+      {
+        "n": 112,
+        "mae": 0.7784077560673682,
+        "rmse": 1.0266348786698365,
+        "interval_coverage": 0.16964285714285715,
+        "q": 0.14457766998793756,
+        "cell": "B0044",
+        "batch": "41-44",
+        "replay": {
+          "n_steps": 112,
+          "mean_infer_latency_ms": 0.0028278035709864264,
+          "drift_alerts": 45,
+          "band_violations": 93,
+          "missed_end_drift_failure": 0,
+          "end_residual": -0.17035594791764685
+        }
+      },
+      {
+        "n": 72,
+        "mae": 1.1167487401029474,
+        "rmse": 1.122676284135835,
+        "interval_coverage": 0.0,
+        "q": 0.14457766998793756,
+        "cell": "B0045",
+        "batch": "45-48",
+        "replay": {
+          "n_steps": 72,
+          "mean_infer_latency_ms": 0.004394986111340889,
+          "drift_alerts": 63,
+          "band_violations": 72,
+          "missed_end_drift_failure": 0,
+          "end_residual": -1.0360688182573137
+        }
+      },
+      {
+        "n": 71,
+        "mae": 0.5747205903830525,
+        "rmse": 0.6210287568588123,
+        "interval_coverage": 0.0,
+        "q": 0.14457766998793756,
+        "cell": "B0046",
+        "batch": "45-48",
+        "replay": {
+          "n_steps": 71,
+          "mean_infer_latency_ms": 0.0046899718305391785,
+          "drift_alerts": 0,
+          "band_violations": 71,
+          "missed_end_drift_failure": 0,
+          "end_residual": -0.4807413431533716
+        }
+      },
+      {
+        "n": 72,
+        "mae": 0.5717402535349616,
+        "rmse": 0.6171610048641578,
+        "interval_coverage": 0.0,
+        "q": 0.14457766998793756,
+        "cell": "B0047",
+        "batch": "45-48",
+        "replay": {
+          "n_steps": 72,
+          "mean_infer_latency_ms": 0.004066152777839862,
+          "drift_alerts": 0,
+          "band_violations": 72,
+          "missed_end_drift_failure": 0,
+          "end_residual": -0.449972253782418
+        }
+      },
+      {
+        "n": 72,
+        "mae": 0.5085365377720148,
+        "rmse": 0.5647565401520543,
+        "interval_coverage": 0.0,
+        "q": 0.14457766998793756,
+        "cell": "B0048",
+        "batch": "45-48",
+        "replay": {
+          "n_steps": 72,
+          "mean_infer_latency_ms": 0.004220097222192483,
+          "drift_alerts": 0,
+          "band_violations": 72,
+          "missed_end_drift_failure": 0,
+          "end_residual": -0.3677365282341254
+        }
+      },
+      {
+        "n": 24,
+        "mae": 1.0014288809327418,
+        "rmse": 1.0374106310486255,
+        "interval_coverage": 0.0,
+        "q": 0.14457766998793756,
+        "cell": "B0049",
+        "batch": "49-52",
+        "replay": {
+          "n_steps": 24,
+          "mean_infer_latency_ms": 0.013081624999244923,
+          "drift_alerts": 6,
+          "band_violations": 24,
+          "missed_end_drift_failure": 0,
+          "end_residual": -1.153487013434418
+        }
+      },
+      {
+        "n": 20,
+        "mae": 1.062961071503918,
+        "rmse": 1.2380251692926747,
+        "interval_coverage": 0.0,
+        "q": 0.14457766998793756,
+        "cell": "B0050",
+        "batch": "49-52",
+        "replay": {
+          "n_steps": 20,
+          "mean_infer_latency_ms": 0.015324500000701846,
+          "drift_alerts": 0,
+          "band_violations": 20,
+          "missed_end_drift_failure": 0,
+          "end_residual": -1.55554084867629
+        }
+      },
+      {
+        "n": 25,
+        "mae": 0.9968834213918241,
+        "rmse": 1.0263573348777617,
+        "interval_coverage": 0.0,
+        "q": 0.14457766998793756,
+        "cell": "B0051",
+        "batch": "49-52",
+        "replay": {
+          "n_steps": 25,
+          "mean_infer_latency_ms": 0.012366160001420212,
+          "drift_alerts": 9,
+          "band_violations": 25,
+          "missed_end_drift_failure": 0,
+          "end_residual": -1.1203812936924065
+        }
+      },
+      {
+        "n": 55,
+        "mae": 0.8117761051257815,
+        "rmse": 0.8204590840376125,
+        "interval_coverage": 0.0,
+        "q": 0.14457766998793756,
+        "cell": "B0053",
+        "batch": "53-56",
+        "replay": {
+          "n_steps": 55,
+          "mean_infer_latency_ms": 0.005770327272164815,
+          "drift_alerts": 46,
+          "band_violations": 55,
+          "missed_end_drift_failure": 0,
+          "end_residual": -1.5880501788568258
+        }
+      },
+      {
+        "n": 103,
+        "mae": 0.7843897002827908,
+        "rmse": 0.7907052806371252,
+        "interval_coverage": 0.0,
+        "q": 0.14457766998793756,
+        "cell": "B0054",
+        "batch": "53-56",
+        "replay": {
+          "n_steps": 103,
+          "mean_infer_latency_ms": 0.0030206504857453837,
+          "drift_alerts": 94,
+          "band_violations": 103,
+          "missed_end_drift_failure": 0,
+          "end_residual": -1.3701632316765957
+        }
+      },
+      {
+        "n": 102,
+        "mae": 0.628156558477947,
+        "rmse": 0.6350746733552319,
+        "interval_coverage": 0.0,
+        "q": 0.14457766998793756,
+        "cell": "B0055",
+        "batch": "53-56",
+        "replay": {
+          "n_steps": 102,
+          "mean_infer_latency_ms": 0.0032416862739757884,
+          "drift_alerts": 93,
+          "band_violations": 102,
+          "missed_end_drift_failure": 0,
+          "end_residual": -0.4834347480126767
+        }
+      },
+      {
+        "n": 102,
+        "mae": 0.5057192269100265,
+        "rmse": 0.5178299333034738,
+        "interval_coverage": 0.0,
+        "q": 0.14457766998793756,
+        "cell": "B0056",
+        "batch": "53-56",
+        "replay": {
+          "n_steps": 102,
+          "mean_infer_latency_ms": 0.0031048725491821054,
+          "drift_alerts": 93,
+          "band_violations": 102,
+          "missed_end_drift_failure": 0,
+          "end_residual": -0.32849393542921357
+        }
+      }
+    ]
+  }
+}

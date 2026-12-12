@@ -1,0 +1,84 @@
+{
+  "built": "2026-12-12 23:38 Asia/Tehran",
+  "shard": "A",
+  "packs": [
+    {
+      "slug": "bearingrul",
+      "title": "Conformal Lower-Bound Remaining Useful Life Alerts for Rolling Bearings: Leave-One-Run-Out and External Validation on NASA IMS, XJTU-SY and FEMTO Features",
+      "host": "Peer Community in Statistics and Machine Learning (PCI StatML)",
+      "portal": "https://statml.peercommunityin.org/",
+      "fallback": "Heliyon (Cell Press / Elsevier)",
+      "fallback_portal": "https://www.editorialmanager.com/heliyon/",
+      "pack": "untouched-packs/bearingrul/برای-ثبت",
+      "files": 24,
+      "trl": "TRL5 — integrated prototype validated on real NASA IMS bearing run-to-failure features in a relevant operational-replay environment (streaming snapshot scoring with latency/drift/failure-case reporting), with external validation on XJTU-SY and FEMTO/PRONOSTIA feature tables. Not plant fleet deployment.",
+      "pci_justify": "PCI StatML fits conformal prediction / ML evaluation methodology on public run-to-failure features; not a plant-deployment case study.",
+      "heliyon_justify": "Heliyon Engineering section accepts reproducible applied-ML studies if PCI recommender capacity or scope fit is insufficient."
+    },
+    {
+      "slug": "twindrift",
+      "title": "Digital-Twin Drift Monitoring with Conformal Residual Bands on NASA PCoE Battery Ageing Cycles: Leave-One-Cell-Out and Cross-Batch External Validation",
+      "host": "Peer Community in Statistics and Machine Learning (PCI StatML)",
+      "portal": "https://statml.peercommunityin.org/",
+      "fallback": "Heliyon (Cell Press / Elsevier)",
+      "fallback_portal": "https://www.editorialmanager.com/heliyon/",
+      "pack": "untouched-packs/twindrift/برای-ثبت",
+      "files": 23,
+      "trl": "TRL5 — integrated prototype validated on real NASA PCoE Li-ion ageing cycles (primary FY08Q4 cells B0005/6/7/18) in a relevant operational-replay environment (cycle-stream twin residual monitoring with latency/drift/failure-case reporting), with external validation on independent NASA PCoE cells from other batches. Not OEM digital-twin plant deployment.",
+      "pci_justify": "PCI StatML matches residual/conformal monitoring and leave-one-unit-out ML evaluation on public ageing trajectories.",
+      "heliyon_justify": "Heliyon is the multidisciplinary OA fallback if PCI StatML declines scope/capacity."
+    },
+    {
+      "slug": "pumpprognosis",
+      "title": "Event-Centered Pump Fault Prognosis on Real Sensor Streams with External Validation on UCI Hydraulic Pump Leakage Labels",
+      "host": "Peer Community in Statistics and Machine Learning (PCI StatML)",
+      "portal": "https://statml.peercommunityin.org/",
+      "fallback": "Heliyon (Cell Press / Elsevier)",
+      "fallback_portal": "https://www.editorialmanager.com/heliyon/",
+      "pack": "untouched-packs/pumpprognosis/برای-ثبت",
+      "files": 24,
+      "trl": "TRL5 — integrated prototype validated on real water-pump sensor data (machine_status NORMAL/RECOVERING/BROKEN) in a relevant operational-replay environment (event-centered streaming scoring around labeled failures with latency/drift/failure-case reporting), with external validation on the independent UCI hydraulic-systems pump-leakage labels. Not plant SCADA deployment.",
+      "pci_justify": "PCI StatML fits supervised anomaly/prognosis evaluation design (event-centered windows, external dataset transfer).",
+      "heliyon_justify": "Heliyon Engineering fallback for applied sensor-ML case study packaging."
+    },
+    {
+      "slug": "pumpsave",
+      "title": "Efficiency Lower-Bound Decision Support for Hydraulic Pumps: UCI Test-Rig Validation with OPSD Heat-Pump and Centrifugal-Pump External Checks",
+      "host": "Peer Community in Statistics and Machine Learning (PCI StatML)",
+      "portal": "https://statml.peercommunityin.org/",
+      "fallback": "Heliyon (Cell Press / Elsevier)",
+      "fallback_portal": "https://www.editorialmanager.com/heliyon/",
+      "pack": "untouched-packs/pumpsave/برای-ثبت",
+      "files": 23,
+      "trl": "TRL5 — integrated prototype validated on real UCI hydraulic-systems efficiency signals (SE/CE/CP) in a relevant operational-replay environment (cycle-stream efficiency lower-bound alerts with latency/drift/failure-case reporting), with external validation on OPSD household heat-pump load and CIRA centrifugal-pump operating days (Zenodo 10.5281/zenodo.15301820). Not plant energy-management deployment.",
+      "pci_justify": "PCI StatML covers conformal regression / decision-threshold evaluation; energy application is secondary to the statistical protocol.",
+      "heliyon_justify": "Heliyon Energy/Engineering fallback if PCI prefers pure-methods framing."
+    },
+    {
+      "slug": "piperisk",
+      "title": "Pipeline Incident Significance Screening on PHMSA Records without Outcome Leakage: Temporal, Leave-One-System-Out and Cross-System External Validation",
+      "host": "Peer Community in Statistics and Machine Learning (PCI StatML)",
+      "portal": "https://statml.peercommunityin.org/",
+      "fallback": "Heliyon (Cell Press / Elsevier)",
+      "fallback_portal": "https://www.editorialmanager.com/heliyon/",
+      "pack": "untouched-packs/piperisk/برای-ثبت",
+      "files": 24,
+      "trl": "TRL5 — integrated prototype validated on real PHMSA pipeline incident records (n=7588) in a relevant operational-replay environment (year-ordered streaming risk scoring with latency/drift/failure-case reporting), with leave-one-system-type-out and external validation transferring a Gas Transmission–trained model to Hazardous Liquids and Gas Distribution incidents. Predictors deliberately exclude cost/release/casualty fields that define SIGNIFICANT. Not operator integrity-management deployment.",
+      "pci_justify": "PCI StatML fits leakage-aware classifier evaluation and domain-shift (GT→HL/GD) external validation on public tabular incidents.",
+      "heliyon_justify": "Heliyon Engineering/Environment fallback for applied safety-analytics packaging."
+    },
+    {
+      "slug": "loadforecast",
+      "title": "Conformal Short-Term Load Forecasting on Open Power System Data: Germany Temporal Replay with Austria and Netherlands External Zero-Shot Checks",
+      "host": "Peer Community in Statistics and Machine Learning (PCI StatML)",
+      "portal": "https://statml.peercommunityin.org/",
+      "fallback": "Heliyon (Cell Press / Elsevier)",
+      "fallback_portal": "https://www.editorialmanager.com/heliyon/",
+      "pack": "untouched-packs/loadforecast/برای-ثبت",
+      "files": 24,
+      "trl": "TRL5 — integrated prototype validated on real Open Power System Data ENTSO-E transparency load series for Germany in a relevant operational-replay environment (hourly streaming forecast with conformal intervals, latency/drift/failure-case reporting), with external zero-shot validation on Austria and Netherlands load series. Not TSO dispatch deployment. Distinct from GridGuard/LoadRecal packs (different claim + series framing).",
+      "pci_justify": "PCI StatML matches conformal forecast evaluation and cross-country external domain-shift tests on public ENTSO-E series.",
+      "heliyon_justify": "Heliyon Energy fallback if PCI capacity/scope is insufficient."
+    }
+  ]
+}

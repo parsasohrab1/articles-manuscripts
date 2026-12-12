@@ -1,0 +1,26 @@
+{
+  "id": "loadforecast",
+  "host": "Peer Community in Statistics and Machine Learning (PCI StatML)",
+  "portal": "https://statml.peercommunityin.org/",
+  "fallback_host": "Heliyon (Cell Press / Elsevier)",
+  "fallback_portal": "https://www.editorialmanager.com/heliyon/",
+  "ms": "loadforecast-PCI-StatML-manuscript.docx",
+  "status": "pack_ready",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "orcid": "[ORCID placeholder — add before submit]",
+  "affiliations": [
+    "Petro Pala Toos, Tehran, Iran",
+    "Parsa International Group, Istanbul, Turkey"
+  ],
+  "trl_note": "TRL5 — integrated prototype validated on real Open Power System Data ENTSO-E transparency load series for Germany in a relevant operational-replay environment (hourly streaming forecast with conformal intervals, latency/drift/failure-case reporting), with external zero-shot validation on Austria and Netherlands load series. Not TSO dispatch deployment. Distinct from GridGuard/LoadRecal packs (different claim + series framing).",
+  "pci_justify": "PCI StatML matches conformal forecast evaluation and cross-country external domain-shift tests on public ENTSO-E series.",
+  "heliyon_justify": "Heliyon Energy fallback if PCI capacity/scope is insufficient.",
+  "apc_pci": "PCI evaluation: free. Peer Community Journal: diamond OA, no APC.",
+  "apc_heliyon": "USD 2,270 (excl. taxes) — published Heliyon OA page (verify at submit).",
+  "product_code_path": "untouched-products/loadforecast/",
+  "product_repo_push": "403 — code kept in articles-manuscripts",
+  "built_for": "untouched-shard-A-dec13",
+  "updated": "2026-12-12 23:38 Asia/Tehran",
+  "executed_by": "AI agent"
+}
