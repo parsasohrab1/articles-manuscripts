@@ -1,0 +1,12 @@
+برداشت برای ثبت — spe-routing → Geoenergy Science and Engineering
+فایل اصلی: SPE-Routing-Geoenergy-manuscript.docx
+پورتال: https://www.editorialmanager.com/geoen/
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Petro Pala Toos, Tehran, Iran
+مسیر APC: اشتراک / بدون Gold OA (SUB-0 — بدون APC)
+TRL3 — architecture/design. Abstract uptime/cost figures are design targets / unverified abstract text only (product repo has README; no runnable simulator packaged).
+پیش‌نیاز: VERIFY SPE Offshore Europe 2027 abstract status. Do not claim 99.97% uptime / 40% cost cut as measured Results. Some GEOEN packs were rejected for rebranding OOS — keep telecom/digitalisation framing explicit. Choose subscription / no Gold OA.
+شکاف: Runnable simulator + public/synthetic link traces with CIs required for TRL4.
+ایجنت پورتال ثبت نمی‌کند.
+پوشه معتبر: retargeted-q1/spe-routing/برای-ثبت
+به‌روز: 2026-12-12 23:52 Asia/Tehran

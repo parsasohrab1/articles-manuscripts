@@ -1,0 +1,6 @@
+Highlights (≤85 characters each):
+• Integrated twin for reformer creep and catalyst life
+• Larson–Miller + composition-based activity tracking
+• Generic single-train methods; no client data disclosed
+• Design targets only — MAPE/warnings not plant-validated
+• Early-warning architecture for single-train methanol plants

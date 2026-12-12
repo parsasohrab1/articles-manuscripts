@@ -1,0 +1,1 @@
+Empirical reliability study of conformal facies prediction sets with well-wise coverage and certified reservoir-fraction bounds on two public log datasets. Distinct framing from the registered StratGuard CAGEO methods paper.

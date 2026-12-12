@@ -1,0 +1,6 @@
+Highlights (≤85 characters each):
+• Split-conformal 90% intervals tested on 120 USGS gauges
+• Mean coverage 0.894; 7% of gauges below 0.85
+• High-flow origin coverage falls vs low-flow states
+• Learned models do not clearly beat persistence at 7-day
+• Report coverage by flow state next to marginal coverage

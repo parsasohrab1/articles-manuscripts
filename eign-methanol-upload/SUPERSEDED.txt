@@ -1,0 +1,7 @@
+SUPERSEDED — do not upload this pack.
+Replaced 2026-12-12 23:52 Asia/Tehran by Q1 fee-free retarget.
+Use instead: retargeted-q1/eign-methanol/برای-ثبت
+Also mirrored at store: artifacts/retargeted-q1-dec13/eign-methanol/
+New journal: Chemical Engineering Journal
+Portal: https://www.editorialmanager.com/cej/
+Reason: planned venue was Scimago Q2 and/or APC-bearing; user requires Scimago-Q1 SUB-0.
