@@ -1,0 +1,11 @@
+{
+  "reject": "ADVEI-D-26-14021",
+  "reason": "Out of AEI scope",
+  "actions": [
+    "Rebuilt full Word manuscript + sidecars from rejected PDF",
+    "Retarget Briefings in Bioinformatics",
+    "Kept UCI leave-one-type-out numbers unchanged"
+  ],
+  "remaining": "Optional: multi-omics extension; not required for registration",
+  "updated": "2026-12-12 12:57 Asia/Tehran"
+}

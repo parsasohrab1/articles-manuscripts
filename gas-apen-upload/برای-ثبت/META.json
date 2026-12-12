@@ -10,7 +10,9 @@
   "portal_id": "JGSE-D-26-02603",
   "status": "registered_do_not_resubmit",
   "pickup_queue": false,
-  "note_fa": "ثبت شده — Decline all انتقال APEN",
+  "note_fa": "APEN رد شده؛ JGSE-D-26-02603 با ادیتور است. Decline انتقال APEN. ثبت مجدد نکنید.",
   "portal": "https://www.editorialmanager.com/jngse/",
-  "updated": "2026-12-12 12:28 Asia/Tehran"
+  "updated": "2026-12-12 12:57 Asia/Tehran",
+  "portal_action_needed": "Decline all APEN transfer offers",
+  "executed_by": "AI agent"
 }

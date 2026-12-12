@@ -20,7 +20,10 @@
     "Unsubmit NED draft",
     "Withdraw NETJOURNAL-D-26-02660"
   ],
-  "status": "pack_ready_no_portal_submit",
+  "status": "pack_ready_needs_portal_cleanup",
   "pickup_queue": false,
-  "note_fa": "اول NED را Unsubmit کنید و ۰۲۶۶۰ را Withdraw کنید؛ نامه را به‌جای MS آپلود نکنید."
+  "note_fa": "پک Annals آماده؛ Withdraw NETJOURNAL-D-26-02660 و Unsubmit NED فقط با تأیید کاربر.",
+  "slice_a": "portal_state_untouched_per_brief",
+  "updated": "2026-12-12 12:57 Asia/Tehran",
+  "executed_by": "AI agent"
 }

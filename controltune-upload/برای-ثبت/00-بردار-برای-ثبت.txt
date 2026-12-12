@@ -1,8 +1,7 @@
-وضعیت 2026-12-12 12:28 Asia/Tehran
-ControlTune — برای ثبت در Journal of Process Control
-رد قبلی: ADVEI-D-26-14089
-شناسه اشتباه فعال: JGGC-D-26-01308 در IJGGC → Withdraw کنید
-مقصد: https://www.editorialmanager.com/jprocont/
+وضعیت 2026-12-12 12:57 Asia/Tehran
+ControlTune — پک JPC آماده؛ پورتال مسدود تا Withdraw
+ژورنال اشتباه فعال: JGGC-D-26-01308
+مقصد پس از Withdraw: Journal of Process Control
 پوشه: controltune-upload/برای-ثبت
-نویسنده: Mohammad Parsa Sohrabi · Petro Pala Toos, Tehran, Iran · oil.ms.sohrabi@gmail.com
-ایجنت پورتال ثبت نمی‌کند.
+manuscript: ControlTune-JPC-manuscript.docx
+اجرا: AI agent (بدون mutate پورتال)

@@ -1,0 +1,16 @@
+{
+  "id": "hydrology-4687792",
+  "mdpi_reject": "HYDROLOGY-4687792",
+  "remediated_registration": "HYDROL90703",
+  "host": "Journal of Hydrology",
+  "status": "registered_do_not_resubmit",
+  "ms_candidates": [
+    "HydroGate-JoH-REALDATA-manuscript.docx",
+    "HydroGate-JoH-from-scratch-manuscript.docx"
+  ],
+  "product_repo": "parsasohrab1/articles-hydrogate-streamflow",
+  "note_fa": "رد MDPI Hydrology قبلاً با HYDROL90703 در JoH پوشش داده شده؛ ثبت مجدد نکنید.",
+  "technical_note": "Negative-result USGS multi-gauge gating benchmark; TRL honesty in product docs/TRL.md",
+  "updated": "2026-12-12 12:57 Asia/Tehran",
+  "executed_by": "AI agent"
+}

@@ -1,0 +1,22 @@
+{
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "id": "ENB-D-26-10855",
+  "reject": "ENB-D-26-10855 Completed-Reject",
+  "host": "Fuel",
+  "alt_hosts": [
+    "Measurement",
+    "Applied Energy"
+  ],
+  "portal": "https://www.editorialmanager.com/jfue/",
+  "ms": "GasTurbine-ACI-Fuel-manuscript.docx",
+  "status": "ready_to_register",
+  "product": "gas-turbine-adaptive-conformal",
+  "do_not_dual": [
+    "Measurement Incomplete drafts of same NOx title"
+  ],
+  "note_fa": "ENB-10855 رد — مقصد Fuel؛ Incompleteهای Measurement را تمیز کنید و دوتایی نفرستید.",
+  "updated": "2026-12-12 12:57 Asia/Tehran",
+  "executed_by": "AI agent"
+}

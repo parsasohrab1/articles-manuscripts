@@ -1,0 +1,6 @@
+وضعیت 2026-12-12 12:57 Asia/Tehran
+CISESI-2026-12-0189 CalDrift — جایگزینی PDF خالی
+مقصد: IEEE Computing in Science and Engineering
+پوشه: cisesi-caldrift-upload/برای-ثبت
+یادداشت: همان شماره CISESI؛ سابمیشن دوم ممنوع.
+اجرا: AI agent

@@ -1,26 +1,8 @@
-وضعیت: ۱۲ دسامبر ۲۰۲۶ — GridGuard آمادهٔ ثبت دستی (ایجنت پورتال ثبت نمی‌کند)
-
-ردها:
-• ADVEI-D-26-14101 و ADVEI-D-26-13970 (Advanced Engineering Informatics)
-• EPSR-D-26-12747 (Electric Power Systems Research — framing نامناسب)
-
-مقصد اصلی: IEEE Access
-پورتال: https://mc.manuscriptcentral.com/ieee-access
-جایگزین در صورت نیاز: Electric Power Components and Systems (EPCS) یا IJEPES — نه EPSR و نه AEI با همین متن
-
-نوع مقاله: Research article
-
-فایل‌های این پوشه:
-• GridGuard-IEEEAccess-manuscript.docx (دست‌نوشتهٔ اصلی)
-• cover-letter.docx، abstract.docx، highlights.docx، keywords.docx، declaration.docx
-• figures/ و f1.png … f7.png
-• META.json و REJECT_REMEDIATION.json
-
-قبل از Approve در پورتال:
-۱) پیش‌نویس باز EPSR/AEI برای همین مطالعه نباشد.
-۲) اعداد فقط از results.json — دادهٔ UCI شبیه‌سازی چهارگره؛ بدون PMU/SCADA.
-۳) TRL: اعتبارسنجی شبیه‌ساز عمومی (TRL ۵ محیط شبیه‌ساز) — نه میدان.
-
-نویسنده: Mohammad Parsa Sohrabi
-وابستگی: Petro Pala Toos, Tehran, Iran
-ایمیل: oil.ms.sohrabi@gmail.com
+وضعیت 2026-12-12 12:57 Asia/Tehran
+GridGuard — برای ثبت IEEE Access
+رد: ADVEI + EPSR-D-26-12747
+مقصد: IEEE Access (alt: EPCS / IJEPES)
+پوشه: gridguard-upload/برای-ثبت
+manuscript: GridGuard-IEEEAccess-manuscript.docx
+یادداشت: Decline انتقال AEI؛ به EPSR/AEI برنگردید.
+اجرا: AI agent

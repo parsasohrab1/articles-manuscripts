@@ -1,0 +1,12 @@
+{
+  "rejects": [
+    "ENB-D-26-10731",
+    "ENB-D-26-10852"
+  ],
+  "actions": [
+    "Retarget BSERT after portal-verified ENB rejects",
+    "Pack full measured manuscript from hvac-opening-hours",
+    "Remove obsolete dual-submit warning against still-active ENB file"
+  ],
+  "updated": "2026-12-12 12:57 Asia/Tehran"
+}
