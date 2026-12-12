@@ -1,10 +1,13 @@
 برداشت برای ثبت — avguard → Safety Science
-فایل اصلی: AvGuard-NTSB-claims-manuscript.docx
+عنوان: What Share of Field Values Stated by a Language Model Match the NTSB Record? A Sample of Public Occurrence Narratives
+فایل اصلی (anonymized): AvGuard-NTSB-claims-manuscript.docx
+Title page: TITLE-PAGE-author-details.docx (+ .txt/.md)
 پورتال: https://www.editorialmanager.com/safsci/
 نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
 وابستگی: Parsa International Group, Istanbul, Türkiye · Petro Pala Toos
-TRL4 — public NTSB pre-2008 narratives (sample of 200) plus full-database verifier outputs in results.json from articles-avguard-grounding; no operational ATC claims.
-پیش‌نیاز کاربر: No active journal submission found in Gmail for this framing.
-شکاف باقی: Confirm repository visibility before submission; larger LLM comparison optional.
+Peer review: double anonymized — title page جدا؛ نسخه WITH-AUTHORS را به‌عنوان MS آپلود نکنید.
+TRL4 — public NTSB pre-2008 narratives (sample of 200) plus full-database verifier outputs in results.json; no operational ATC claims.
+پیش‌نیاز کاربر: No active journal submission found in Gmail for this framing. | Confirm repository visibility.
+شکاف: Graphical abstract encouraged — use figures/fig1.png; ORCID not in registry.
 ایجنت پورتال ثبت نمی‌کند.
-به‌روز: 2026-12-12 15:28 Asia/Tehran
+به‌روز: 2026-12-12 17:31 Asia/Tehran

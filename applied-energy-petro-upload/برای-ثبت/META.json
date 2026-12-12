@@ -21,6 +21,13 @@
     "Synthetic generator in SRS is illustrative, not a measured campaign."
   ],
   "built_for": "remaining-packs-shard-C-dec12",
-  "updated": "2026-12-12 15:26 Asia/Tehran",
-  "executed_by": "AI agent (shard C)"
+  "updated": "2026-12-12 17:31 Asia/Tehran",
+  "executed_by": "AI agent (title-page JCP/Safety Science)",
+  "title_page": "TITLE-PAGE-author-details.docx",
+  "peer_review": "single anonymized",
+  "orcid": "not available in registry",
+  "word_count_approx": 1204,
+  "missing_optional": [
+    "graphical abstract (encouraged)"
+  ]
 }

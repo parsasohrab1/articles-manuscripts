@@ -13,8 +13,20 @@
   "gaps": "Confirm repository visibility before submission; larger LLM comparison optional.",
   "built_for": "remaining-packs-dec12-shard-A",
   "shard": "A",
-  "updated": "2026-12-12 15:28 Asia/Tehran",
-  "executed_by": "AI agent",
+  "updated": "2026-12-12 17:31 Asia/Tehran",
+  "executed_by": "AI agent (title-page JCP/Safety Science)",
   "source_manuscript": "avguard-ntsb-claims/avguard-ntsb-claims-manuscript.docx",
-  "product_repo": "https://github.com/parsasohrab1/articles-avguard-grounding"
+  "product_repo": "https://github.com/parsasohrab1/articles-avguard-grounding",
+  "title": "What Share of Field Values Stated by a Language Model Match the NTSB Record? A Sample of Public Occurrence Narratives",
+  "title_page": "TITLE-PAGE-author-details.docx",
+  "ms_anonymised": "AvGuard-NTSB-claims-manuscript-ANONYMISED.docx",
+  "ms_with_authors_archive": "AvGuard-NTSB-claims-manuscript-WITH-AUTHORS.docx",
+  "peer_review": "double anonymized",
+  "orcid": "not available in registry",
+  "word_count_approx": 1168,
+  "keywords_file": "keywords.docx",
+  "graphical_abstract_candidate": "figures/fig1.png",
+  "missing_optional": [
+    "upload fig1.png separately as graphical abstract (encouraged)"
+  ]
 }
