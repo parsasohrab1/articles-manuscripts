@@ -1,0 +1,223 @@
+آدرس پک‌های باقیمانده برای ثبت — ۱۷ پک آماده + ۱ ثبت‌شده — 2026-12-12 Asia/Tehran
+پوشه محلی: articles-products-dev\دسته-باقیمانده-برای-ثبت\<slug>
+ایجنت پورتال ثبت نمی‌کند. TRL هر پک صادقانه در خود پک و در همین فهرست آمده است.
+
+Universe: remaining-universe-dec12.md · idx % 3 == 0
+
+════════════════════════════════════
+شارد A — pack_ready
+════════════════════════════════════
+
+- adwr-jhe
+  پوشه: adwr-jhe-upload/برای-ثبت
+  وضعیت: pack_ready
+  مقصد: Journal of Hydrologic Engineering (ASCE)
+  پورتال: https://ascelibrary.org/journal/jhyeff
+  فایل‌ها: 8
+  TRL: TRL4 — USGS 120 gauge (از ADWR-D-26-02170)
+  پیش‌نیاز: به ADWR برنگردید؛ با HydroGate HYDROL90703 دوگانه نفرستید
+  یادداشت: رد ADWR به‌خاطر applied؛ بازنویسی برای JHE
+  sync: artifacts/remaining-packs-dec12/adwr-jhe/
+
+- avguard
+  پوشه: avguard-upload/برای-ثبت
+  وضعیت: pack_ready
+  مقصد: Safety Science
+  پورتال: https://www.editorialmanager.com/safsci/
+  فایل‌ها: 17
+  TRL: TRL4 — NTSB عمومی + results.json
+  پیش‌نیاز: ارسال ژورنالی فعال در Gmail دیده نشد
+  یادداشت: با UAVGuard (Measurement MEAS-D-26-26938) قاطی نشود
+  sync: artifacts/remaining-packs-dec12/avguard/
+
+- eign-methanol
+  پوشه: eign-methanol-upload/برای-ثبت
+  وضعیت: pack_ready
+  مقصد: Chemical Engineering Research and Design
+  پورتال: https://www.editorialmanager.com/cherd/
+  فایل‌ها: 9
+  TRL: TRL3 — طراحی/روش؛ اعداد هدف طراحی‌اند نه اندازه‌گیری کارخانه
+  پیش‌نیاز: وضعیت کنفرانس EIGN-2027 را قبل از full paper تأیید کنید
+  یادداشت: داده محرمانه آپادانا افشا نشده
+  sync: artifacts/remaining-packs-dec12/eign-methanol/
+
+- inescape
+  پوشه: inescape-upload/برای-ثبت
+  وضعیت: pack_ready
+  مقصد: Artificial Intelligence in Medicine
+  پورتال: https://www.editorialmanager.com/aiim/
+  فایل‌ها: 17
+  TRL: TRL5 گذشته‌نگر برای ماژول پیش‌آگهی (LOCO، n=391)
+  پیش‌نیاز: چکیده AIMed 2027 under_review — سیاست انتشار دوگانه را تأیید کنید
+  یادداشت: validation JSON داخل پک است
+  sync: artifacts/remaining-packs-dec12/inescape/
+
+- lnp-stereo
+  پوشه: lnp-stereo-upload/برای-ثبت
+  وضعیت: pack_ready
+  مقصد: Journal of Chemical Information and Modeling
+  پورتال: https://pubs.acs.org/journal/jcisd8
+  فایل‌ها: 9
+  TRL: TRL3–4 مقدماتی — تک‌seed؛ در این محیط دوباره اجرا نشد
+  پیش‌نیاز: AiMH 2027 VERIFY؛ بررسی وکیل پتنت برای featurisation استریو
+  یادداشت: از IPIND / JMADE جداست
+  sync: artifacts/remaining-packs-dec12/lnp-stereo/
+
+- spe-routing
+  پوشه: spe-routing-upload/برای-ثبت
+  وضعیت: pack_ready
+  مقصد: Journal of Petroleum Exploration and Production Technology
+  پورتال: https://link.springer.com/journal/13202
+  فایل‌ها: 9
+  TRL: TRL3 — طراحی؛ uptime/هزینه abstract به Results ارتقا داده نشد
+  پیش‌نیاز: وضعیت چکیده SPE OE 2027 را تأیید کنید
+  یادداشت: ادعای ۹۹٫۹۷٪ uptime بدون شواهد runnable ممنوع
+  sync: artifacts/remaining-packs-dec12/spe-routing/
+
+منبع فهرست: internal/remaining-universe-dec12.md (شارد B = index mod 3 == 1)
+
+════════════════════════════════════
+شارد B — شش پک pack_ready
+════════════════════════════════════
+
+- adwr-streamflow
+  پوشه: adwr-streamflow-upload/برای-ثبت
+  وضعیت: pack_ready
+  مقصد: Journal of Hydrologic Engineering (ASCE)
+  پورتال: https://ascelibrary.org/journal/jhyeff
+  فایل‌ها: 15
+  پیش‌نیاز: ورود ASCE را تأیید کنید؛ به ADWR برنگردید؛ با JoH/HydroGate (HYDROL90703) دوگانه نفرستید
+  TRL: TRL4 — پوشش conformal روی USGS
+  یادداشت: framing جدا از مقاله HydroGate ثبت‌شده در JoH
+
+- cart
+  پوشه: cart-upload/برای-ثبت
+  وضعیت: pack_ready
+  مقصد: Cytotherapy
+  پورتال: https://www.editorialmanager.com/jcty/
+  فایل‌ها: 11
+  پیش‌نیاز: قوانین ISCT برای abstract شماره 4620070 را قبل از ثبت ژورنال بررسی کنید (ویرایش تا 2027-01-14)
+  TRL: TRL5 نرم‌افزاری روی داده مصنوعی — نه اعتبارسنجی بالینی
+  یادداشت: شواهد از barekat-Advanced-Cell-Therapy-Products / trl5_report.json
+
+- global-eor
+  پوشه: global-eor-upload/برای-ثبت
+  وضعیت: pack_ready
+  مقصد: Journal of Petroleum Exploration and Production Technology
+  پورتال: https://www.editorialmanager.com/pept/
+  فایل‌ها: 9
+  پیش‌نیاز: قوانین Global Energy Show را بررسی کنید؛ با EGYR-D-26-05440 (EORScreen) دوگانه نفرستید
+  TRL: TRL3–4 مطالعه طراحی — بدون ادعای نتیجه میدانی
+  یادداشت: اهداف ۱۲–۱۵٪ بازیافت اندازه‌گیری نشده‌اند
+
+- intellisys-uav
+  پوشه: intellisys-uav-upload/برای-ثبت
+  وضعیت: pack_ready
+  مقصد: Journal of Intelligent & Robotic Systems
+  پورتال: https://www.editorialmanager.com/jirs/
+  فایل‌ها: 10
+  پیش‌نیاز: قوانین IntelliSys 2027 را بررسی کنید؛ با UAVGuard/Measurement قاطی نشود
+  TRL: TRL3–4 شبیه‌سازی ۴۰۰ سناریو اجرا شد — بدون پرواز/HIL
+  یادداشت: results.json + mission_decision_data.csv در پک
+
+- neuropredict
+  پوشه: neuropredict-upload/برای-ثبت
+  وضعیت: pack_ready
+  مقصد: Journal of Medical Systems
+  پورتال: https://www.editorialmanager.com/jmeds/
+  فایل‌ها: 10
+  پیش‌نیاز: قوانین Global Summit را بررسی کنید؛ ادعای اعتبارسنجی بالینی نکنید
+  TRL: TRL4 روش/اثبات مفهوم — داده الگو‌محور نه کوهورت مجوزدار
+  یادداشت: REAL_DATA_SOURCES.md محدودیت صادقانه را ثبت می‌کند
+
+- stratguard-reliability
+  پوشه: stratguard-reliability-upload/برای-ثبت
+  وضعیت: pack_ready
+  مقصد: Petroleum Geoscience
+  پورتال: https://www.editorialmanager.com/pg/
+  فایل‌ها: 18
+  پیش‌نیاز: هم‌پوشانی متن با CAGEO-D-26-02428 را قبل از ثبت چک کنید
+  TRL: TRL4–5 روی چاه‌های عمومی SEG/FORCE
+  یادداشت: framing اعتمادپذیری جدا از پک ثبت‌شده StratGuard در CAGEO
+
+════════════════════════════════════
+آرتیفکت استور (همگام‌سازی لپ‌تاپ)
+════════════════════════════════════
+artifacts/remaining-packs-dec12/adwr-streamflow/
+artifacts/remaining-packs-dec12/cart/
+artifacts/remaining-packs-dec12/global-eor/
+artifacts/remaining-packs-dec12/intellisys-uav/
+artifacts/remaining-packs-dec12/neuropredict/
+artifacts/remaining-packs-dec12/stratguard-reliability/
+
+جهان باقی‌مانده: internal/remaining-universe-dec12.md (۱۸ مورد؛ C = index mod 3 == 2)
+
+════════════════════════════════════
+شارد C — برای ثبت (۵) + ثبت‌شده (۱)
+════════════════════════════════════
+
+- applied-energy-petro
+  پوشه: applied-energy-petro-upload/برای-ثبت
+  وضعیت: pack_ready
+  مقصد: Journal of Cleaner Production
+  پورتال: https://www.editorialmanager.com/jclepro/
+  فایل‌ها: 13
+  TRL: ۳–۴ طراحی/روش (MAPE<5٪ هدف طراحی است نه اندازه‌گیری‌شده)
+  پیش‌نیاز: با پک ccus (همان محصول iEMS) فقط یکی را ثبت کنید
+  یادداشت: از Applied Energy به‌خاطر مقالات فعال دیگر اجتناب شد
+
+- ccus
+  پوشه: ccus-upload/برای-ثبت
+  وضعیت: pack_ready_mutex_with_applied-energy-petro
+  مقصد: Carbon Capture Science & Technology
+  پورتال: https://www.editorialmanager.com/ccst/
+  فایل‌ها: 12
+  TRL: ۳–۴ طراحی
+  پیش‌نیاز: اگر JCP ثبت شد این را نفرستید؛ قوانین دوگانه‌ی چکیده CCUS ۲۰۲۷ را چک کنید
+  یادداشت: همان خانوادهٔ منواسکریپت iEMS
+
+- healthinfo
+  پوشه: healthinfo-upload/برای-ثبت
+  وضعیت: pack_ready
+  مقصد: BMC Medical Informatics and Decision Making
+  پورتال: https://bmcmedinformdecismak.biomedcentral.com/
+  فایل‌ها: 13
+  TRL: ۴ نرم‌افزار/روش (ادعای بالینی نیست)
+  پیش‌نیاز: چکیده HEALTHINFO ۲۰۲۷؛ ژنومیکس/پوشیدنی ادعا نشود؛ APC را در نظر بگیرید
+  یادداشت: تست واحد metrics = ۲ پاس
+
+- ioch
+  پوشه: ioch-upload/برای-ثبت
+  وضعیت: pack_ready
+  مقصد: SLAS Technology
+  پورتال: https://mc.manuscriptcentral.com/slas
+  فایل‌ها: 15
+  TRL: نرم‌افزار ۴–۵ فقط روی دادهٔ شبیه‌سازی‌شده؛ محصول تشخیصی همچنان ۴
+  پیش‌نیاز: قوانین چکیده IOCH؛ CSV خلبان را بدون provenance واقعی جا نزنید
+  یادداشت: اجرای مجدد trl5_validation = ۱۴/۱۴ PASS (شبیه‌سازی)
+
+- nuclear-openset
+  پوشه: nuclear-openset-upload/برای-ثبت
+  وضعیت: pack_ready
+  مقصد: Nuclear Engineering and Design
+  پورتال: https://www.editorialmanager.com/nued/
+  فایل‌ها: 21
+  TRL: ۴ شبیه‌ساز NPPAD (نه نیروگاه واقعی)
+  پیش‌نیاز: وضعیت Frontiers را با ARTICLE محصول چک کنید؛ با npp-hmi قاطی نشود
+  یادداشت: تست واحد openset = ۲ پاس؛ اعداد NPPAD اینجا دوباره اجرا نشد
+
+- xai-clinical
+  پوشه: xai-clinical-upload/برای-ثبت
+  وضعیت: registered_do_not_resubmit
+  مقصد: Engineering Applications of Artificial Intelligence
+  پورتال: https://www.editorialmanager.com/eaai/
+  فایل‌ها: 14
+  شناسه: EAAI-26-40341
+  یادداشت: تأیید Gmail ۲۰۲۶-۱۲-۰۳ — ارسال مجدد نکنید؛ پک فقط بایگانی/تکمیل Incomplete
+
+════════════════════════════════════
+PRها
+════════════════════════════════════
+- manuscripts: https://github.com/parsasohrab1/articles-manuscripts/pull/8
+- i-petro registry: شاخه cursor/remaining-packs-shard-c-registry-84e6
+

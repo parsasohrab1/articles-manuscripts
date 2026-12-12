@@ -1,0 +1,33 @@
+{
+  "id": "applied-energy-petro",
+  "title": "Design of Real-Time Energy Forecasting and Carbon Accounting System for Petrochemical Units Using Virtual Sample Generation",
+  "host": "Journal of Cleaner Production",
+  "portal": "https://www.editorialmanager.com/jclepro/",
+  "ms": "iEMS-JCP-manuscript.docx",
+  "status": "pack_ready",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "trl_note": "TRL 3–4 design/methods paper: architecture + VSG/ELM/LSTM design targets; MAPE<5% is a requirement target, not a measured plant result.",
+  "field": "energy",
+  "justify": "JCP publishes industrial cleaner-production and energy/carbon management system design papers; OA is optional. Applied Energy is avoided here because other APEN manuscripts are already active and this work is design-stage, not plant-validated.",
+  "pre_steps": [
+    "Do NOT dual-submit with ccus pack (same iEMS product) — choose one journal host.",
+    "Confirm Gmail has no live full-paper submission of this exact title.",
+    "State clearly in cover letter that MAPE<5% is a design target."
+  ],
+  "remaining_gaps": [
+    "No real plant validation dataset in pack.",
+    "Synthetic generator in SRS is illustrative, not a measured campaign."
+  ],
+  "built_for": "remaining-packs-shard-C-dec12",
+  "updated": "2026-12-12 17:31 Asia/Tehran",
+  "executed_by": "AI agent (title-page JCP/Safety Science)",
+  "title_page": "TITLE-PAGE-author-details.docx",
+  "peer_review": "single anonymized",
+  "orcid": "not available in registry",
+  "word_count_approx": 1204,
+  "missing_optional": [
+    "graphical abstract (encouraged)"
+  ]
+}

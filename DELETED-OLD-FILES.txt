@@ -1,0 +1,101 @@
+﻿DELETED-OLD-FILES — 2026-12-12 13:34 Asia/Tehran
+Folder: C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev
+Policy: removed superseded/orphan copies inside *-upload\برای-ثبت not present on articles-manuscripts/main; dated registry copies; root *-upload.rar pack duplicates; orphan in corrected-Word folder not on main.
+Did NOT delete: .git, repos\, product repos, paths outside this folder, or anything that still exists on main.
+Count: 6
+Excel overwrite OK: True
+
+C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\gridguard-upload\برای-ثبت\GridGuard-EPSR-manuscript.docx
+C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\uavguard-upload\برای-ثبت\UAVGuard-acknowledgments.docx
+C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\uavguard-upload\برای-ثبت\UAVGuard-Measurement-manuscript-blind.docx
+C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\uavguard-upload\برای-ثبت\UAVGuard-Measurement-manuscript-blind.zip
+C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\uavguard-upload\برای-ثبت\UAVGuard-title-page.docx
+C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\فایل مقالات اصلاح شده\نسخه-ارسالی-الزویر.rar
+
+Note: نسخه-ارسالی-الزویر.rar was a local archive; main has folder فایل مقالات اصلاح شده\نسخه-ارسالی-الزویر\ (restored from main).
+
+# Refresh *-upload/برای-ثبت from store artifacts/next-20-packs-dec12 — 2026-12-12 15:20:32 Asia/Tehran
+SYNCED_READY	omicsguard	files=14	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\omicsguard-upload\برای-ثبت
+SYNCED_READY	leakgraph	files=37	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\leakgraph-upload\برای-ثبت
+SYNCED_READY	telecare	files=13	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\telecare-upload\برای-ثبت
+SYNCED_READY	damops	files=33	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\damops-upload\برای-ثبت
+SYNCED_READY	gasturbine-fuel	files=21	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\gasturbine-fuel-upload\برای-ثبت
+SYNCED_READY	hvac	files=25	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\hvac-upload\برای-ثبت
+SYNCED_READY	pgx-jimh	files=36	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\pgx-jimh-upload\برای-ثبت
+SYNCED_READY	media-imagingqc	files=9	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\media-imagingqc-upload\برای-ثبت
+SYNCED_READY	cisesi-caldrift	files=9	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\cisesi-caldrift-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\srmg-melt-index-upload\برای-ثبت
+SYNCED_FILLER	srmg-melt-index	files=7	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\srmg-melt-index-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\explainguard-upload\برای-ثبت
+SYNCED_FILLER	explainguard	files=7	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\explainguard-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\apexasset-upload\برای-ثبت
+SYNCED_FILLER	apexasset	files=7	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\apexasset-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\fidps-upload\برای-ثبت
+SYNCED_FILLER	fidps	files=7	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\fidps-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\qrng-audit-upload\برای-ثبت
+SYNCED_FILLER	qrng-audit	files=8	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\qrng-audit-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\readmitcal-upload\برای-ثبت
+SYNCED_FILLER	readmitcal	files=7	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\readmitcal-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\wearshift-upload\برای-ثبت
+SYNCED_FILLER	wearshift	files=7	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\wearshift-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\stretchwatch-upload\برای-ثبت
+SYNCED_FILLER	stretchwatch	files=7	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\stretchwatch-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\qshot-upload\برای-ثبت
+SYNCED_FILLER	qshot	files=7	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\qshot-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\qgrid-upload\برای-ثبت
+SYNCED_FILLER	qgrid	files=7	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\qgrid-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\isci-clinical-upload\برای-ثبت
+SYNCED_FILLER	isci-clinical	files=7	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\isci-clinical-upload\برای-ثبت
+
+# Refresh *-upload/برای-ثبت from store artifacts/remaining-packs-dec12 — 2026-12-12 15:34:50 Asia/Tehran
+# Batch folder: C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\دسته-باقیمانده-برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\adwr-jhe-upload\برای-ثبت
+SYNCED_FILLER	adwr-jhe	files=8	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\adwr-jhe-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\adwr-streamflow-upload\برای-ثبت
+SYNCED_FILLER	adwr-streamflow	files=15	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\adwr-streamflow-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\applied-energy-petro-upload\برای-ثبت
+SYNCED_FILLER	applied-energy-petro	files=13	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\applied-energy-petro-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\avguard-upload\برای-ثبت
+SYNCED_FILLER	avguard	files=17	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\avguard-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\cart-upload\برای-ثبت
+SYNCED_FILLER	cart	files=11	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\cart-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\ccus-upload\برای-ثبت
+SYNCED_FILLER	ccus	files=12	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\ccus-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\eign-methanol-upload\برای-ثبت
+SYNCED_FILLER	eign-methanol	files=9	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\eign-methanol-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\global-eor-upload\برای-ثبت
+SYNCED_FILLER	global-eor	files=9	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\global-eor-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\healthinfo-upload\برای-ثبت
+SYNCED_FILLER	healthinfo	files=13	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\healthinfo-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\inescape-upload\برای-ثبت
+SYNCED_FILLER	inescape	files=17	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\inescape-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\intellisys-uav-upload\برای-ثبت
+SYNCED_FILLER	intellisys-uav	files=10	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\intellisys-uav-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\ioch-upload\برای-ثبت
+SYNCED_FILLER	ioch	files=15	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\ioch-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\lnp-stereo-upload\برای-ثبت
+SYNCED_FILLER	lnp-stereo	files=9	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\lnp-stereo-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\neuropredict-upload\برای-ثبت
+SYNCED_FILLER	neuropredict	files=10	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\neuropredict-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\nuclear-openset-upload\برای-ثبت
+SYNCED_FILLER	nuclear-openset	files=21	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\nuclear-openset-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\spe-routing-upload\برای-ثبت
+SYNCED_FILLER	spe-routing	files=9	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\spe-routing-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\stratguard-reliability-upload\برای-ثبت
+SYNCED_FILLER	stratguard-reliability	files=18	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\stratguard-reliability-upload\برای-ثبت
+CREATED	C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\xai-clinical-upload\برای-ثبت
+SYNCED_FILLER	xai-clinical	files=15	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\xai-clinical-upload\برای-ثبت
+# Deleted superseded: 0
+
+
+# Mirror sync remaining-packs-dec12 (eign-methanol, applied-energy-petro, avguard) — 2026-12-12 17:33:51 Asia/Tehran
+Source: C:\Users\asus\AppData\Local\Cursor\AgentStores\cursor_agent_stores\bc-e09a7ff0-2ccf-452f-8813-dc21cad06c08\files\artifacts\remaining-packs-dec12\<slug>\
+Targets: دسته-باقیمانده-برای-ثبت\<slug>\ and <slug>-upload\برای-ثبت\
+Also copied: docs\EIGN-novelty-statement-fa.txt and docs\REMAINING-PACKS-DEC12.txt -> root
+DELETED_COUNT=0 (no superseded local files)
+SYNCED	دسته/eign-methanol	files=12	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\دسته-باقیمانده-برای-ثبت\eign-methanol
+SYNCED	upload/eign-methanol	files=12	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\eign-methanol-upload\برای-ثبت
+SYNCED	دسته/applied-energy-petro	files=16	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\دسته-باقیمانده-برای-ثبت\applied-energy-petro
+SYNCED	upload/applied-energy-petro	files=16	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\applied-energy-petro-upload\برای-ثبت
+SYNCED	دسته/avguard	files=27	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\دسته-باقیمانده-برای-ثبت\avguard
+SYNCED	upload/avguard	files=27	->C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev\avguard-upload\برای-ثبت
