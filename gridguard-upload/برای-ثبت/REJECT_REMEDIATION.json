@@ -1,0 +1,26 @@
+{
+  "reject_reasons": [
+    "AEI: not engineering-knowledge formalization / novelty for Informatics",
+    "EPSR-D-26-12747: content does not match journal interests (simulated conformal study)"
+  ],
+  "remediations_applied": [
+    "Retarget primary host to IEEE Access (power/AI decision-support framing)",
+    "Strengthen Introduction/Discussion engineering triage policy wording",
+    "Class-conditional metrics from mature outputs/results.json unchanged",
+    "Honest TRL limit documented per docs/TRL.md"
+  ],
+  "residual_gaps": [
+    "No open PMU/SCADA validation — do not claim field TRL 5"
+  ],
+  "figs": [
+    "f1.png",
+    "f2.png",
+    "f3.png",
+    "f4.png",
+    "f5.png",
+    "f6.png",
+    "f7.png"
+  ],
+  "ms": "GridGuard-IEEEAccess-manuscript.docx",
+  "source_results": "/agent/repos/_reject-mature-5/articles-GridGuard/outputs/results.json"
+}

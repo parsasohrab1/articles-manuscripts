@@ -1,0 +1,28 @@
+{
+  "id": "damops",
+  "reject": "HYDROL90741 (Journal of Hydrology)",
+  "reject_notes": [
+    "Insufficient scientific impact / significance for JoH"
+  ],
+  "status": "needs_registration",
+  "fully_registered": false,
+  "host": "Journal of Water Resources Planning and Management (ASCE)",
+  "portal": "https://www.editorialmanager.com/JRNWRENG/",
+  "do_not_submit": [
+    "Journal of Hydrology same framing"
+  ],
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "ms": "DamOps-JWRPM-manuscript.docx",
+  "trl": 4,
+  "trl_note": "ResOpsUS retrospective simulation; TRL 5 not claimed",
+  "dataset": "ResOpsUS DOI 10.5281/zenodo.5367383",
+  "pickup_queue": false,
+  "remediations_applied": [
+    "Retarget from JoH to JWRPM ASCE with planning/decision framing",
+    "Table 1 and discussion use ResOpsUS research/results.json metrics only",
+    "REJECT_REMEDIATION quantifies cost/reliability deltas per dam"
+  ],
+  "updated": "2026-12-12"
+}
