@@ -1,0 +1,16 @@
+{
+  "id": "global-eor",
+  "title": "AI-Based Optimization of Gas, Chemical, and Steam Injection for Enhanced Oil Recovery: Reservoir Simulation Design Study",
+  "host": "Journal of Petroleum Exploration and Production Technology",
+  "portal": "https://www.editorialmanager.com/pept/",
+  "ms": "iEOR-Optimization-Design-manuscript.docx",
+  "status": "pack_ready",
+  "trl_note": "TRL3–4 design study; simulated data only; design targets not measured.",
+  "gmail_check": "EGYR-D-26-05440 is sibling field-sets paper; GEOEN47559 rejected for that sibling.",
+  "pre_steps_user": "VERIFY Global Energy Show concurrent-journal rules; avoid dual with EGYR EORScreen.",
+  "remaining_gaps": "No executed closed-loop simulation or history-matched field case; cannot honestly claim TRL5.",
+  "journal_justification": "Fits petroleum methods/design papers; allows honest TRL3–4 without predatory venue.",
+  "updated": "2026-12-12 15:29 Asia/Tehran",
+  "executed_by": "AI agent",
+  "shard": "B"
+}

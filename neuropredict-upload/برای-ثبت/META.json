@@ -1,0 +1,16 @@
+{
+  "id": "neuropredict",
+  "title": "NeuroPredict-AI: An Explainable Multimodal Clinical Decision Support Framework for Neurodegenerative Disease Risk Assessment",
+  "host": "Journal of Medical Systems",
+  "portal": "https://www.editorialmanager.com/jmeds/",
+  "ms": "NeuroPredict-AI-manuscript.docx",
+  "status": "pack_ready",
+  "trl_note": "TRL4 methods/PoC; pattern-inspired data; not clinical validation.",
+  "gmail_check": "Global Summit abstract path; no JMS full-paper mail found.",
+  "pre_steps_user": "VERIFY conference abstract vs journal rules; keep TRL4 honesty.",
+  "remaining_gaps": "Licensed cohort eval with CIs, clinician usability, regulatory path.",
+  "journal_justification": "Medical systems/CDSS methods journal; fits PoC without predatory venue.",
+  "updated": "2026-12-12 15:29 Asia/Tehran",
+  "executed_by": "AI agent",
+  "shard": "B"
+}

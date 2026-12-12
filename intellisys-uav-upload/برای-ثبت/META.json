@@ -1,0 +1,17 @@
+{
+  "id": "intellisys-uav",
+  "title": "Multi-Mode Adaptive Decision System for UAV Missions: Design and Simulation Study",
+  "host": "Journal of Intelligent & Robotic Systems",
+  "portal": "https://www.editorialmanager.com/jirs/",
+  "ms": "Mili-UAV-Decision-manuscript.docx",
+  "status": "pack_ready",
+  "trl_note": "TRL3–4 simulation study; 400 scenarios executed this run; no flight/HIL.",
+  "gmail_check": "No conflicting Measurement dual; UAVGuard is different paper.",
+  "pre_steps_user": "VERIFY IntelliSys conference vs journal rules.",
+  "remaining_gaps": "Expert labels, STM32 HIL latency, flight tests absent.",
+  "journal_justification": "Robotics/autonomy journal fit for UAV decision simulation methods.",
+  "evidence_added": "Executed generate_mission_data.py + validate_scoring.py; results.json",
+  "updated": "2026-12-12 15:29 Asia/Tehran",
+  "executed_by": "AI agent",
+  "shard": "B"
+}

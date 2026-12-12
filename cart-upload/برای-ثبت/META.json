@@ -1,0 +1,17 @@
+{
+  "id": "cart",
+  "title": "An Explainable Platform for Designing and Simulating Personalized CAR-T Cell Therapies",
+  "host": "Cytotherapy",
+  "portal": "https://www.editorialmanager.com/jcty/",
+  "ms": "CAR-T-Explainable-Platform-manuscript.docx",
+  "status": "pack_ready",
+  "trl_note": "Software TRL5 (synthetic operational environment). Not clinical TRL6.",
+  "gmail_check": "ISCT abstract 4620070 submitted; no Cytotherapy full-paper mail found.",
+  "pre_steps_user": "VERIFY ISCT rules before Cytotherapy submit; keep synthetic-only honesty.",
+  "remaining_gaps": "No real CAR-T outcomes; CRS/neurotoxicity not learned; clinician usability not done.",
+  "journal_justification": "ISCT official journal; matches cell-therapy software methods after conference abstract.",
+  "product_repo": "https://github.com/parsasohrab1/barekat-Advanced-Cell-Therapy-Products",
+  "updated": "2026-12-12 15:29 Asia/Tehran",
+  "executed_by": "AI agent",
+  "shard": "B"
+}

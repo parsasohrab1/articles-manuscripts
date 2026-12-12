@@ -1,0 +1,16 @@
+{
+  "id": "stratguard-reliability",
+  "title": "How Reliable Are Conformal Facies Sets? Well-by-Well Coverage and Certified Reservoir-Fraction Bounds on SEG 2016 and FORCE 2020 Well Logs",
+  "host": "Petroleum Geoscience",
+  "portal": "https://www.editorialmanager.com/pg/",
+  "ms": "StratGuard-Facies-Reliability-manuscript.docx",
+  "status": "pack_ready",
+  "trl_note": "TRL4–5 on public wells; reliability analysis with measured tables/figures.",
+  "gmail_check": "CAGEO-D-26-02428 active sibling — different framing; Energy Geoscience rejected earlier.",
+  "pre_steps_user": "Check overlap with CAGEO StratGuard before submit.",
+  "remaining_gaps": "Per-facies coverage; more basins; field pilot not done.",
+  "journal_justification": "Petroleum geoscience audience for facies reliability; avoids CAGEO dual and rejected Energy Geoscience SI.",
+  "updated": "2026-12-12 15:29 Asia/Tehran",
+  "executed_by": "AI agent",
+  "shard": "B"
+}

@@ -1,0 +1,20 @@
+{
+  "n_scenarios": 400,
+  "seed": 2026,
+  "mean_decision_confidence": 0.5866,
+  "meets_performance_spec_rate": 0.06,
+  "is_optimal_decision_rate": 0.0,
+  "mode_counts": {
+    "pursuit": 155,
+    "loiter": 85,
+    "return_home": 55,
+    "reconnaissance": 48,
+    "surveillance": 31,
+    "engagement": 26
+  },
+  "python_vs_csv_mode_consistency_pct": 96.75,
+  "ground_truth_note": "is_optimal_decision and meets_performance_spec use heuristic labels in the generator \u2014 NOT expert operator annotations. Consistency % is Python re-score vs CSV selected_mode, not accuracy vs experts.",
+  "hardware": "STM32H7 target specified; HIL latency not measured in this run",
+  "executed_by": "AI agent shard B",
+  "executed_at": "2026-12-12 15:29 Asia/Tehran"
+}
