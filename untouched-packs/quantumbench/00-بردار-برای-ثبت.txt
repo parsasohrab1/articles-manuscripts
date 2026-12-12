@@ -1,9 +1,9 @@
-برداشت برای ثبت — quantumbench → Heliyon
-فایل اصلی: quantumbench-manuscript.docx
-پورتال: https://www.editorialmanager.com/heliyon/
-نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
-وابستگی: Petro Pala Toos, Tehran, Iran ؛ Parsa International Group, Istanbul, Türkiye
-TRL5 (scoped): calibration-conditioned benchmark and operational replay validated on real IBM device calibration property snapshots embedded in qiskit_ibm_runtime fake_provider (FakeSherbrooke, FakeKyoto) executed in Qiskit Aer noisy simulation. Live exclusive IBM Quantum QPU jobs were NOT executed in this repository run.
-Fallback: PCI Statistics and Machine Learning only as a narrow reproducibility/benchmarking methods note (secondary).
-ایجنت پورتال ثبت / Submit نمی‌کند.
-به‌روز: 2026-12-12 23:38 Asia/Tehran
+برداشت برای ثبت — quantumbench → Quantum
+پورتال: https://quantum-journal.org/instructions/authors/
+مسیر هزینه: WAIV-100 (بدون Open Choice / بدون APC طلایی)
+Scimago: Scimago Q1 Physics and Astronomy (misc.) / Atomic & Molecular; SJR ~2.07
+TRL5 (scoped): calibration-conditioned benchmark and operational replay validated on real IBM device calibration property snapshots embedded in qiskit_ibm_runtime fake_provider (FakeSherbrooke, FakeKyoto) executed in Qiskit Aer noisy simula
+Fallback: JAIR (DIA-0) only if reframed as general AI benchmarking methods
+PCI/Heliyon منسوخ — فایل‌های superseded را آپلود نکنید.
+ایجنت Submit نمی‌کند.
+به‌روز: 2026-12-12 23:52 Asia/Tehran

@@ -1,0 +1,12 @@
+برداشت برای ثبت — eign-methanol → Chemical Engineering Journal
+فایل اصلی: EIGN-Methanol-CEJ-manuscript.docx
+پورتال: https://www.editorialmanager.com/cej/
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Petro Pala Toos, Tehran, Iran
+مسیر APC: اشتراک / بدون Gold OA (SUB-0 — بدون APC)
+TRL3 — design/methods on simulated single-train data only; MAPE/warning numbers are design targets, not plant-measured. No client-confidential Apadana data disclosed.
+پیش‌نیاز: VERIFY EIGN-2027 conference manuscript/abstract status before journal full-paper submit. Confirm CEJ EM portal on journal homepage if EM shows site-under-development. Choose subscription / no Gold OA.
+شکاف: Needs ≥2 years plant UT/catalyst history before TRL4/5 claims.
+ایجنت پورتال ثبت نمی‌کند.
+پوشه معتبر: retargeted-q1/eign-methanol/برای-ثبت
+به‌روز: 2026-12-12 23:52 Asia/Tehran

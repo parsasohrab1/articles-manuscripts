@@ -1,0 +1,6 @@
+Highlights (≤85 characters each):
+• Design of AI-assisted EOR injection optimization loop
+• Gas, chemical, and steam modes in one design study
+• Recovery gains stated as design targets only
+• No field-measured results claimed in this pack
+• Fuel-science framing after GEOEN OOS rebranding reject

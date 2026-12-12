@@ -1,0 +1,18 @@
+{
+  "id": "declinecal-offshore",
+  "title": "Conformal Decline-Curve Calibration on Public Norwegian Offshore Production with Volve External Validation",
+  "host": "Heliyon (Cell Press) — Energy / Engineering section as assigned at EM",
+  "choice": "Heliyon",
+  "justification": "No petroleum/energy-engineering PCI exists; petroleum decline conformal study is outside Ecology/Ecotox/StatML core remits. Heliyon is the honest OA host. eLife N/A.",
+  "fallback": "PCI Statistics and Machine Learning only if heavily reframed as a pure conformal-prediction methods note (would drop petroleum engineering contribution).",
+  "portal": "https://www.editorialmanager.com/heliyon/",
+  "ms": "declinecal-offshore-manuscript.docx",
+  "status": "pack_ready",
+  "trl": "TRL5: conformal decline forecasting validated on full public SODIR/NOD monthly field production with leave-one-field-out generalization and independent Equinor Volve daily well production; operational monthly rolling replay reports latency, drift, and conformal coverage failures. Live NPD/SODIR API streaming was not used beyond reproducible CSV download.",
+  "product_repo": "https://github.com/parsasohrab1/articles-declinecal-offshore",
+  "kind": "heliyon",
+  "updated": "2026-12-12 23:38 Asia/Tehran",
+  "executed_by": "AI agent",
+  "shard": "B",
+  "apc_note": "APC (published): USD $2,270 excluding taxes (Cell Press Open Access / Heliyon open-access page)."
+}

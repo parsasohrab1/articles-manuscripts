@@ -1,0 +1,12 @@
+برداشت برای ثبت — adwr-jhe → Journal of Hydrology
+فایل اصلی: ADWR-JoH-streamflow-coverage-manuscript.docx
+پورتال: https://www.editorialmanager.com/hydrol/
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Petro Pala Toos, Tehran, Iran
+مسیر APC: اشتراک / بدون Gold OA (SUB-0 — بدون APC)
+TRL4 — public USGS daily discharge (120 gauges); empirical coverage numbers from prior ADWR-D-26-02170 retained. Not a deployed flood-warning system.
+پیش‌نیاز: MUTEX: do not also submit adwr-streamflow (same study family). Do not dual with HydroGate HYDROL90703. Do not resubmit ADWR or ASCE JHE. Confirm JoH EM login.
+شکاف: Optional precip/snow forcing and LSTM baseline in a follow-up.
+ایجنت پورتال ثبت نمی‌کند.
+پوشه معتبر: retargeted-q1/adwr-jhe/برای-ثبت
+به‌روز: 2026-12-12 23:52 Asia/Tehran

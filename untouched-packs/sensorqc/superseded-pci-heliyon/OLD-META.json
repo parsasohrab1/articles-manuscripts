@@ -1,0 +1,18 @@
+{
+  "id": "sensorqc",
+  "title": "Multivariate Water-Quality Sensor QC and Drift Alarms on Real USGS NWIS Continuous Records",
+  "host": "Peer Community In Ecotoxicology and Environmental Chemistry → optional PCJ",
+  "choice": "PCI Ecotoxicology and Environmental Chemistry",
+  "justification": "Sensor QC / drift on environmental water-quality time series matches PCI Ecotox environmental chemistry/monitoring remit.",
+  "fallback": "Heliyon (Environment / Earth Science) if out of recommender interest.",
+  "portal": "https://ecotoxenvchem.peercommunityin.org/",
+  "ms": "sensorqc-manuscript.docx",
+  "status": "pack_ready",
+  "trl": "TRL5 — Relevant environment (USGS NWIS operational DV records, 2019–2024, four sites): multivariate QC/drift detector trained on primary sites, validated with temporal hold-out, leave-one-site-out, and independent external site 09380000; rolling replay reports latency and alert emissions. Evaluation uses weak labels (extreme multivariate residuals); USGS daily qualifiers were mostly approved-only in this extract — not ground-truth fault labels.",
+  "product_repo": "https://github.com/parsasohrab1/articles-SensorQC",
+  "kind": "pci",
+  "updated": "2026-12-12 23:38 Asia/Tehran",
+  "executed_by": "AI agent",
+  "shard": "B",
+  "apc_note": "Fees: PCI evaluation is free. Peer Community Journal is diamond OA (no APC for authors or readers) after PCI recommendation."
+}

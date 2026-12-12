@@ -1,9 +1,9 @@
-برداشت برای ثبت — floodnow → PCI Ecology
-فایل اصلی: floodnow-manuscript.docx
-پورتال: https://ecology.peercommunityin.org/
-نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
-وابستگی: Petro Pala Toos, Tehran, Iran ؛ Parsa International Group, Istanbul, Türkiye
-TRL5 — integrated prototype validated on real USGS NWIS daily discharge (8 urban train-pool gauges + 3 independent external gauges) in a relevant operational-replay environment (rolling monthly walk-forward with latency, drift, and failure reporting).
-Fallback: Heliyon (Earth Science section) if no Ecology recommender takes the preprint.
-ایجنت پورتال ثبت / Submit نمی‌کند.
-به‌روز: 2026-12-12 23:38 Asia/Tehran
+برداشت برای ثبت — floodnow → Journal of Hydrology
+پورتال: https://www.editorialmanager.com/hydrol/
+مسیر هزینه: SUB-0 (بدون Open Choice / بدون APC طلایی)
+Scimago: Scimago Q1 Water Science and Technology (SJR ~2.05)
+TRL5 — integrated prototype validated on real USGS NWIS daily discharge (8 urban train-pool gauges + 3 independent external gauges) in a relevant operational-replay environment (rolling monthly walk-forward with latency, drift, and failure 
+Fallback: Environmental Modelling & Software (SUB-0 Q1)
+PCI/Heliyon منسوخ — فایل‌های superseded را آپلود نکنید.
+ایجنت Submit نمی‌کند.
+به‌روز: 2026-12-12 23:52 Asia/Tehran

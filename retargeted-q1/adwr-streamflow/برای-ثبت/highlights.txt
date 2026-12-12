@@ -1,0 +1,6 @@
+Highlights (≤85 characters each):
+• Network-scale conformal coverage on 120 USGS gauges
+• Gauge-level coverage ranges 0.73–0.95 at 90% nominal
+• High-flow states show lower interval coverage
+• Supports planning use of coverage diagnostics
+• Honest TRL4 — public data only; no flood ops claim

@@ -1,0 +1,9 @@
+برداشت برای ثبت — reusetwin → Heliyon
+فایل اصلی: reusetwin-manuscript.docx
+پورتال: https://www.editorialmanager.com/heliyon/
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Petro Pala Toos, Tehran, Iran ؛ Parsa International Group, Istanbul, Türkiye
+TRL5 — Relevant environment: 422-day UF field cycle_table (Zenodo 23024722) for fouling twin training; temporal hold-out on cycle sequence; independent lab membrane flux/rejection table (Zenodo 4882713) for external LOO benchmark; rolling cycle replay emits Pareto setpoints with latency/drift flags. UCI water treatment data not used as membrane validation.
+Fallback: PCI Ecotoxicology only if reframed purely as environmental chemistry of fouling (not preferred — process-engineering core).
+ایجنت پورتال ثبت / Submit نمی‌کند.
+به‌روز: 2026-12-12 23:38 Asia/Tehran

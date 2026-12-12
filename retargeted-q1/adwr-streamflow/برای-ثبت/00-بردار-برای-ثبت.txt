@@ -1,0 +1,12 @@
+برداشت برای ثبت — adwr-streamflow → Journal of Water Resources Planning and Management (ASCE)
+فایل اصلی: ADWR-Streamflow-JWRPM-manuscript.docx
+پورتال: https://ascelibrary.org/journal/jwrmd5
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Petro Pala Toos, Tehran, Iran
+مسیر APC: اشتراک / بدون Gold OA (SUB-0 — بدون APC)
+TRL4 — USGS public gauges; conformal coverage measured; not field flood-warning deployment.
+پیش‌نیاز: MUTEX vs adwr-jhe (same conformal USGS study — register only ONE). Do not dual with HydroGate HYDROL90703 or DamOps JWRPM pack. Confirm ASCE Editorial Manager login. Unverified residual ASCE page charges: check acceptance invoice; OA APC is optional only.
+شکاف: ASCE non-OA page charges not confirmed on a 2026 invoice sample.
+ایجنت پورتال ثبت نمی‌کند.
+پوشه معتبر: retargeted-q1/adwr-streamflow/برای-ثبت
+به‌روز: 2026-12-12 23:52 Asia/Tehran

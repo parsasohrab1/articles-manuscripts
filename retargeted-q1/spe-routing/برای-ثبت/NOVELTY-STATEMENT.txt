@@ -1,0 +1,1 @@
+Design contribution: integrates continuous link monitoring, criticality classification, Fuzzy-AHP multi-criteria utility, and dual-mode failover for heterogeneous oil & gas field telecom. No new radio PHY. No measured field results in this pack.

@@ -1,24 +1,23 @@
-# Multivariate Water-Quality Sensor QC and Drift Alarms on Real USGS NWIS Continuous Records
+# Multivariate Water-Quality Sensor QC and Drift Alarms on USGS NWIS Continuous Records: Software Prototype and Operational Replay
 
 Mohammad Parsa Sohrabi
 Petro Pala Toos, Tehran, Iran
 Parsa International Group, Istanbul, Türkiye
 oil.ms.sohrabi@gmail.com
-ORCID: not available in author records (placeholder — do not invent an ORCID iD).
+ORCID: not available in author records (do not invent).
 
 ## Abstract
-We present an integrated software prototype for sensorqc and evaluate it on full public datasets with temporal and/or leave-one-unit-out splits, at least one independent external real dataset or site, and a rolling operational replay that reports latency, drift, and failure cases. TRL5 — Relevant environment (USGS NWIS operational DV records, 2019–2024, four sites): multivariate QC/drift detector trained on primary sites, validated with temporal hold-out, leave-one-site-out, and independent external site 09380000; rolling replay reports latency and alert emissions. Evaluation uses weak labels (extreme multivariate residuals); USGS daily qualifiers were mostly approved-only in this extract — not ground-truth fault labels. All numeric claims are taken from the reproducible run in the product repository (https://github.com/parsasohrab1/articles-SensorQC); nothing was fabricated for this pack.
+We report an integrated software prototype (sensorqc) validated on full public datasets with held-out temporal and/or leave-one-unit-out splits, external independent real data, and rolling operational replay (latency, drift, failure reporting). TRL5 — Relevant environment (USGS NWIS operational DV records, 2019–2024, four sites): multivariate QC/drift detector trained on primary sites, validated with temporal hold-out, leave-one-site-out, and independent external site 09380000; rolling replay reports latency and alert emissions. Evaluation uses weak labels (extreme multivariate residuals); USGS daily qualifiers were mostly approved-only in this extract — not ground-truth fault labels. Numeric claims are from the reproducible product run (https://github.com/parsasohrab1/articles-SensorQC); nothing was fabricated.
 
 ## 1. Introduction
-Operational decision support requires more than a single offline accuracy number: ingest, training, inference, alerts, and replay under shifting conditions must be demonstrated on real public data. This manuscript documents that integrated path.
-Target venue for this pack: Peer Community In Ecotoxicology and Environmental Chemistry → optional PCJ. Choice: PCI Ecotoxicology and Environmental Chemistry. Justification: Sensor QC / drift on environmental water-quality time series matches PCI Ecotox environmental chemistry/monitoring remit. Fallback: Heliyon (Environment / Earth Science) if out of recommender interest.
+This manuscript is prepared for Environmental Modelling & Software on the subscription / fee-free path (SUB-0). Scimago Q1 environmental modelling/software venue fits sensor-QC software + replay. Distinct from LeakGraph ENVSOFT-D-26-04512 (leak localisation) — revise framing; do not resubmit LeakGraph here.
+Dual-submission note: Do not dual with LeakGraph Environmental Modelling & Software path or FloodNow JoH. ReuseTwin also targets EMS as a separate membrane-twin manuscript — submit as separate titles; do not merge packs.
 
 ## 2. Methods
-Data download scripts pull full public releases (not synthetic samples). Preprocessing, model training, inference, evaluation, and alert/decision outputs are implemented in the product repository. Validation uses held-out temporal splits and/or leave-one-unit-out plus external independent data. Operational replay walks forward in time with latency, drift, and failure logging.
-Author contributions: sole author conceptualization, software, validation, writing.
+Public-data download, preprocessing, model training/inference, evaluation, alert/decision outputs, and operational walk-forward replay are implemented in the product repository. Validation protocol and honesty limits are documented in results.json and the README evidence table.
 
 ## 3. Results
-Measured artifacts are stored in results/results.json and figures/ of the product repo and copied into this pack. Key excerpt (truncated JSON):
+Measured metrics and figures accompany this pack (results.json, figures/). Key JSON excerpt (truncated):
 {
   "temporal_holdout": {
     "split": "temporal_holdout_primary_sites",
@@ -123,16 +122,14 @@ Measured artifacts are stored in results/results.json and figures/ of the produc
 
 ## 4. Discussion and limitations
 TRL5 — Relevant environment (USGS NWIS operational DV records, 2019–2024, four sites): multivariate QC/drift detector trained on primary sites, validated with temporal hold-out, leave-one-site-out, and independent external site 09380000; rolling replay reports latency and alert emissions. Evaluation uses weak labels (extreme multivariate residuals); USGS daily qualifiers were mostly approved-only in this extract — not ground-truth fault labels.
-Limitations are stated in the product README evidence table. Do not extrapolate to operator SCADA, airline OCC, live QPU queues, or municipal flood desks without new evidence.
+Do not extrapolate beyond the scoped relevant environment stated above.
 
 ## 5. Data and code availability
-Code: https://github.com/parsasohrab1/articles-SensorQC. Public data sources are cited in the repository download scripts. Pack includes results.json and figures from the measured run.
+Code and download scripts: https://github.com/parsasohrab1/articles-SensorQC. Public dataset URLs are in the repository.
 
 ## Declarations
-Conflicts of interest: None declared. The author is founder/CEO of Petro Pala Toos; Parsa International Group affiliation is disclosed. No patent claims are evaluated here.
+Author contributions: sole author — Mohammad Parsa Sohrabi.
 Funding: None.
-AI use: generative AI assisted manuscript/pack formatting; all numeric results come from executed product pipelines on public data.
-Ethics: public datasets only; no human subjects / no clinical intervention.
-
-## References
-See product README and download scripts for dataset DOIs/URLs.
+Conflicts of interest: None declared. Founder/CEO Petro Pala Toos; Parsa International Group disclosed.
+AI use: generative AI assisted pack formatting; all numbers from executed pipelines.
+Ethics: public datasets only.

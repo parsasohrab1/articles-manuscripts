@@ -1,0 +1,49 @@
+{
+  "updated": "2026-12-12 23:52 Asia/Tehran",
+  "built_for": "retargeted-q1-dec13",
+  "rule": "Scimago Q1 + SUB-0 / no APC",
+  "packs": {
+    "adwr-jhe": {
+      "host": "Journal of Hydrology",
+      "portal": "https://www.editorialmanager.com/hydrol/",
+      "n_files": 19
+    },
+    "adwr-streamflow": {
+      "host": "Journal of Water Resources Planning and Management (ASCE)",
+      "portal": "https://ascelibrary.org/journal/jwrmd5",
+      "n_files": 25
+    },
+    "eign-methanol": {
+      "host": "Chemical Engineering Journal",
+      "portal": "https://www.editorialmanager.com/cej/",
+      "n_files": 21
+    },
+    "spe-routing": {
+      "host": "Geoenergy Science and Engineering",
+      "portal": "https://www.editorialmanager.com/geoen/",
+      "n_files": 21
+    },
+    "global-eor": {
+      "host": "Fuel",
+      "portal": "https://www.editorialmanager.com/jfue/",
+      "n_files": 21
+    },
+    "stratguard-reliability": {
+      "host": "Geoenergy Science and Engineering",
+      "portal": "https://www.editorialmanager.com/geoen/",
+      "n_files": 31
+    },
+    "ccus": {
+      "host": "Journal of Cleaner Production",
+      "portal": "https://www.editorialmanager.com/jclepro/",
+      "n_files": 22
+    }
+  },
+  "mutex": [
+    "adwr-jhe XOR adwr-streamflow (same conformal USGS study)",
+    "ccus XOR applied-energy-petro (same iEMS family at JCP)",
+    "adwr-* must not dual HydroGate HYDROL90703",
+    "global-eor must not dual EGYR-D-26-05440 EORScreen",
+    "spe-routing / stratguard-reliability both at Geoenergy — different topics OK"
+  ]
+}

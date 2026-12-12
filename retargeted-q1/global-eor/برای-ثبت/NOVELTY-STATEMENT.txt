@@ -1,0 +1,1 @@
+Design study for an AI-assisted multi-mode EOR injection optimization architecture (gas/chemical/steam) with explicit TRL honesty. Does not claim field-validated recovery uplift; 12–15% figures are design targets pending simulation/field evidence.

@@ -1,14 +1,15 @@
-برداشت برای ثبت — qkernelaudit → Heliyon (primary) — optional PCI AI scope probe; not eLife
+برداشت برای ثبت — qkernelaudit → Quantum
 عنوان: Auditing Quantum-Inspired Fidelity Kernels Against Classical RBF on Real UCI Tables with Operational Alignment Replay
-فایل اصلی: QKernelAudit-Heliyon-manuscript.docx
-پورتال: https://www.editorialmanager.com/heliyon/
-انتخاب یک‌خطی: No life-science PCI cleanly fits quantum-inspired kernel audits on UCI Wine/Banknote; Heliyon is the honest OA venue (optional PCI AI probe).
-فالبک یک‌خطی: eLife excluded (not biomedical). PCI/PCJ only if PCI AI confirmers accept classical-sim quantum-inspired audits.
+فایل اصلی: QKernelAudit-Quantum-manuscript.docx
+پورتال: https://quantum-journal.org/
+مسیر انتشار: Quantum — درخواست معافیت کامل APC
+انتخاب: Quantum is Scimago Q1 quantum-science venue with published full APC waiver (no conditions).
+فالبک: Information Sciences SUB-0 if Quantum editors judge contribution too applied/classical-sim.
+دوگانه: Not cisesi-caldrift (IEEE CiSE CalDrift). Not qsysprofile (device calibration vs kernel audit).
 نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
 وابستگی: Parsa International Group, Istanbul, Turkey ؛ Petro Pala Toos, Tehran, Iran
 TRL5: integrated kernel-audit prototype (classical RBF vs amplitude-encoding fidelity kernel, classical simulation) validated on real UCI Wine with external real UCI Banknote and operational-replay alignment/alert stream. No QPU hardware access — simulation audit only.
-پیش‌نیاز: Post arXiv preprint. | Optional: ask PCI AI (https://ai.peercommunityin.org/) whether a recommendation request is welcome. | If PCI AI declines/silent: submit Heliyon EM with APC geographic/discount step. | Never claim QPU hardware results. | Differentiate from qsysprofile and cisesi-caldrift.
-APC/waiver: جزئیات در JOURNAL.md — ادعای معافیت کامل بدون تأیید پورتال نکنید
-کد: untouched-products/qkernelaudit/
-ایجنت پورتال ثبت / Submit نمی‌کند.
-به‌روز: 2026-12-12 23:39 Asia/Tehran
+پیش‌نیاز: Prepare submission per https://quantum-journal.org/authors/ | At acceptance select FULL fee waiver (published no-conditions waiver); do not pay €600 default. | State clearly: classical simulation of fidelity kernel — no QPU jobs. | Mark superseded Heliyon/PCI files DO-NOT-UPLOAD.
+فایل‌های PCI/Heliyon قبلی در DO-NOT-UPLOAD-superseded-PCI-Heliyon — آپلود نکنید
+ایجنت Submit نمی‌کند.
+به‌روز: 2026-12-12 23:52 Asia/Tehran

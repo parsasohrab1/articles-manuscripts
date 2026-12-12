@@ -4,21 +4,20 @@ Mohammad Parsa Sohrabi
 Petro Pala Toos, Tehran, Iran
 Parsa International Group, Istanbul, Türkiye
 oil.ms.sohrabi@gmail.com
-ORCID: not available in author records (placeholder — do not invent an ORCID iD).
+ORCID: not available in author records (do not invent).
 
 ## Abstract
-We present an integrated software prototype for quantumbench and evaluate it on full public datasets with temporal and/or leave-one-unit-out splits, at least one independent external real dataset or site, and a rolling operational replay that reports latency, drift, and failure cases. TRL5 (scoped): calibration-conditioned benchmark and operational replay validated on real IBM device calibration property snapshots embedded in qiskit_ibm_runtime fake_provider (FakeSherbrooke, FakeKyoto) executed in Qiskit Aer noisy simulation. Live exclusive IBM Quantum QPU jobs were NOT executed in this repository run. All numeric claims are taken from the reproducible run in the product repository (https://github.com/parsasohrab1/articles-QuantumBench); nothing was fabricated for this pack.
+We report an integrated software prototype (quantumbench) validated on full public datasets with held-out temporal and/or leave-one-unit-out splits, external independent real data, and rolling operational replay (latency, drift, failure reporting). TRL5 (scoped): calibration-conditioned benchmark and operational replay validated on real IBM device calibration property snapshots embedded in qiskit_ibm_runtime fake_provider (FakeSherbrooke, FakeKyoto) executed in Qiskit Aer noisy simulation. Live exclusive IBM Quantum QPU jobs were NOT executed in this repository run. Numeric claims are from the reproducible product run (https://github.com/parsasohrab1/articles-QuantumBench); nothing was fabricated.
 
 ## 1. Introduction
-Operational decision support requires more than a single offline accuracy number: ingest, training, inference, alerts, and replay under shifting conditions must be demonstrated on real public data. This manuscript documents that integrated path.
-Target venue for this pack: Heliyon (Cell Press) — Physics / Computer Science section as assigned at EM. Choice: Heliyon. Justification: No quantum-computing PCI exists; live-QPU-free calibration-snapshot benchmarking is applied physics/CS methods. Heliyon fits; eLife N/A (not biomedical). Fallback: PCI Statistics and Machine Learning only as a narrow reproducibility/benchmarking methods note (secondary).
+This manuscript is prepared for Quantum on the subscription / fee-free path (WAIV-100). Scimago Q1 quantum-science journal; published policy allows complete APC waiver with no conditions for authors without publishing funding (default fee €600 from 2025). Heliyon dropped (APC).
+Dual-submission note: Do not dual with other quantum packs (qkernelaudit/qsysprofile) at Quantum simultaneously without distinct titles.
 
 ## 2. Methods
-Data download scripts pull full public releases (not synthetic samples). Preprocessing, model training, inference, evaluation, and alert/decision outputs are implemented in the product repository. Validation uses held-out temporal splits and/or leave-one-unit-out plus external independent data. Operational replay walks forward in time with latency, drift, and failure logging.
-Author contributions: sole author conceptualization, software, validation, writing.
+Public-data download, preprocessing, model training/inference, evaluation, alert/decision outputs, and operational walk-forward replay are implemented in the product repository. Validation protocol and honesty limits are documented in results.json and the README evidence table.
 
 ## 3. Results
-Measured artifacts are stored in results/results.json and figures/ of the product repo and copied into this pack. Key excerpt (truncated JSON):
+Measured metrics and figures accompany this pack (results.json, figures/). Key JSON excerpt (truncated):
 {
   "calibration_artifacts": {
     "FakeSherbrooke_last_update": "2025-02-26 14:43:10-05:00",
@@ -167,30 +166,18 @@ Measured artifacts are stored in results/results.json and figures/ of the produc
       "replay_windows": 13,
       "mean_latency_ms": 2402.562128615413,
       "p95_latency_ms": 2539.924440599998,
-      "mean_fidelity_proxy": 0.9870042067307693,
-      "fidelity_drift_std": 0.0014615849167085707,
-      "fidelity_drop_alerts": 0,
-      "run_failures": 0
-    },
-    "FakeKyoto": {
-      "device": "FakeKyoto",
-      "replay_windows": 13,
-      "mean_latency_ms": 2754.3350266153957,
-      "p95_latency_ms": 2947.7193569999145,
-     
+      "mean_fidelity_proxy": 0.987
 
 ## 4. Discussion and limitations
 TRL5 (scoped): calibration-conditioned benchmark and operational replay validated on real IBM device calibration property snapshots embedded in qiskit_ibm_runtime fake_provider (FakeSherbrooke, FakeKyoto) executed in Qiskit Aer noisy simulation. Live exclusive IBM Quantum QPU jobs were NOT executed in this repository run.
-Limitations are stated in the product README evidence table. Do not extrapolate to operator SCADA, airline OCC, live QPU queues, or municipal flood desks without new evidence.
+Do not extrapolate beyond the scoped relevant environment stated above.
 
 ## 5. Data and code availability
-Code: https://github.com/parsasohrab1/articles-QuantumBench. Public data sources are cited in the repository download scripts. Pack includes results.json and figures from the measured run.
+Code and download scripts: https://github.com/parsasohrab1/articles-QuantumBench. Public dataset URLs are in the repository.
 
 ## Declarations
-Conflicts of interest: None declared. The author is founder/CEO of Petro Pala Toos; Parsa International Group affiliation is disclosed. No patent claims are evaluated here.
+Author contributions: sole author — Mohammad Parsa Sohrabi.
 Funding: None.
-AI use: generative AI assisted manuscript/pack formatting; all numeric results come from executed product pipelines on public data.
-Ethics: public datasets only; no human subjects / no clinical intervention.
-
-## References
-See product README and download scripts for dataset DOIs/URLs.
+Conflicts of interest: None declared. Founder/CEO Petro Pala Toos; Parsa International Group disclosed.
+AI use: generative AI assisted pack formatting; all numbers from executed pipelines.
+Ethics: public datasets only.
