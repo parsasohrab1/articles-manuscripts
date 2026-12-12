@@ -12,7 +12,7 @@
   "affiliation": "Petro Pala Toos, Tehran, Iran",
   "email": "oil.ms.sohrabi@gmail.com",
   "ms": "iLift-JPSE-manuscript.docx",
-  "status": "ready_to_register",
+  "status": "registered_do_not_resubmit",
   "journal_change": true,
   "product_results": "results.json",
   "figures": [
@@ -24,6 +24,10 @@
     "fig6.png",
     "fig7.png"
   ],
-  "updated": "2026-12-12 Asia/Tehran",
-  "executed_by": "AI agent"
+  "updated": "2026-12-12 15:11 Asia/Tehran",
+  "executed_by": "AI agent",
+  "portal_id": "GEOEN47914",
+  "reg": "GEOEN47914",
+  "note_fa": "ثبت توسط کاربر 2026-12-12",
+  "user_registered": "2026-12-12"
 }

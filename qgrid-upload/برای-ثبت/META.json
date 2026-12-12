@@ -1,0 +1,16 @@
+{
+  "id": "qgrid",
+  "host": "Electric Power Systems Research",
+  "portal": "https://www.editorialmanager.com/epsr/",
+  "ms": "QGrid-QAOA-manuscript.docx",
+  "status": "ready_to_register",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "trl_note": "TRL4 — IEEE 14-bus simulation; no field SCADA claims.",
+  "source_manuscript": "qgrid-qaoa-islanding/qgrid-qaoa-islanding-manuscript.docx",
+  "built_for": "next-20-packs-dec12",
+  "note_fa": "پک تکمیل‌شده برای دسته ۲۰تایی بعدی — فقط شواهد موجود؛ بدون ساخت نتیجه.",
+  "updated": "2026-12-12 15:11 Asia/Tehran",
+  "executed_by": "AI agent"
+}

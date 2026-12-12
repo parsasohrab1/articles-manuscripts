@@ -1,19 +1,22 @@
 {
   "id": "claimsguard",
   "reject": "JIMH-97649",
-  "host": "Journal of Medical Systems",
-  "portal": "https://www.editorialmanager.com/jmeds/",
+  "host": "Journal of Biomedical Informatics",
+  "portal": "https://www.editorialmanager.com/jbi/",
   "ms": "ClaimsGuard-JMS-manuscript.docx",
-  "status": "ready_to_register",
+  "status": "registered_do_not_resubmit",
   "affiliation": "Parsa International Group, Istanbul, Turkey",
   "author": "Mohammad Parsa Sohrabi",
   "email": "oil.ms.sohrabi@gmail.com",
   "trl": 4,
   "trl_note": "Synthetic laboratory validation only; TRL 5 not claimed",
   "product_repo": "https://github.com/parsasohrab1/inno-medical-claims-guard",
-  "note_fa": "رد JIMH — پک کامل (archive JIMH-97649) جایگزین stub شد.",
+  "note_fa": "ثبت توسط کاربر 2026-12-12",
   "pickup_queue": false,
   "slice_c_batch": "jimh-batch",
-  "updated": "2026-12-12 13:05 Asia/Tehran",
-  "executed_by": "AI agent"
+  "updated": "2026-12-12 15:11 Asia/Tehran",
+  "executed_by": "AI agent",
+  "portal_id": "JBI-26-4826",
+  "reg": "JBI-26-4826",
+  "user_registered": "2026-12-12"
 }

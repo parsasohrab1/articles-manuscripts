@@ -1,0 +1,16 @@
+{
+  "id": "wearshift",
+  "host": "Sensors",
+  "portal": "https://www.mdpi.com/journal/sensors",
+  "ms": "WearShift-HAR-manuscript.docx",
+  "status": "ready_to_register",
+  "affiliation": "Parsa International Group, Istanbul, Turkey",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "trl_note": "TRL4 — UCI HAR public data; split-protocol critique only.",
+  "source_manuscript": "wearshift-har-splits/wearshift-har-splits-manuscript.docx",
+  "built_for": "next-20-packs-dec12",
+  "note_fa": "پک تکمیل‌شده برای دسته ۲۰تایی بعدی — فقط شواهد موجود؛ بدون ساخت نتیجه.",
+  "updated": "2026-12-12 15:11 Asia/Tehran",
+  "executed_by": "AI agent"
+}

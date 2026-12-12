@@ -11,13 +11,14 @@
   ],
   "portal": "https://www.editorialmanager.com/bmchess/",
   "ms": "WardCensus-BMCHSR-manuscript.docx",
-  "status": "ready_to_register",
+  "status": "registered_do_not_resubmit",
   "trl": 4,
   "trl_note": "Synthetic deterministic corpus only; needs real HIS data for TRL5",
   "data": "synthetic_seeded",
   "pickup_queue": true,
   "portal_note": "Decline AEI transfer unless intentional",
-  "note_fa": "پک کامل Word از PDF رد بازسازی شد؛ TRL4 مصنوعی صادقانه. Decline انتقال AEI.",
-  "updated": "2026-12-12 12:57 Asia/Tehran",
-  "executed_by": "AI agent"
+  "note_fa": "ثبت توسط کاربر 2026-12-12",
+  "updated": "2026-12-12 15:11 Asia/Tehran",
+  "executed_by": "AI agent",
+  "user_registered": "2026-12-12"
 }

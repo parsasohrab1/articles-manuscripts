@@ -5,7 +5,7 @@
     "AEI: insufficient methodological advance for engineering informatics",
     "EPSR-D-26-12747: simulated conformal study does not match journal interests"
   ],
-  "status": "ready_to_register",
+  "status": "registered_do_not_resubmit",
   "fully_registered": false,
   "host": "IEEE Access",
   "portal": "https://mc.manuscriptcentral.com/ieee-access",
@@ -34,7 +34,7 @@
   "product_repo": "https://github.com/parsasohrab1/articles-GridGuard/tree/trl5-mature",
   "source_pack": "/agent/repos/_reject-mature-5/articles-GridGuard/pack",
   "executed_by": "AI agent",
-  "updated": "2026-12-12 Asia/Tehran",
+  "updated": "2026-12-12 15:11 Asia/Tehran",
   "remediations_applied": [
     "Retarget primary host to IEEE Access (power/AI decision-support framing)",
     "Strengthen Introduction/Discussion engineering triage policy wording",
@@ -48,5 +48,7 @@
     "Reconfirmed honest TRL5-simulator / not field PMU claim",
     "Do not resubmit EPSR or AEI same framing; Decline AEI transfers"
   ],
-  "slice_b_note": "Synced outputs/results.json from articles-GridGuard@trl5-mature"
+  "slice_b_note": "Synced outputs/results.json from articles-GridGuard@trl5-mature",
+  "note_fa": "ثبت توسط کاربر 2026-12-12",
+  "user_registered": "2026-12-12"
 }

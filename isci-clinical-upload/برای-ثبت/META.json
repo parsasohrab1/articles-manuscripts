@@ -1,0 +1,16 @@
+{
+  "id": "isci-clinical",
+  "host": "BMC Medical Informatics and Decision Making",
+  "portal": "https://bmcmedinformdecismak.biomedcentral.com/",
+  "ms": "ISCI-ClinicalCalibration-manuscript.docx",
+  "status": "ready_to_register",
+  "affiliation": "Parsa International Group, Istanbul, Turkey",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "trl_note": "TRL4 — small clinical tabular calibration study; honest uncertainty.",
+  "source_manuscript": "isci-clinical-calibration/isci-clinical-calibration-manuscript.docx",
+  "built_for": "next-20-packs-dec12",
+  "note_fa": "پک تکمیل‌شده برای دسته ۲۰تایی بعدی — فقط شواهد موجود؛ بدون ساخت نتیجه.",
+  "updated": "2026-12-12 15:11 Asia/Tehran",
+  "executed_by": "AI agent"
+}

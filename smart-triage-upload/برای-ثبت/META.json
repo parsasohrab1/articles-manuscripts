@@ -1,18 +1,21 @@
 {
   "id": "smart-triage",
   "reject": "JIMH-97653",
-  "host": "JMIR Medical Informatics",
-  "portal": "https://medinform.jmir.org/",
+  "host": "International Journal of Medical Informatics",
+  "portal": "https://www.editorialmanager.com/ijmedinf/",
   "ms": "SmartTriage-JMIR-MI-manuscript.docx",
-  "status": "ready_to_register",
+  "status": "registered_do_not_resubmit",
   "affiliation": "Parsa International Group, Istanbul, Turkey",
   "author": "Mohammad Parsa Sohrabi",
   "email": "oil.ms.sohrabi@gmail.com",
   "trl": 4,
   "product_repo": "https://github.com/parsasohrab1/inno-medical-triage",
-  "note_fa": "رد JIMH — پک کامل جایگزین stub REALDATA شد.",
+  "note_fa": "ثبت توسط کاربر 2026-12-12",
   "pickup_queue": false,
   "slice_c_batch": "jimh-batch",
-  "updated": "2026-12-12 13:05 Asia/Tehran",
-  "executed_by": "AI agent"
+  "updated": "2026-12-12 15:11 Asia/Tehran",
+  "executed_by": "AI agent",
+  "portal_id": "IJMEDI-D-26-07707",
+  "reg": "IJMEDI-D-26-07707",
+  "user_registered": "2026-12-12"
 }

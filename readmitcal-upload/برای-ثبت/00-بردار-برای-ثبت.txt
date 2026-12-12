@@ -1,0 +1,8 @@
+برداشت برای ثبت — readmitcal → BMC Medical Informatics and Decision Making
+فایل اصلی: ReadmitCal-manuscript.docx
+پورتال: https://bmcmedinformdecismak.biomedcentral.com/
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Parsa International Group, Istanbul, Turkey
+TRL4 — public diabetes readmission set; negative-result calibration honesty.
+ایجنت پورتال ثبت نمی‌کند.
+به‌روز: 2026-12-12 15:11 Asia/Tehran
