@@ -1,14 +1,32 @@
 {
   "id": "leakgraph",
-  "host": "Journal of Hydroinformatics",
-  "portal": "https://www.editorialmanager.com/hydro/",
-  "alt_host": "Water Research",
+  "slice": "D",
+  "regs": [
+    "WRENG-8084"
+  ],
+  "host_sent_back": "Journal of Water Resources Planning and Management (ASCE)",
+  "portal_sent_back": "https://www.editorialmanager.com/jrnwreng/",
+  "alt_host": "Journal of Hydroinformatics",
+  "alt_portal": "https://www.editorialmanager.com/hydro/",
   "author": "Mohammad Parsa Sohrabi",
   "affiliation": "Petro Pala Toos, Tehran, Iran",
   "email": "oil.ms.sohrabi@gmail.com",
-  "ms": "LeakGraph-HYDRO-manuscript.docx",
+  "ms_sent_back": "LeakGraph-JWRPM-SentBack-manuscript.docx",
+  "ms_alt": "LeakGraph-HYDRO-manuscript.docx",
   "benchmark": "BattLeDIM L-Town simulation (not field)",
-  "status": "pack_ready_no_portal_submit",
-  "pickup_queue": false,
-  "note_fa": "شبیه‌سازی L-Town؛ ادعای شبکه میدانی نیست."
+  "status": "sent_back_pack_ready_no_portal_touch",
+  "do_not": [
+    "Touch WRENG-8084 portal state without user confirm",
+    "Claim field TRL5"
+  ],
+  "figures": [
+    "fig1.png",
+    "fig2.png",
+    "fig3.png",
+    "fig4.png",
+    "fig5.png",
+    "fig6.png"
+  ],
+  "updated": "2026-12-12 Asia/Tehran",
+  "executed_by": "AI agent"
 }

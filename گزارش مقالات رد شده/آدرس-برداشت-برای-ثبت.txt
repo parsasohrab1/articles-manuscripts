@@ -208,3 +208,65 @@
 د) اقدامات پورتال
 ════════════════════════════════════
 portal-actions/00-اقدامات-پورتال-بدون-پک-علمی.txt
+
+════════════════════════════════════
+Slice D corrections — 2026-12-12 Asia/Tehran
+شاخه: cursor/corrections-d-fb3f · executed by AI agent · بدون Submit پورتال
+════════════════════════════════════
+
+- wreng-8084 / leakgraph
+  پوشه: leakgraph-upload/برای-ثبت
+  وضعیت: sent_back_pack_ready_no_portal_touch
+  مقصد Sent Back: ASCE JWRPM (WRENG-8084)
+  MS: LeakGraph-JWRPM-SentBack-manuscript.docx
+  جایگزین: Journal of Hydroinformatics / LeakGraph-HYDRO-manuscript.docx
+
+- telecare-aiim (journal change)
+  پوشه: telecare-upload/برای-ثبت
+  وضعیت: ready_to_register
+  مقصد: BMC Medical Informatics and Decision Making
+  MS: TeleCare-BMCMI-manuscript.docx
+
+- ilift-3w-geoen (journal change)
+  پوشه: ilift-upload/برای-ثبت
+  وضعیت: ready_to_register
+  مقصد: Journal of Petroleum Science and Engineering
+  MS: iLift-JPSE-manuscript.docx
+
+- damops
+  پوشه: damops-upload/برای-ثبت
+  وضعیت: ready_to_register
+  مقصد: ASCE JWRPM
+  MS: DamOps-JWRPM-manuscript.docx
+
+- ipind / JMADE-D-26-08860 / ADVEI-D-26-14005
+  پوشه: ipind-upload/برای-ثبت
+  وضعیت: ready_to_register (پس از حذف Incomplete)
+  مقصد: International Journal of Pharmaceutics (Subscription)
+  MS: IPIND-IJPHARM-manuscript.docx
+
+- npp-hmi / NETJOURNAL-D-26-02604 / ADVEI-D-26-14006
+  پوشه: npp-hmi-upload/برای-ثبت
+  وضعیت: needs_portal_cleanup_then_ready
+  مقصد: Annals of Nuclear Energy
+  MS: NPP-HMI-ANUCENE-manuscript.docx
+
+- JMGM-HQCA
+  پوشه: hqca-jmgm-upload/برای-ثبت
+  وضعیت: sent_back_pack_ready_await_user_approve
+  مقصد: Journal of Molecular Graphics and Modelling
+  MS: HQCA-JMGM-manuscript.docx
+
+- LoadRecal / APEN / IJEPES
+  پوشه: apen-load-recal/برای-ثبت
+  وضعیت: registered_elsewhere_do_not_resubmit (ENB-D-26-10856)
+  یادداشت: IJEPES Sent Back را abandon کنید
+
+- cityenergy / ENB-D-26-10504
+  پوشه: cityenergy-previous-year/برای-ثبت
+  وضعیت: registered_elsewhere_do_not_resubmit (EGYR-D-26-05442)
+
+- JFUE-D-26-16198
+  پوشه: fuel-propane-upload/برای-ثبت
+  وضعیت: registered_with_editor_do_not_resubmit
+

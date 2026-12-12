@@ -1,10 +1,11 @@
 {
   "id": "npp-hmi",
+  "slice": "D",
   "manuscript_id": "ADVEI-D-26-14006",
   "portal_id_declined": "NETJOURNAL-D-26-02604",
   "portal_id_withdraw": "NETJOURNAL-D-26-02660",
   "wrong_portal_draft": "https://www.editorialmanager.com/ned/",
-  "action": "new_submission_anucene",
+  "action": "new_submission_anucene_after_portal_cleanup",
   "host": "Annals of Nuclear Energy",
   "portal": "https://www.editorialmanager.com/anucene/",
   "author": "Mohammad Parsa Sohrabi",
@@ -16,11 +17,24 @@
   "operator_study": false,
   "plant_data": false,
   "trl_claimed": 4,
+  "status": "needs_portal_cleanup_then_ready",
   "withdraw_before_submit": [
     "Unsubmit NED draft",
     "Withdraw NETJOURNAL-D-26-02660"
   ],
-  "status": "pack_ready_no_portal_submit",
-  "pickup_queue": false,
-  "note_fa": "اول NED را Unsubmit کنید و ۰۲۶۶۰ را Withdraw کنید؛ نامه را به‌جای MS آپلود نکنید."
+  "do_not_touch_in_this_pass": [
+    "NETJOURNAL-D-26-02660",
+    "NED drafts"
+  ],
+  "updated": "2026-12-12 Asia/Tehran",
+  "executed_by": "AI agent",
+  "figures": [
+    "fig1.png",
+    "fig2.png",
+    "fig3.png",
+    "fig4.png",
+    "fig5.png",
+    "fig6.png",
+    "fig7.png"
+  ]
 }

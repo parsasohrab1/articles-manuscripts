@@ -1,16 +1,19 @@
 {
-  "author": "Mohammad Parsa Sohrabi",
-  "affiliation": "Parsa International Group, Istanbul, Turkey",
-  "email": "oil.ms.sohrabi@gmail.com",
-  "id": "telecare-ai",
+  "id": "telecare-aiim",
+  "slice": "D",
   "reject": "AIIM-D-26-07903",
   "host": "BMC Medical Informatics and Decision Making",
   "alt_host": "Journal of Medical Systems",
   "portal": "https://www.editorialmanager.com/bmcmed/",
   "alt_portal": "https://www.editorialmanager.com/jmeds/",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Parsa International Group, Istanbul, Turkey",
+  "email": "oil.ms.sohrabi@gmail.com",
   "ms": "TeleCare-BMCMI-manuscript.docx",
-  "status": "needs_registration",
-  "pickup_queue": false,
-  "updated": "2026-12-12 09:15 Asia/Tehran",
-  "note_fa": "رد AIIM. مسیر اصلاح JMS ممکن است باز باشد — قبل از ثبت دوگانه تصمیم بگیرید. نامه الگو است."
+  "alt_ms": "TeleCare_AI_Manuscript_Journal_of_Medical_Systems_Revised.docx",
+  "status": "ready_to_register",
+  "journal_change": true,
+  "trl_note": "Synthetic validation; clinical TRL5 multi-site evidence not claimed",
+  "updated": "2026-12-12 Asia/Tehran",
+  "executed_by": "AI agent"
 }

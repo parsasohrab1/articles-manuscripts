@@ -1,20 +1,28 @@
 {
   "id": "ipind",
+  "slice": "D",
   "manuscript_id": "ADVEI-D-26-14005",
-  "portal_id_withdraw": "JMADE-D-26-08860",
+  "portal_id_reject": "JMADE-D-26-08860",
   "action": "new_submission_ijpharm_subscription",
   "host": "International Journal of Pharmaceutics",
   "portal": "https://www.editorialmanager.com/ijpharm/",
-  "alt_host": "Progress in Nuclear Energy",
   "author": "Mohammad Parsa Sohrabi",
   "affiliation": "Parsa International Group, Istanbul, Turkey",
   "email": "oil.ms.sohrabi@gmail.com",
   "ms": "IPIND-IJPHARM-manuscript.docx",
-  "consistency_fix": "nanocarrier-only; no clinical calibration body",
+  "status": "ready_to_register",
   "withdraw_before_submit": [
-    "JMADE-D-26-08860 — do not pay APC"
+    "Delete JMADE Incomplete; do not pay APC"
   ],
-  "status": "pack_ready_no_portal_submit",
-  "pickup_queue": false,
-  "note_fa": "قبل از ثبت IJP از JMADE Withdraw کنید؛ APC Gold OA نپردازید."
+  "updated": "2026-12-12 Asia/Tehran",
+  "executed_by": "AI agent",
+  "figures": [
+    "fig1.png",
+    "fig2.png",
+    "fig3.png",
+    "fig4.png",
+    "fig5.png",
+    "fig6.png",
+    "fig7.png"
+  ]
 }

@@ -1,0 +1,22 @@
+{
+  "id": "ENB-D-26-10504",
+  "slice": "D",
+  "status": "registered_elsewhere_do_not_resubmit",
+  "reject_enb": "ENB-D-26-10504",
+  "active_reg": "EGYR-D-26-05442",
+  "active_journal": "Energy Reports",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "ms": "CityEnergy-EGYR-archive-manuscript.docx",
+  "figures": [
+    "fig1.png",
+    "fig2.png",
+    "fig3.png",
+    "fig4.png",
+    "fig5.png",
+    "fig6.png",
+    "fig7.png"
+  ],
+  "updated": "2026-12-12 Asia/Tehran",
+  "executed_by": "AI agent"
+}

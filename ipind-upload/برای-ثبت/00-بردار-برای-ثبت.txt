@@ -1,15 +1,5 @@
-IPIND — International Journal of Pharmaceutics (اشتراکی)
-رد JMADE: JMADE-D-26-08860 (اصالت/ارجاع؛ منطق طراحی مواد)
-مبدأ: ADVEI-D-26-14005
-پورتال: https://www.editorialmanager.com/ijpharm/
-قبل از ثبت: JMADE Withdraw — APC نپردازید.
-
-فایل‌ها:
-IPIND-IJPHARM-manuscript.docx
-cover-letter.docx abstract.docx highlights.docx keywords.docx declaration.docx
-figures/ (۷ شکل)
-REJECT_REMEDIATION.json META.json
-
-نویسنده: Mohammad Parsa Sohrabi
-وابستگی: Parsa International Group, Istanbul, Turkey
-ایمیل: oil.ms.sohrabi@gmail.com
+IPIND — Slice D
+JMADE-D-26-08860 رد شد → IJP Subscription
+APC جMAD نپردازید؛ Incomplete را پاک کنید
+فایل: IPIND-IJPHARM-manuscript.docx
+Mohammad Parsa Sohrabi | Parsa International Group, Istanbul, Turkey | oil.ms.sohrabi@gmail.com

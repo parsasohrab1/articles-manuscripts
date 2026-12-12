@@ -1,8 +1,5 @@
-وضعیت 2026-12-12 09:15 Asia/Tehran
-TeleCare-AI — برای ثبت
-رد: AIIM-D-26-07903
-مقصد پیشنهادی: BMC Medical Informatics and Decision Making — https://www.editorialmanager.com/bmcmed/
-جایگزین: Journal of Medical Systems — https://www.editorialmanager.com/jmeds/
-پوشه: telecare-upload/برای-ثبت
-یادداشت: اگر اصلاح JMS باز است، ثبت دوم نکنید تا روشن شود.
-نویسنده: Mohammad Parsa Sohrabi · Parsa International Group, Istanbul, Turkey
+TeleCare — Slice D (journal change)
+مقصد اصلی: BMC Medical Informatics and Decision Making
+فایل: TeleCare-BMCMI-manuscript.docx + cover/abstract/highlights/declaration
+جایگزین: JMS اگر مسیر amendment هنوز باز است — ثبت دوگانه نکنید
+Mohammad Parsa Sohrabi | Parsa International Group, Istanbul, Turkey | oil.ms.sohrabi@gmail.com
