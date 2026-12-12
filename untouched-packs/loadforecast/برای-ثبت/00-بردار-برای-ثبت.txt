@@ -1,14 +1,13 @@
 برداشت برای ثبت — loadforecast
-مقصد اول: Peer Community in Statistics and Machine Learning (PCI StatML)
-پورتال PCI: https://statml.peercommunityin.org/
-پیش‌چاپ: arXiv/Zenodo/HAL سپس درخواست recommendation
-ژورنال پس از توصیه: Peer Community Journal (بدون APC)
-Fallback: Heliyon (Cell Press / Elsevier) — https://www.editorialmanager.com/heliyon/
-APC هلیون (منتشرشده): USD 2,270 (excl. taxes) — published Heliyon OA page (verify at submit). — معافیت خودکار Research4Life برای ایران تأیید نشد؛ درخواست موردی از وب‌فرم Elsevier
+مقصد: Energy (EGY) — Scimago Q1 · اشتراک بدون APC
+پورتال: https://www.editorialmanager.com/egy/
+مسیر هزینه صفر: Subscription / عدم انتخاب Gold OA
+Fallback: Applied Energy (https://www.editorialmanager.com/apen/) — only if Energy declines and APEN not conflicting
+PCI/Heliyon: منسوخ — پوشه SUPERSEDED-PCI-HELIYON-DO-NOT-UPLOAD
 نویسنده: Mohammad Parsa Sohrabi <oil.ms.sohrabi@gmail.com>
 وابستگی: Petro Pala Toos, Tehran, Iran; Parsa International Group, Istanbul, Turkey
 TRL5 — integrated prototype validated on real Open Power System Data ENTSO-E transparency load series for Germany in a relevant operational-replay environment (hourly streaming forecast with conformal intervals, latency/drift/failure-case reporting), with external zero-shot validation on Austria and Netherlands load series. Not TSO dispatch deployment. Distinct from GridGuard/LoadRecal packs (different claim + series framing).
+Sibling: LoadRecal registered at Energy & Buildings — do not submit this pack to ENB. GridGuard registered elsewhere. Distinct OPSD series + conformal claim.
 ایجنت پورتال ثبت نمی‌کند.
-کد محصول: untouched-products/loadforecast/ (پوش به articles-loadforecast = 403)
 sync: artifacts/untouched-packs-dec13/loadforecast/
-به‌روز: 2026-12-12 23:38 Asia/Tehran
+به‌روز: 2026-12-12 23:52 Asia/Tehran

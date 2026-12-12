@@ -1,14 +1,13 @@
 برداشت برای ثبت — bearingrul
-مقصد اول: Peer Community in Statistics and Machine Learning (PCI StatML)
-پورتال PCI: https://statml.peercommunityin.org/
-پیش‌چاپ: arXiv/Zenodo/HAL سپس درخواست recommendation
-ژورنال پس از توصیه: Peer Community Journal (بدون APC)
-Fallback: Heliyon (Cell Press / Elsevier) — https://www.editorialmanager.com/heliyon/
-APC هلیون (منتشرشده): USD 2,270 (excl. taxes) — published Heliyon OA page (verify at submit). — معافیت خودکار Research4Life برای ایران تأیید نشد؛ درخواست موردی از وب‌فرم Elsevier
+مقصد: Mechanical Systems and Signal Processing (MSSP) — Scimago Q1 · اشتراک بدون APC
+پورتال: https://www.editorialmanager.com/mssp/
+مسیر هزینه صفر: Subscription / عدم انتخاب Gold OA
+Fallback: Reliability Engineering & System Safety (https://www.editorialmanager.com/jress/)
+PCI/Heliyon: منسوخ — پوشه SUPERSEDED-PCI-HELIYON-DO-NOT-UPLOAD
 نویسنده: Mohammad Parsa Sohrabi <oil.ms.sohrabi@gmail.com>
 وابستگی: Petro Pala Toos, Tehran, Iran; Parsa International Group, Istanbul, Turkey
 TRL5 — integrated prototype validated on real NASA IMS bearing run-to-failure features in a relevant operational-replay environment (streaming snapshot scoring with latency/drift/failure-case reporting), with external validation on XJTU-SY and FEMTO/PRONOSTIA feature tables. Not plant fleet deployment.
+Sibling: Do not dual-submit with ApexAsset (RESS, NASA IMS lower-bound RUL).
 ایجنت پورتال ثبت نمی‌کند.
-کد محصول: untouched-products/bearingrul/ (پوش به articles-bearingrul = 403)
 sync: artifacts/untouched-packs-dec13/bearingrul/
-به‌روز: 2026-12-12 23:38 Asia/Tehran
+به‌روز: 2026-12-12 23:52 Asia/Tehran
