@@ -1,0 +1,27 @@
+# EAAI transfer completion — acronym-compliant EM fields
+# Source transfer: ADVEI-D-26-13928 → Engineering Applications of Artificial Intelligence
+# Rules: no acronyms in title/keywords; define acronyms in abstract; mention implemented AI and application of AI
+
+TITLE:
+A Layered Explainable Artificial Intelligence Framework for Trustworthy Clinical Decision Support with Foundation Models
+
+KEYWORDS (semicolon-separated, no acronyms):
+Explainable artificial intelligence; Foundation models; Clinical decision support; Trustworthy artificial intelligence; Human-in-the-loop; Layered architecture; Clinical prediction
+
+ABSTRACT:
+Trustworthy clinical decision support requires not only accurate predictions but also explanations that clinicians can verify and act upon. This paper presents a layered explainable artificial intelligence framework that integrates foundation models into a structured clinical decision-support pipeline. The framework implements artificial intelligence for clinical prediction in the data and model layers, adds an explanation layer that produces structured clinician-facing explanations, and uses a human-in-the-loop workflow in which explanations are generated, verified, and consumed as information artifacts. Unlike approaches that treat explainability as an add-on to a single model, the framework treats explanation generation, verification, and delivery as engineered artifacts within one integrated architecture. An end-to-end case study evaluates the complete framework on a real clinical dataset and reports the combined performance of the decision-support and explanation layers. The results show that integrating the layers yields measurable added value over the individual components alone, both in predictive performance and in explanation quality. The framework offers a practical, deployment-oriented approach for building trustworthy artificial intelligence-enabled clinical systems and a reusable blueprint for engineering information artifacts in human-in-the-loop decision workflows.
+
+AUTHOR:
+Mohammad Parsa Sohrabi
+Institution: Parsa International Group
+Email: oil.ms.sohrabi@gmail.com
+Country: Iran (or Türkiye per prior EM record — keep consistent with portal)
+
+EM STEPS REMAINING:
+1. Manuscript Data → Abstract (paste ABSTRACT above)
+2. Keywords (paste KEYWORDS above)
+3. Proceed through Attach Files / General Information / Review Preferences / Additional Information / Comments
+4. Build PDF for Approval
+5. Approve Submission
+
+COLLECTION STATUS: closed with gaps (ACS portal PDF, CISESI IEEE upload, CRMETH incomplete) — local files archived.

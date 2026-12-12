@@ -1,0 +1,10 @@
+برداشت برای ثبت — xai-clinical → Engineering Applications of Artificial Intelligence
+عنوان: A Layered Explainable Artificial Intelligence Framework for Trustworthy Clinical Decision Support with Foundation Models
+فایل اصلی: LayeredXAI-EAAI-manuscript.docx
+پورتال: https://www.editorialmanager.com/eaai/
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Parsa International Group, Istanbul, Türkiye
+Rebuild from rejected AEI ADVEI-D-26-13928 PDF + EAAI transfer metadata. TRL remains that of the prior case-study evidence in the PDF — no new clinical benchmarks were run in this agent session.
+پیش‌نیاز: Complete or clean Incomplete EAAI transfer draft before a second Submit (agent will not touch portal). | IASC 97687 was rejected — do not return there with unchanged framing. | Re-check figures/tables against ADVEI-D-26-13928.pdf (text extraction may miss layout).
+ایجنت پورتال ثبت / Submit / Withdraw / Delete نمی‌کند.
+به‌روز: 2026-12-12 15:26 Asia/Tehran

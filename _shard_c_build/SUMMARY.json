@@ -1,0 +1,12 @@
+{
+  "updated": "2026-12-12 15:26 Asia/Tehran",
+  "shard": "C",
+  "packs": [
+    "applied-energy-petro-upload/برای-ثبت",
+    "ccus-upload/برای-ثبت",
+    "healthinfo-upload/برای-ثبت",
+    "ioch-upload/برای-ثبت",
+    "nuclear-openset-upload/برای-ثبت",
+    "xai-clinical-upload/برای-ثبت"
+  ]
+}

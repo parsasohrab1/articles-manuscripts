@@ -1,0 +1,10 @@
+برداشت برای ثبت — nuclear-openset → Nuclear Engineering and Design
+عنوان: Open-Set Identification of Nuclear Plant Accidents: How Reliably Are Unknown Accident Types Detected in Simulator Data?
+فایل اصلی: NuclearOpenSet-NED-manuscript.docx
+پورتال: https://www.editorialmanager.com/nued/
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Parsa International Group, Istanbul, Türkiye
+TRL 4 component study on public NPPAD PCTRAN simulator data (not a real plant). Unit tests for reject helper: 2 passed (2026-12-12). Manuscript numbers are from the author’s earlier NPPAD run; NPPAD was not re-downloaded in this environment.
+پیش‌نیاز: Confirm Frontiers topic is not an active full-paper submission (product ARTICLE.md says in preparation; dashboard may disagree). | Do not mix with npp-hmi portal actions (NED/NET/Annals). | State simulator-only limitation in cover letter.
+ایجنت پورتال ثبت / Submit / Withdraw / Delete نمی‌کند.
+به‌روز: 2026-12-12 15:26 Asia/Tehran

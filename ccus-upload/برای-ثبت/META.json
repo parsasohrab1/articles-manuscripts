@@ -1,0 +1,26 @@
+{
+  "id": "ccus",
+  "title": "An Intelligent Energy and Carbon Management Platform for Petrochemical Plants",
+  "host": "Carbon Capture Science & Technology",
+  "portal": "https://www.editorialmanager.com/ccst/",
+  "ms": "iEMS-CCST-manuscript.docx",
+  "status": "pack_ready_mutex_with_applied-energy-petro",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "trl_note": "TRL 3–4 design paper (same iEMS product as applied-energy-petro). Carbon-accounting / CCUS reporting angle; not a capture-process pilot.",
+  "field": "energy",
+  "justify": "CCST fits carbon-management platform framing for petrochemical units; KeAi journal with EM portal. Content overlaps applied-energy-petro — register only one full paper.",
+  "pre_steps": [
+    "MUTEX: if registering applied-energy-petro at JCP, do not also submit this pack.",
+    "Asia Pacific CCUS 2027 abstract (ثبت خلاصه) — check conference dual-publication rules.",
+    "Do not claim field CCUS capture performance."
+  ],
+  "remaining_gaps": [
+    "Same underlying manuscript family as applied-energy-petro.",
+    "No measured capture-rate or plant CO2 abatement results."
+  ],
+  "built_for": "remaining-packs-shard-C-dec12",
+  "updated": "2026-12-12 15:26 Asia/Tehran",
+  "executed_by": "AI agent (shard C)"
+}

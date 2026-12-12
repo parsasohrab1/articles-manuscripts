@@ -1,0 +1,26 @@
+{
+  "id": "nuclear-openset",
+  "title": "Open-Set Identification of Nuclear Plant Accidents: How Reliably Are Unknown Accident Types Detected in Simulator Data?",
+  "host": "Nuclear Engineering and Design",
+  "portal": "https://www.editorialmanager.com/nued/",
+  "ms": "NuclearOpenSet-NED-manuscript.docx",
+  "status": "pack_ready",
+  "affiliation": "Parsa International Group, Istanbul, Türkiye",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "trl_note": "TRL 4 component study on public NPPAD PCTRAN simulator data (not a real plant). Unit tests for reject helper: 2 passed (2026-12-12). Manuscript numbers are from the author’s earlier NPPAD run; NPPAD was not re-downloaded in this environment.",
+  "field": "nuclear",
+  "justify": "NED publishes nuclear systems analysis and methods papers; simulator open-set identification fits better than Annals/NET HMI paths used by the blocked npp-hmi pack. Distinct title/results from the certified-diagnosis HMI manuscript.",
+  "pre_steps": [
+    "Confirm Frontiers topic is not an active full-paper submission (product ARTICLE.md says in preparation; dashboard may disagree).",
+    "Do not mix with npp-hmi portal actions (NED/NET/Annals).",
+    "State simulator-only limitation in cover letter."
+  ],
+  "remaining_gaps": [
+    "NPPAD not re-run here; reproduce locally before claiming new numbers.",
+    "No plant/operator field data (honest)."
+  ],
+  "built_for": "remaining-packs-shard-C-dec12",
+  "updated": "2026-12-12 15:26 Asia/Tehran",
+  "executed_by": "AI agent (shard C)"
+}

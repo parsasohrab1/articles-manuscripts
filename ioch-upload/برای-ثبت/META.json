@@ -1,0 +1,26 @@
+{
+  "id": "ioch",
+  "title": "Intelligent Analysis of Diagnostic-Kit qPCR Curves: Software Validation in a Simulated Relevant Environment with Honest Limits on Clinical TRL",
+  "host": "SLAS Technology",
+  "portal": "https://mc.manuscriptcentral.com/slas",
+  "ms": "IOCH-DiagKits-manuscript.docx",
+  "status": "pack_ready",
+  "affiliation": "Parsa International Group, Istanbul, Türkiye",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "trl_note": "Software TRL 4–5 on SIMULATED curves only (14/14 criteria PASS on 2026-12-12 re-run). Clinical/diagnostic product TRL remains 4 until real instrument+reference data exist.",
+  "field": "health",
+  "justify": "SLAS Technology focuses on laboratory automation and analytical software/QC workflows; fits qPCR curve analysis tooling without requiring clinical trial claims.",
+  "pre_steps": [
+    "IOCH 2027 abstract — confirm dual-publication rules before journal Submit.",
+    "Keep simulated-vs-clinical distinction in every claim.",
+    "Do not present pilot_qpcr.csv as real clinical specimens without provenance."
+  ],
+  "remaining_gaps": [
+    "No real QuantStudio/CFX exports with reference-method labels in pack.",
+    "Independent criterion review still open (per product TRL assessment)."
+  ],
+  "built_for": "remaining-packs-shard-C-dec12",
+  "updated": "2026-12-12 15:26 Asia/Tehran",
+  "executed_by": "AI agent (shard C)"
+}

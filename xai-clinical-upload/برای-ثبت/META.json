@@ -1,0 +1,26 @@
+{
+  "id": "xai-clinical",
+  "title": "A Layered Explainable Artificial Intelligence Framework for Trustworthy Clinical Decision Support with Foundation Models",
+  "host": "Engineering Applications of Artificial Intelligence",
+  "portal": "https://www.editorialmanager.com/eaai/",
+  "ms": "LayeredXAI-EAAI-manuscript.docx",
+  "status": "pack_ready",
+  "affiliation": "Parsa International Group, Istanbul, Türkiye",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "trl_note": "Rebuild from rejected AEI ADVEI-D-26-13928 PDF + EAAI transfer metadata. TRL remains that of the prior case-study evidence in the PDF — no new clinical benchmarks were run in this agent session.",
+  "field": "health",
+  "justify": "Elsevier already issued an EAAI transfer for this title; completing that path avoids journal shopping. EAAI fits applied XAI systems papers. Do not resubmit to AEI.",
+  "pre_steps": [
+    "Complete or clean Incomplete EAAI transfer draft before a second Submit (agent will not touch portal).",
+    "IASC 97687 was rejected — do not return there with unchanged framing.",
+    "Re-check figures/tables against ADVEI-D-26-13928.pdf (text extraction may miss layout)."
+  ],
+  "remaining_gaps": [
+    "No new quantitative re-run; relies on prior submission evidence.",
+    "PDF-to-DOCX extraction may need manual figure reattachment."
+  ],
+  "built_for": "remaining-packs-shard-C-dec12",
+  "updated": "2026-12-12 15:26 Asia/Tehran",
+  "executed_by": "AI agent (shard C)"
+}
