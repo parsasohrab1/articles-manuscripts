@@ -1,5 +1,7 @@
-وضعیت 2026-12-12 09:15 Asia/Tehran
+وضعیت 2026-12-12 12:57 Asia/Tehran
 Persian discharge NLP — برای ثبت
-رد: JBI-26-4453
-مقصد: International Journal of Medical Informatics — https://www.editorialmanager.com/ijmedinf/
+رد: JBI-26-4453 (خارج از scope)
+مقصد: International Journal of Medical Informatics
 پوشه: persian-discharge-upload/برای-ثبت
+manuscript: Persian-Discharge-IJMI-manuscript.docx
+اجرا: AI agent

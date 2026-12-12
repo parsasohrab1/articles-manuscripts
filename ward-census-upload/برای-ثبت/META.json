@@ -2,14 +2,22 @@
   "author": "Mohammad Parsa Sohrabi",
   "affiliation": "Parsa International Group, Istanbul, Turkey",
   "email": "oil.ms.sohrabi@gmail.com",
-  "id": "ward",
+  "id": "ward-census-advei",
   "reject": "ADVEI-D-26-13653",
   "host": "BMC Health Services Research",
+  "alt_hosts": [
+    "Health Care Management Science",
+    "Operations Research for Health Care"
+  ],
   "portal": "https://www.editorialmanager.com/bmchess/",
-  "ms": null,
-  "status": "blocker_pdf_only_stub",
-  "pickup_queue": false,
-  "updated": "2026-12-12 12:34 Asia/Tehran",
-  "blocker": "فقط PDF آرشیو — دست‌نوشته Word بازنویسی‌شده لازم است",
-  "note_fa": "فقط PDF رد/META موجود است؛ دست‌نوشته Word بازنویسی‌شده نیست — قبل از ثبت باید MS کامل از ریپوی محصول ساخته شود."
+  "ms": "WardCensus-BMCHSR-manuscript.docx",
+  "status": "ready_to_register",
+  "trl": 4,
+  "trl_note": "Synthetic deterministic corpus only; needs real HIS data for TRL5",
+  "data": "synthetic_seeded",
+  "pickup_queue": true,
+  "portal_note": "Decline AEI transfer unless intentional",
+  "note_fa": "پک کامل Word از PDF رد بازسازی شد؛ TRL4 مصنوعی صادقانه. Decline انتقال AEI.",
+  "updated": "2026-12-12 12:57 Asia/Tehran",
+  "executed_by": "AI agent"
 }

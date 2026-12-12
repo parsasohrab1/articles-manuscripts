@@ -1,4 +1,8 @@
-وضعیت 2026-12-12 12:34 Asia/Tehran
-tumour-upload — STUB
+وضعیت 2026-12-12 12:57 Asia/Tehran
+Tumour conformal — برای ثبت
+رد: ADVEI-D-26-14021
 مقصد: Briefings in Bioinformatics
-دست‌نوشته Word کامل نیست. ثبت نکنید تا MS آماده شود.
+پوشه: tumour-upload/برای-ثبت
+manuscript: TumourConformal-BIB-manuscript.docx
+یادداشت: اعداد عمومی UCI؛ Decline انتقال AEI.
+اجرا: AI agent

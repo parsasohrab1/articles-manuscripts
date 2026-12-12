@@ -1,0 +1,7 @@
+وضعیت 2026-12-12 12:57 Asia/Tehran
+MEDIA-D-26-04616 — اصلاح نویسنده (همان لاگ)
+مقصد: Medical Image Analysis
+پوشه: media-imagingqc-upload/برای-ثبت
+manuscript: MEDIA-D-26-04616-author-corrected.docx
+یادداشت: فقط در صورت درخواست پورتال آپلود کنید؛ MS جدید نسازید.
+اجرا: AI agent

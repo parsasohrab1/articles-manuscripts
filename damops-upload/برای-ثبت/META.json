@@ -1,10 +1,10 @@
 {
   "id": "damops",
-  "reject": "HYDROL90741 (Journal of Hydrology)",
+  "reject": "HYDROL90741 / ADVEI-D-26-13719 family",
   "reject_notes": [
     "Insufficient scientific impact / significance for JoH"
   ],
-  "status": "needs_registration",
+  "status": "ready_to_register",
   "fully_registered": false,
   "host": "Journal of Water Resources Planning and Management (ASCE)",
   "portal": "https://www.editorialmanager.com/JRNWRENG/",
@@ -24,7 +24,7 @@
     "Table 1 and discussion use ResOpsUS research/results.json metrics only",
     "REJECT_REMEDIATION quantifies cost/reliability deltas per dam"
   ],
-  "updated": "2026-12-12",
+  "updated": "2026-12-12 12:57 Asia/Tehran",
   "sidecars": {
     "abstract": "DamOps-JWRPM-abstract.docx",
     "highlights": "DamOps-JWRPM-highlights.docx",
@@ -32,5 +32,7 @@
     "keywords": "DamOps-JWRPM-keywords.docx",
     "cover": "DamOps-JWRPM-cover-letter.docx"
   },
-  "note_fa": " فایل‌های JoH-* فقط مرجع‌اند؛ برای ثبت از DamOps-JWRPM-* استفاده کنید."
+  "note_fa": " فایل‌های JoH-* فقط مرجع‌اند؛ برای ثبت از DamOps-JWRPM-* استفاده کنید.",
+  "slice_a_note": "Confirmed JWRPM pack sidecars present; do not resubmit JoH same framing",
+  "executed_by": "AI agent"
 }

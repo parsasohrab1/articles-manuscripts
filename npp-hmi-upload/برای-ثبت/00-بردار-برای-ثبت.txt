@@ -1,13 +1,8 @@
-NPP-HMI — Annals of Nuclear Energy
-رد NET: NETJOURNAL-D-26-02604 (نوآوری)
-حذف اشتباه: NETJOURNAL-D-26-02660 (نامه به‌جای MS)
-پیش‌نویس NED: Unsubmit قبل از ثبت
-پورتال: https://www.editorialmanager.com/anucene/
-
-فایل‌ها:
-title-page.docx
-NPP-HMI-ANUCENE-manuscript.docx
-cover-letter.docx abstract.docx highlights.docx keywords.docx declaration.docx
-figures/ (۷ شکل)
-
-نویسنده: Mohammad Parsa Sohrabi — Petro Pala Toos, Tehran, Iran
+وضعیت 2026-12-12 12:57 Asia/Tehran
+NPP-HMI — پک Annals آماده؛ پورتال مسدود تا cleanup
+Withdraw لازم: NETJOURNAL-D-26-02660 (عنوان Cover letter)
+Unsubmit لازم: NED Waiting Approval
+مقصد: Annals of Nuclear Energy
+پوشه: npp-hmi-upload/برای-ثبت
+manuscript: NPP-HMI-ANUCENE-manuscript.docx
+اجرا: AI agent (بدون mutate پورتال)

@@ -2,14 +2,21 @@
   "author": "Mohammad Parsa Sohrabi",
   "affiliation": "Parsa International Group, Istanbul, Turkey",
   "email": "oil.ms.sohrabi@gmail.com",
-  "id": "tumour",
+  "id": "tumour-conformal-advei",
   "reject": "ADVEI-D-26-14021",
   "host": "Briefings in Bioinformatics",
+  "alt_hosts": [
+    "Bioinformatics",
+    "Computers in Biology and Medicine"
+  ],
   "portal": "https://mc.manuscriptcentral.com/bib/",
-  "ms": null,
-  "status": "blocker_pdf_only_stub",
-  "pickup_queue": false,
-  "updated": "2026-12-12 12:34 Asia/Tehran",
-  "blocker": "فقط PDF آرشیو — دست‌نوشته Word بازنویسی‌شده لازم است",
-  "note_fa": "فقط PDF رد/META موجود است؛ دست‌نوشته Word بازنویسی‌شده نیست — قبل از ثبت باید MS کامل از ریپوی محصول ساخته شود."
+  "ms": "TumourConformal-BIB-manuscript.docx",
+  "status": "ready_to_register",
+  "trl": 4,
+  "dataset": "UCI pan-cancer RNA-Seq (801 samples)",
+  "pickup_queue": true,
+  "portal_note": "Decline AEI transfer unless intentional",
+  "note_fa": "پک کامل از PDF رد بازسازی شد؛ اعداد UCI بدون جعل. Decline انتقال AEI.",
+  "updated": "2026-12-12 12:57 Asia/Tehran",
+  "executed_by": "AI agent"
 }

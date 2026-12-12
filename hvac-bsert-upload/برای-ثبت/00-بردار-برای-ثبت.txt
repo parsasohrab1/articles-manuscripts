@@ -1,0 +1,7 @@
+وضعیت 2026-12-12 12:57 Asia/Tehran
+HVAC opening-hours — برای ثبت BSERT
+رد: ENB-D-26-10731 / ENB-D-26-10852
+مقصد: Building Services Engineering Research & Technology
+پوشه: hvac-bsert-upload/برای-ثبت
+manuscript: HVAC-BSERT-manuscript.docx
+اجرا: AI agent
