@@ -1,0 +1,7 @@
+وضعیت 2026-12-12 12:57 Asia/Tehran
+Gas-turbine ACI NOx — برای ثبت Fuel
+رد: ENB-D-26-10855
+مقصد: Fuel
+پوشه: gasturbine-fuel-upload/برای-ثبت
+manuscript: GasTurbine-ACI-Fuel-manuscript.docx
+اجرا: AI agent

@@ -1,7 +1,10 @@
 {
   "id": "damops",
   "slice": "D",
-  "reject": "HYDROL90741",
+  "reject": "HYDROL90741 / ADVEI-D-26-13719 family",
+  "reject_notes": [
+    "Insufficient scientific impact / significance for JoH"
+  ],
   "host": "Journal of Water Resources Planning and Management (ASCE)",
   "portal": "https://www.editorialmanager.com/JRNWRENG/",
   "alt_host": "Journal of Hydrology: Regional Studies",
@@ -16,6 +19,7 @@
   "trl_note": "ResOpsUS retrospective simulation; TRL 5 not claimed",
   "dataset": "ResOpsUS DOI 10.5281/zenodo.5367383",
   "status": "ready_to_register",
+  "fully_registered": false,
   "journal_change": true,
   "figures": [
     "fig1_graphical_abstract.png",
@@ -26,6 +30,15 @@
     "fig6_coverage_closure.png",
     "fig7_clipped_months.png"
   ],
-  "updated": "2026-12-12 Asia/Tehran",
+  "sidecars": {
+    "abstract": "DamOps-JWRPM-abstract.docx",
+    "highlights": "DamOps-JWRPM-highlights.docx",
+    "declaration": "DamOps-JWRPM-declaration.docx",
+    "keywords": "DamOps-JWRPM-keywords.docx",
+    "cover": "DamOps-JWRPM-cover-letter.docx"
+  },
+  "note_fa": " فایل‌های JoH-* فقط مرجع‌اند؛ برای ثبت از DamOps-JWRPM-* استفاده کنید.",
+  "slice_a_note": "Confirmed JWRPM pack sidecars present; do not resubmit JoH same framing",
+  "updated": "2026-12-12 13:00 Asia/Tehran",
   "executed_by": "AI agent"
 }

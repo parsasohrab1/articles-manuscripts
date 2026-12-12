@@ -1,0 +1,20 @@
+{
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "id": "ENB-D-26-10731",
+  "also_rejects": [
+    "ENB-D-26-10852",
+    "ENB-D-26-10658"
+  ],
+  "reject": "ENB Completed-Reject (HVAC opening-hours family)",
+  "host": "Building Services Engineering Research & Technology",
+  "portal": "https://mc.manuscriptcentral.com/bsert",
+  "ms": "HVAC-BSERT-manuscript.docx",
+  "status": "ready_to_register",
+  "product": "hvac-opening-hours",
+  "trl_note": "Measured public building data; no control action applied",
+  "note_fa": "ENB-10731/10852 رد شده‌اند — به ENB برنگردید؛ پک BSERT آماده است.",
+  "updated": "2026-12-12 12:57 Asia/Tehran",
+  "executed_by": "AI agent"
+}

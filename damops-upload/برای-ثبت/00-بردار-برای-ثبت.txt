@@ -1,4 +1,10 @@
-DamOps — Slice D
-رد HYDROL90741 → مقصد ASCE JWRPM
-فایل ثبت: DamOps-JWRPM-* (نه JoH-*)
-Mohammad Parsa Sohrabi | Petro Pala Toos, Tehran, Iran | oil.ms.sohrabi@gmail.com
+وضعیت 2026-12-12 13:00 Asia/Tehran
+DamOps — Slice D — برای ثبت JWRPM (ASCE)
+رد: HYDROL90741 (insufficient impact); prior ADVEI-D-26-13719
+مقصد: Journal of Water Resources Planning and Management
+پورتال: https://www.editorialmanager.com/JRNWRENG/
+پوشه: damops-upload/برای-ثبت
+manuscript: DamOps-JWRPM-manuscript.docx
+یادداشت: فایل‌های JoH-* فقط آرشیو؛ برای ثبت از DamOps-JWRPM-* استفاده کنید.
+نویسنده: Mohammad Parsa Sohrabi | Petro Pala Toos, Tehran, Iran | oil.ms.sohrabi@gmail.com
+اجرا: AI agent

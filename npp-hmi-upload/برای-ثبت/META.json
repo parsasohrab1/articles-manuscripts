@@ -26,8 +26,9 @@
     "NETJOURNAL-D-26-02660",
     "NED drafts"
   ],
-  "updated": "2026-12-12 Asia/Tehran",
-  "executed_by": "AI agent",
+  "pickup_queue": false,
+  "note_fa": "پک Annals آماده؛ Withdraw NETJOURNAL-D-26-02660 و Unsubmit NED فقط با تأیید کاربر.",
+  "slice_a": "portal_state_untouched_per_brief",
   "figures": [
     "fig1.png",
     "fig2.png",
@@ -36,5 +37,7 @@
     "fig5.png",
     "fig6.png",
     "fig7.png"
-  ]
+  ],
+  "updated": "2026-12-12 13:00 Asia/Tehran",
+  "executed_by": "AI agent"
 }

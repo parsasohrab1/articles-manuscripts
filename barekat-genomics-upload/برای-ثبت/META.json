@@ -2,7 +2,7 @@
   "author": "Mohammad Parsa Sohrabi",
   "affiliation": "Parsa International Group, Istanbul, Turkey",
   "email": "oil.ms.sohrabi@gmail.com",
-  "id": "barekat-genomics",
+  "id": "barekat-crmethods",
   "reject": "CR-METHODS-D-26-00833",
   "host": "BMC Genomics",
   "alt_hosts": [
@@ -11,9 +11,10 @@
   ],
   "portal": "https://www.editorialmanager.com/bmcgeno/",
   "ms": "barekat-Genomics-BMCGenomics-manuscript.docx",
-  "status": "needs_registration_after_methods_upgrade",
-  "pickup_queue": false,
-  "updated": "2026-12-12 09:15 Asia/Tehran",
-  "note_fa": "نامه خطاب به BMC Genomics است؛ منبع CRMETH فقط آرشیو.",
-  "cover": "cover-letter.docx"
+  "status": "ready_to_register",
+  "trl_note": "Existing validation only; deeper held-out benchmarks still desirable",
+  "pickup_queue": true,
+  "note_fa": "نامه BMC Genomics؛ شواهد موجود. ارتقای بنچمارک اختیاری برای TRL5 قوی‌تر.",
+  "updated": "2026-12-12 12:57 Asia/Tehran",
+  "executed_by": "AI agent"
 }

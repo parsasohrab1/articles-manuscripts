@@ -1,4 +1,7 @@
-وضعیت 2026-12-12 12:28 Asia/Tehran
-gas-apen-upload — ثبت شده — Decline all انتقال APEN
-شناسه: JGSE-D-26-02603
-پورتال: https://www.editorialmanager.com/jngse/
+وضعیت 2026-12-12 12:57 Asia/Tehran
+Gas offtake — ثبت‌شده؛ ارسال مجدد نکنید
+رد APEN: APEN-D-26-31176
+ثبت فعال: JGSE-D-26-02603
+اقدام پورتال: Decline all انتقال APEN
+پوشه: gas-apen-upload/برای-ثبت
+اجرا: AI agent
