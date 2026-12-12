@@ -1,0 +1,10 @@
+تغییر ژورنال — npp-hmi-annals
+تاریخ: 2026-12-13 Asia/Tehran
+شناسه قبلی: NETJOURNAL-D-26-02604 / ADVEI-D-26-14006 / ANUCENE-D-26-01912
+ژورنال قبلی: Nuclear Engineering and Technology / AEI / Annals (prior desk)
+مقصد: Annals of Nuclear Energy
+پورتال: https://www.editorialmanager.com/anucene/
+وضعیت: needs_portal_cleanup_then_ready
+TRL: Simulator/open-set methods — no plant/operator field data
+پوشه: journal-change/npp-hmi-annals/برای-ثبت
+ایجنت Submit/Withdraw/Delete نمی‌کند — ثبت با کاربر.

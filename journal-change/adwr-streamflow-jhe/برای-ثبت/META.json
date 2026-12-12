@@ -1,0 +1,19 @@
+{
+  "slug": "adwr-streamflow-jhe",
+  "journal_change": true,
+  "prior_id": "ADWR-D-26-02170 (sibling framing)",
+  "prior_journal": "Advances in Water Resources",
+  "host": "Journal of Hydrologic Engineering (ASCE)",
+  "portal": "https://ascelibrary.org/journal/jhyeff",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "status": "pack_ready_mutex_check",
+  "trl": "TRL4 — conformal coverage on USGS",
+  "reason_quote": "Same ADWR applied/out-of-scope family; conformal streamflow coverage rewrite for JHE.",
+  "justification": "Separate framing from adwr-jhe pack and from HydroGate JoH — register at most one ADWR→JHE sibling if overlap risk.",
+  "dual": "Mutex with adwr-jhe if same study; no dual with HydroGate.",
+  "updated": "2026-12-13 Asia/Tehran",
+  "executed_by": "AI agent",
+  "folder": "journal-change/adwr-streamflow-jhe/برای-ثبت"
+}

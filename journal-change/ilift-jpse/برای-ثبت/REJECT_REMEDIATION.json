@@ -1,0 +1,8 @@
+{
+  "reject": "GEOEN47720",
+  "reason": "Geoenergy Science and Engineering out of scope / rebranding",
+  "revive_path": "change_journal",
+  "host": "Journal of Petroleum Science and Engineering",
+  "remediation": "Retargeted pack; affiliation Petro Pala Toos; numbers synced from product results.json",
+  "ms": "iLift-JPSE-manuscript.docx"
+}

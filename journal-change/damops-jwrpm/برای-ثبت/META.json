@@ -1,0 +1,19 @@
+{
+  "slug": "damops-jwrpm",
+  "journal_change": true,
+  "prior_id": "HYDROL90741",
+  "prior_journal": "Journal of Hydrology",
+  "host": "Journal of Water Resources Planning and Management (ASCE)",
+  "portal": "https://www.editorialmanager.com/JRNWRENG/",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "status": "pack_ready",
+  "trl": "TRL4 retrospective ResOpsUS simulation",
+  "reason_quote": "your manuscript does not have the scientific significance required by this journal and we must therefore reject it… Insufficient Impact… Journal Finder",
+  "justification": "ASCE JWRPM targets decision-impact of forecasts on reservoir operations — matches ResOpsUS retrospective framing better than JoH impact bar. ASCE member/subscription access; no Elsevier transfer needed.",
+  "dual": "Do not resubmit JoH framing; do not dual with open HydroGate JoH HYDROL90703.",
+  "updated": "2026-12-13 Asia/Tehran",
+  "executed_by": "AI agent",
+  "folder": "journal-change/damops-jwrpm/برای-ثبت"
+}

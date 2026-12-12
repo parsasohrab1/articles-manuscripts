@@ -1,0 +1,19 @@
+{
+  "slug": "npp-hmi-annals",
+  "journal_change": true,
+  "prior_id": "NETJOURNAL-D-26-02604 / ADVEI-D-26-14006 / ANUCENE-D-26-01912",
+  "prior_journal": "Nuclear Engineering and Technology / AEI / Annals (prior desk)",
+  "host": "Annals of Nuclear Energy",
+  "portal": "https://www.editorialmanager.com/anucene/",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "status": "needs_portal_cleanup_then_ready",
+  "trl": "Simulator/open-set methods — no plant/operator field data",
+  "reason_quote": "NET novelty reject; AEI transfer; prior Annals desk decline; NETJOURNAL-D-26-02660 withdraw requested for wrong transfer cover letter.",
+  "justification": "Annals / Progress in Nuclear Energy fit certified open-set accident diagnosis for NPP operator displays. Energy affiliation only. User must Unsubmit NED + Withdraw 02660 before new submit. Pack includes ANUCENE and PNE manuscripts.",
+  "dual": "Withdraw/unsubmit conflicting NET/NED drafts first; decline AEI transfer shopping.",
+  "updated": "2026-12-13 Asia/Tehran",
+  "executed_by": "AI agent",
+  "folder": "journal-change/npp-hmi-annals/برای-ثبت"
+}

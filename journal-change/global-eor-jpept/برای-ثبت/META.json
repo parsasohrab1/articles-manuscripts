@@ -1,0 +1,19 @@
+{
+  "slug": "global-eor-jpept",
+  "journal_change": true,
+  "prior_id": "GEOEN47559",
+  "prior_journal": "Geoenergy Science and Engineering (JPSE rebrand path)",
+  "host": "Journal of Petroleum Exploration and Production Technology",
+  "portal": "https://www.editorialmanager.com/pept/",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "status": "pack_ready",
+  "trl": "TRL3–4 design study — 12–15% recovery targets not field-measured",
+  "reason_quote": "Reject - Out of Scope due to rebranding — topic falls outside of this journal after rebranding.",
+  "justification": "JPEPT publishes EOR screening/design studies. Distinct from active EORScreen EGYR-D-26-05440 — do not dual-submit same family.",
+  "dual": "No dual with EGYR-D-26-05440 EORScreen.",
+  "updated": "2026-12-13 Asia/Tehran",
+  "executed_by": "AI agent",
+  "folder": "journal-change/global-eor-jpept/برای-ثبت"
+}

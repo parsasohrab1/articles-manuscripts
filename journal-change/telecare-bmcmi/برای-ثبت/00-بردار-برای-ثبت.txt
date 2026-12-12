@@ -1,0 +1,10 @@
+تغییر ژورنال — telecare-bmcmi
+تاریخ: 2026-12-13 Asia/Tehran
+شناسه قبلی: AIIM-D-26-07903
+ژورنال قبلی: Artificial Intelligence In Medicine
+مقصد: BMC Medical Informatics and Decision Making
+پورتال: https://bmcmedinformdecismak.biomedcentral.com/
+وضعیت: pack_ready
+TRL: TRL4 synthetic validation only — no multi-site clinical TRL5 claim
+پوشه: journal-change/telecare-bmcmi/برای-ثبت
+ایجنت Submit/Withdraw/Delete نمی‌کند — ثبت با کاربر.

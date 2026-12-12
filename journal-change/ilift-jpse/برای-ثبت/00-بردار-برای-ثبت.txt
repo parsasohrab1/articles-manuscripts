@@ -1,0 +1,10 @@
+تغییر ژورنال — ilift-jpse
+تاریخ: 2026-12-13 Asia/Tehran
+شناسه قبلی: GEOEN47720
+ژورنال قبلی: Geoenergy Science and Engineering
+مقصد: Journal of Petroleum Science and Engineering (Geoenergy Science and Engineering portal family)
+پورتال: https://www.editorialmanager.com/petrol/
+وضعیت: registered_do_not_resubmit
+TRL: From product research/s_pet_intellilift/results.json
+پوشه: journal-change/ilift-jpse/برای-ثبت
+ایجنت Submit/Withdraw/Delete نمی‌کند — ثبت با کاربر.

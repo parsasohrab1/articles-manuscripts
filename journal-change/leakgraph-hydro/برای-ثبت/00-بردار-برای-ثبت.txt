@@ -1,0 +1,10 @@
+تغییر ژورنال — leakgraph-hydro
+تاریخ: 2026-12-13 Asia/Tehran
+شناسه قبلی: ENVSOFT-D-26-04512 / WRENG-8084 Sent Back
+ژورنال قبلی: Environmental Modelling & Software / ASCE JWRPM
+مقصد: Journal of Hydroinformatics
+پورتال: https://www.editorialmanager.com/hydro/
+وضعیت: pack_ready_choose_one_path
+TRL: Simulation-only BattLeDIM (not field)
+پوشه: journal-change/leakgraph-hydro/برای-ثبت
+ایجنت Submit/Withdraw/Delete نمی‌کند — ثبت با کاربر.

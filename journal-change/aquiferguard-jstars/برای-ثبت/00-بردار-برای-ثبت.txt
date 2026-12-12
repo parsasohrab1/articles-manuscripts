@@ -1,0 +1,10 @@
+تغییر ژورنال — aquiferguard-jstars
+تاریخ: 2026-12-13 Asia/Tehran
+شناسه قبلی: ASOC-D-26-22354
+ژورنال قبلی: Applied Soft Computing
+مقصد: IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (JSTARS)
+پورتال: https://mc.manuscriptcentral.com/jstars
+وضعیت: pack_ready_decline_asoc_transfer
+TRL: TRL4 — public California DWR heads + TRE Altamira InSAR; site hold-out metrics in manuscript
+پوشه: journal-change/aquiferguard-jstars/برای-ثبت
+ایجنت Submit/Withdraw/Delete نمی‌کند — ثبت با کاربر.

@@ -1,0 +1,19 @@
+{
+  "slug": "omicsguard-bib",
+  "journal_change": true,
+  "prior_id": "pr-2026-011017",
+  "prior_journal": "Journal of Proteome Research",
+  "host": "Briefings in Bioinformatics",
+  "portal": "https://mc.manuscriptcentral.com/bib",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Parsa International Group, Istanbul, Turkey",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "status": "pack_ready",
+  "trl": "Methods/software — TRL per pack TRL.md / results.json; no new wet-lab proteomics",
+  "reason_quote": "manuscript is outside the scope of the Journal… We rarely accept unsolicited reviews unless they address a timely and compelling area of proteomics research.",
+  "justification": "BIB publishes multi-omics methods/software reviews and frameworks. Scope matches OmicsGuard better than proteomics-only JPR. Check APC/OA options at Oxford. Optional alt: BMC Bioinformatics.",
+  "dual": "Do not resubmit to JPR.",
+  "updated": "2026-12-13 Asia/Tehran",
+  "executed_by": "AI agent",
+  "folder": "journal-change/omicsguard-bib/برای-ثبت"
+}

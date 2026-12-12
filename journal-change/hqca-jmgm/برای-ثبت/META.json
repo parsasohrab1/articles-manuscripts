@@ -1,0 +1,19 @@
+{
+  "slug": "hqca-jmgm",
+  "journal_change": true,
+  "prior_id": "CIBM transfer → JMGM-D-26-03651 Sent Back",
+  "prior_journal": "Computers in Biology and Medicine (transfer)",
+  "host": "Journal of Molecular Graphics and Modelling",
+  "portal": "https://www.editorialmanager.com/jmgm/",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Parsa International Group, Istanbul, Turkey",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "status": "sent_back_pack_ready",
+  "trl": "Hybrid QC simulator evidence in results.json — no wet-lab binding assay",
+  "reason_quote": "CIBM decline/transfer; JMGM Sent Back incomplete — complete current transfer rather than journal-shop.",
+  "justification": "Complete Elsevier transfer to JMGM (molecular graphics / docking simulation scope). User Edit → Build PDF → Approve. Do not open a parallel host.",
+  "dual": "Complete JMGM Sent Back only.",
+  "updated": "2026-12-13 Asia/Tehran",
+  "executed_by": "AI agent",
+  "folder": "journal-change/hqca-jmgm/برای-ثبت"
+}

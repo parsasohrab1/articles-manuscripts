@@ -1,0 +1,16 @@
+{
+  "reject_ids": ["ESWA-D-26-47625", "ENVSOFT-D-26-04512"],
+  "sent_back": "WRENG-8084",
+  "reject": "ENVSOFT-D-26-04512",
+  "verbatim_theme": "novelty / desk volume; Sent Back corrections at ASCE",
+  "host": "Journal of Hydroinformatics",
+  "remediations": [
+    "Promoted fuller BattLeDIM manuscript into JWRPM Sent Back + Hydroinformatics packs",
+    "Affiliation fixed to Petro Pala Toos",
+    "Simulation caveat and base-rate precision emphasised",
+    "Portal state intentionally untouched"
+  ],
+  "ms": "LeakGraph-JWRPM-SentBack-manuscript.docx",
+  "alt_ms": "LeakGraph-HYDRO-manuscript.docx",
+  "executed_by": "AI agent"
+}

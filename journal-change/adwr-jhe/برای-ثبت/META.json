@@ -1,0 +1,19 @@
+{
+  "slug": "adwr-jhe",
+  "journal_change": true,
+  "prior_id": "ADWR-D-26-02170",
+  "prior_journal": "Advances in Water Resources",
+  "host": "Journal of Hydrologic Engineering (ASCE)",
+  "portal": "https://ascelibrary.org/journal/jhyeff",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "status": "pack_ready",
+  "trl": "TRL4 — USGS 120-gauge conformal coverage (prior ADWR empirical numbers retained)",
+  "reason_quote": "ADWR reject for applied/engineering framing (rewritten for hydrologic engineering practice after ADWR out-of-scope/applied reject).",
+  "justification": "ASCE JHE publishes applied hydrologic engineering methods on public USGS networks. Distinct from HydroGate gating paper active at JoH (HYDROL90703).",
+  "dual": "Do not return to ADWR; no dual with HydroGate HYDROL90703 / JoH streamflow sibling.",
+  "updated": "2026-12-13 Asia/Tehran",
+  "executed_by": "AI agent",
+  "folder": "journal-change/adwr-jhe/برای-ثبت"
+}

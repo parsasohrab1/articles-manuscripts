@@ -1,0 +1,63 @@
+{
+  "reject": "HYDROL90741 insufficient impact/scientific significance",
+  "remediations_applied": [
+    "Expanded JWRPM manuscript from JoH body + ResOpsUS decision-impact table",
+    "Retarget planning/decision framing; JoH files kept as archive only",
+    "TRL 4 honest; coverage/closure screens retained"
+  ],
+  "decision_impact_from_resops": {
+    "summary_sentence": "On the inferred cost, the forecast release is lower than the historical release on 4 of 4 reservoirs, and lower than the climatological SDP on 1 of 4. Where the test mass balance closes within 0.25 of mean inflow and historical releases are clipped in at most 0.05 of months (1 of 4), the forecast release is lower than historical on 1 of 1 and lower than the climatological SDP on 0 of 1.",
+    "n_forecast_cost_lower_than_historical": 4,
+    "n_reservoirs": 4,
+    "per_reservoir": [
+      {
+        "dam": "Sandy Lake Dam and Lock",
+        "historical_cost_per_month": 215.12387905274207,
+        "forecast_cost_per_month": 0.7451445228602542,
+        "forecast_cost_minus_historical": -214.37873452988183,
+        "historical_reliability": 0.6083333333333334,
+        "forecast_reliability": 0.7333333333333334,
+        "coverage_0.90_target": 0.9288702928870293
+      },
+      {
+        "dam": "Jeffrey Reg Dam",
+        "historical_cost_per_month": 34.11043021543424,
+        "forecast_cost_per_month": 23.28428604358107,
+        "forecast_cost_minus_historical": -10.826144171853173,
+        "historical_reliability": 0.46111111111111114,
+        "forecast_reliability": 0.4444444444444444,
+        "coverage_0.90_target": 0.7486033519553073
+      },
+      {
+        "dam": "Kentucky",
+        "historical_cost_per_month": 21.92913109050372,
+        "forecast_cost_per_month": 21.728244561653693,
+        "forecast_cost_minus_historical": -0.20088652885002745,
+        "historical_reliability": 0.3388888888888889,
+        "forecast_reliability": 0.34444444444444444,
+        "coverage_0.90_target": 0.9273743016759777
+      },
+      {
+        "dam": "Norfork",
+        "historical_cost_per_month": 49.69632215266423,
+        "forecast_cost_per_month": 5.020334476872203,
+        "forecast_cost_minus_historical": -44.67598767579203,
+        "historical_reliability": 0.5055555555555555,
+        "forecast_reliability": 0.6,
+        "coverage_0.90_target": 0.8268156424581006
+      }
+    ]
+  },
+  "ms": "DamOps-JWRPM-manuscript.docx",
+  "figs": [
+    "fig1_graphical_abstract.png",
+    "fig2_method_flowchart.png",
+    "fig3_time_split.png",
+    "fig4_cost.png",
+    "fig5_reliability_flood.png",
+    "fig6_coverage_closure.png",
+    "fig7_clipped_months.png"
+  ],
+  "evidence": "resops_results.json",
+  "updated": "2026-12-12 Asia/Tehran"
+}

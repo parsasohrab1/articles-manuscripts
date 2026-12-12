@@ -1,0 +1,5 @@
+Slice C note (2026-12-12 12:58 Asia/Tehran)
+Article: controltune / JGGC-D-26-01308
+Action executed by AI agent: NO change to ControlTune-JPC-manuscript.docx (brief forbids touching ControlTune/JPC draft and JGGC-D-26-01308 portal state).
+Pack remains ready for Journal of Process Control AFTER user confirms Withdraw of JGGC-D-26-01308.
+Portal submit: not performed.

@@ -1,0 +1,10 @@
+تغییر ژورنال — adwr-streamflow-jhe
+تاریخ: 2026-12-13 Asia/Tehran
+شناسه قبلی: ADWR-D-26-02170 (sibling framing)
+ژورنال قبلی: Advances in Water Resources
+مقصد: Journal of Hydrologic Engineering (ASCE)
+پورتال: https://ascelibrary.org/journal/jhyeff
+وضعیت: pack_ready_mutex_check
+TRL: TRL4 — conformal coverage on USGS
+پوشه: journal-change/adwr-streamflow-jhe/برای-ثبت
+ایجنت Submit/Withdraw/Delete نمی‌کند — ثبت با کاربر.

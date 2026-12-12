@@ -1,0 +1,16 @@
+{
+  "reject": "ADVEI-D-26-14089",
+  "reason": "insufficient informatics novelty",
+  "remediation": "Remap to Control Engineering Practice / Journal of Process Control; reproducible DaISy uncertainty-aware PI audit; TRL-5 package with tests",
+  "host": "Journal of Process Control",
+  "ms": "ControlTune-JPC-manuscript.docx",
+  "figs": [
+    "f1.png",
+    "f2.png",
+    "f3.png",
+    "f4.png",
+    "f5.png",
+    "f6.png",
+    "f7.png"
+  ]
+}
