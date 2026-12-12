@@ -10,6 +10,8 @@
   "ms": "UAVGuard-Measurement-manuscript.docx",
   "status": "registered_ok_do_not_resubmit",
   "pickup_queue": false,
-  "updated": "2026-12-12 09:15 Asia/Tehran",
-  "note_fa": "ثبت شده MEAS-D-26-26938 — ارسال مجدد نکنید. با HydroGuard MEAS-D-26-26460 قاطی نشود."
+  "updated": "2026-12-12 Asia/Tehran",
+  "note_fa": "ثبت شده MEAS-D-26-26938 — ارسال مجدد نکنید. با HydroGuard MEAS-D-26-26460 قاطی نشود.",
+  "executed_by": "AI agent",
+  "slice_b_note": "No scientific rewrite; already registered — do not resubmit"
 }

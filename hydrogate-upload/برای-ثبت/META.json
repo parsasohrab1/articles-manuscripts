@@ -1,0 +1,16 @@
+{
+  "id": "hydrogate",
+  "reject": "ADWR-D-26-02170; Hydrology MDPI / hydrology-4687792 family",
+  "host": "Journal of Hydrology",
+  "portal": "https://www.editorialmanager.com/hydrol/",
+  "portal_id": "HYDROL90703",
+  "ms": "HydroGate-JoH-REALDATA-manuscript.docx",
+  "status": "registered_do_not_resubmit",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "product_repo": "https://github.com/parsasohrab1/articles-hydrogate-streamflow",
+  "executed_by": "AI agent",
+  "updated": "2026-12-12 Asia/Tehran",
+  "note_fa": "ثبت‌شده HYDROL90703 — ارسال مجدد نکنید. ADWR و Hydrology MDPI جایگزین شده‌اند."
+}

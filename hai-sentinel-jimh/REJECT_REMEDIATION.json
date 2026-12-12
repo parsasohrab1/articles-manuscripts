@@ -1,13 +1,6 @@
 {
-  "remediation": "JIMH unspecified: health affiliation + synthetic TRL framing",
-  "host": "Infection Control / BMC Infectious Diseases methods",
-  "figs": [
-    "f1.png",
-    "f2.png",
-    "f3.png",
-    "f4.png",
-    "f5.png",
-    "f6.png"
-  ],
-  "ms": "HAI-Sentinel-REALDATA-manuscript.docx"
+  "reject": "JIMH-97690",
+  "host": "BMC Medical Informatics and Decision Making",
+  "ms": "HAI-Sentinel-REALDATA-manuscript.docx",
+  "executed_by": "AI agent"
 }

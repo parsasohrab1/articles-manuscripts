@@ -6,11 +6,13 @@
   "reject": "AIIM-D-26-07903",
   "host": "BMC Medical Informatics and Decision Making",
   "alt_host": "Journal of Medical Systems",
-  "portal": "https://www.editorialmanager.com/bmcmed/",
+  "portal": "https://bmcmedinformdecismak.biomedcentral.com/",
   "alt_portal": "https://www.editorialmanager.com/jmeds/",
   "ms": "TeleCare-BMCMI-manuscript.docx",
-  "status": "needs_registration",
-  "pickup_queue": false,
-  "updated": "2026-12-12 09:15 Asia/Tehran",
-  "note_fa": "رد AIIM. مسیر اصلاح JMS ممکن است باز باشد — قبل از ثبت دوگانه تصمیم بگیرید. نامه الگو است."
+  "status": "ready_to_register",
+  "trl": 4,
+  "product_repo": "https://github.com/parsasohrab1/inno-medical-telecare",
+  "executed_by": "AI agent",
+  "updated": "2026-12-12 Asia/Tehran",
+  "note_fa": "رد AIIM. مسیر اصلاح JMS ممکن است باز باشد — قبل از ثبت دوگانه تصمیم بگیرید."
 }

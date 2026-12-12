@@ -1,6 +1,6 @@
-وضعیت 2026-12-12 12:28 Asia/Tehran
-smart-triage-jimh — برای ثبت
+smart-triage — برای ثبت
 مقصد: JMIR Medical Informatics
-پورتال: https://medinform.jmir.org/
 پوشه: smart-triage-upload/برای-ثبت
-وابستگی: Parsa International Group, Istanbul, Turkey
+manuscript: SmartTriage-REALDATA-manuscript.docx
+وضعیت: ready_to_register (TRL4)
+اجرا: AI agent

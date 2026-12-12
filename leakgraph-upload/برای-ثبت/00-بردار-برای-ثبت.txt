@@ -1,11 +1,6 @@
-LeakGraph — Journal of Hydroinformatics
-رد: ESWA-D-26-47625؛ ENVSOFT desk decline
-پورتال: https://www.editorialmanager.com/hydro/
-
-فایل‌ها:
-LeakGraph-HYDRO-manuscript.docx
-cover-letter.docx abstract.docx highlights.docx keywords.docx declaration.docx
-figures/ (۷ شکل)
-REJECT_REMEDIATION.json META.json
-
-نویسنده: Mohammad Parsa Sohrabi — Petro Pala Toos, Tehran, Iran
+leakgraph — برای ثبت
+مقصد: Journal of Hydroinformatics
+پوشه: leakgraph-upload/برای-ثبت
+manuscript: LeakGraph-HYDRO-manuscript.docx
+وضعیت: ready_to_register (L-Town simulation)
+اجرا: AI agent

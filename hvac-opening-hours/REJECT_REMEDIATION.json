@@ -1,22 +1,9 @@
 {
-  "reject_journal": "Control Engineering Practice",
-  "reject_id": "CONENGPRAC-D-26-04646",
-  "reason": "insufficient control technical content, methodological depth, practical validation, and format mismatch",
+  "reject_journal": "Energy & Buildings",
+  "reject_id": "ENB-D-26-10852",
+  "reason": "Completed-Reject (portal verified 2026-12-12)",
   "host": "Building Services Engineering Research & Technology",
-  "remediation": [
-    "Reframe as building-services measurement not CEP controller paper",
-    "Keep measured Fornes numbers",
-    "Explicit dual-submit block while ENB active",
-    "Six figures"
-  ],
-  "figs": [
-    "f1.png",
-    "f2.png",
-    "f3.png",
-    "f4.png",
-    "f5.png",
-    "f6.png"
-  ],
-  "ms": "21-hvac-bsert-REALDATA-manuscript.docx",
-  "fully_registered": false
+  "ms": "HVAC-BSERT-manuscript.docx",
+  "pack": "hvac-upload/برای-ثبت",
+  "executed_by": "AI agent"
 }

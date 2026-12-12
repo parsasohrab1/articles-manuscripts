@@ -1,13 +1,11 @@
 {
-  "remediation": "JIMH unspecified desk: affiliation + TRL honesty + synthetic-only",
-  "host": "BMC Medical Informatics / Journal of Biomedical Informatics",
-  "figs": [
-    "f1.png",
-    "f2.png",
-    "f3.png",
-    "f4.png",
-    "f5.png",
-    "f6.png"
+  "reject": "JIMH-97649",
+  "host": "Journal of Medical Systems",
+  "remediation": [
+    "Rebuilt full methods MS from product core + validation_report.json",
+    "Honest TRL-4 synthetic framing",
+    "Health affiliation Parsa International Group"
   ],
-  "ms": "ClaimsGuard-REALDATA-manuscript.docx"
+  "ms": "ClaimsGuard-REALDATA-manuscript.docx",
+  "executed_by": "AI agent"
 }
