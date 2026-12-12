@@ -1,0 +1,10 @@
+برداشت برای ثبت — healthinfo → BMC Medical Informatics and Decision Making
+عنوان: An Integrated Health Informatics Platform for Heterogeneous Clinical Data Integration and Analytics: Architecture, Interoperability Tests, and Honest Limits
+فایل اصلی: HealthInfo-BMCMIDM-manuscript.docx
+پورتال: https://bmcmedinformdecismak.biomedcentral.com/
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Parsa International Group, Istanbul, Türkiye
+TRL 4 software/methods: architecture + unit tests (test_metrics 2 passed). No clinical outcome claims.
+پیش‌نیاز: HEALTHINFO 2027 abstract (ثبت خلاصه) — confirm conference allows journal full paper. | Do not claim genomics/wearables modules (roadmap only). | Budget BMC APC before Submit.
+ایجنت پورتال ثبت / Submit / Withdraw / Delete نمی‌کند.
+به‌روز: 2026-12-12 15:26 Asia/Tehran

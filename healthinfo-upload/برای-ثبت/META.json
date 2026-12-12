@@ -1,0 +1,26 @@
+{
+  "id": "healthinfo",
+  "title": "An Integrated Health Informatics Platform for Heterogeneous Clinical Data Integration and Analytics: Architecture, Interoperability Tests, and Honest Limits",
+  "host": "BMC Medical Informatics and Decision Making",
+  "portal": "https://bmcmedinformdecismak.biomedcentral.com/",
+  "ms": "HealthInfo-BMCMIDM-manuscript.docx",
+  "status": "pack_ready",
+  "affiliation": "Parsa International Group, Istanbul, Türkiye",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "trl_note": "TRL 4 software/methods: architecture + unit tests (test_metrics 2 passed). No clinical outcome claims.",
+  "field": "health",
+  "justify": "BMC MIDM accepts health-informatics software and methods papers with open code; OA APC applies. Scope matches integration platform without forcing clinical efficacy.",
+  "pre_steps": [
+    "HEALTHINFO 2027 abstract (ثبت خلاصه) — confirm conference allows journal full paper.",
+    "Do not claim genomics/wearables modules (roadmap only).",
+    "Budget BMC APC before Submit."
+  ],
+  "remaining_gaps": [
+    "Docker integration tests not evidenced in this rebuild.",
+    "No real EHR site deployment study."
+  ],
+  "built_for": "remaining-packs-shard-C-dec12",
+  "updated": "2026-12-12 15:26 Asia/Tehran",
+  "executed_by": "AI agent (shard C)"
+}
