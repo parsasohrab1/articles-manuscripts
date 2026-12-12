@@ -1,13 +1,5 @@
 {
-  "remediation": "Remediate ENB quality reject: honest width/coverage heterogeneity + figs",
-  "host": "Energy and Buildings / Applied Energy building track",
-  "figs": [
-    "fig01_mae.png",
-    "fig02_w.png",
-    "fig03_cov.png",
-    "fig04_range.png",
-    "fig05_n.png",
-    "fig06_load.png"
-  ],
-  "ms": "CityEnergy-REALDATA-manuscript.docx"
+  "remediation": "ENB reject already revived via EGYR-D-26-05442; archive pack refreshed",
+  "active_reg": "EGYR-D-26-05442",
+  "ms": "CityEnergy-EGYR-archive-manuscript.docx"
 }

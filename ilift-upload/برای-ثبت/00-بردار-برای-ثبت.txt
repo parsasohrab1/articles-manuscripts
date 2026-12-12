@@ -1,5 +1,4 @@
-وضعیت 2026-12-12 12:28 Asia/Tehran
-iLift 3W — برای ثبت در JPSE
-رد: GEOEN47720
-پورتال: https://www.editorialmanager.com/petrol/
-پوشه: ilift-upload/برای-ثبت
+iLift 3W — Slice D (journal change)
+رد GEOEN47720 → مقصد Journal of Petroleum Science and Engineering
+فایل: iLift-JPSE-manuscript.docx + results.json
+Mohammad Parsa Sohrabi | Petro Pala Toos, Tehran, Iran | oil.ms.sohrabi@gmail.com

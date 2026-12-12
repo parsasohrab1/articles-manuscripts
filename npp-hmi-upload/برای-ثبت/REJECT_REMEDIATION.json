@@ -1,30 +1,12 @@
 {
   "reject_journal": "Nuclear Engineering and Technology",
   "reject_id": "NETJOURNAL-D-26-02604",
-  "erroneous_upload": "NETJOURNAL-D-26-02660 (cover letter submitted as manuscript)",
-  "wrong_draft_portal": "https://www.editorialmanager.com/ned/",
   "verbatim_theme": "insufficient novelty vs prior NPPAD usage",
   "host": "Annals of Nuclear Energy",
-  "portal": "https://www.editorialmanager.com/anucene/",
-  "alt_host": "Progress in Nuclear Energy",
-  "withdraw_unsubmit_first": [
-    "NETJOURNAL-D-26-02660",
-    "NED editorial manager draft"
-  ],
   "remediations": [
-    "Emphasise timed conformal singleton metrics vs offline accuracy",
-    "Report leave-one-type wrong-singleton and open-set AUROC from results.json",
-    "Include title-page.docx; never upload cover letter as manuscript",
-    "Seven figures from certified-diagnosis artwork tied to tables"
+    "Promoted full certified-diagnosis manuscript with energy-only affiliation",
+    "Added explicit novelty statement (timing + open-set audit)",
+    "Title page separate; cover letter never as MS"
   ],
-  "manuscript": "NPP-HMI-ANUCENE-manuscript.docx",
-  "figures": [
-    "fig1.png",
-    "fig2.png",
-    "fig3.png",
-    "fig4.png",
-    "fig5.png",
-    "fig6.png",
-    "fig7.png"
-  ]
+  "ms": "NPP-HMI-ANUCENE-manuscript.docx"
 }

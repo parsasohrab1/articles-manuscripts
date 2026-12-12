@@ -1,13 +1,13 @@
 {
   "id": "damops",
+  "slice": "D",
   "reject": "HYDROL90741 / ADVEI-D-26-13719 family",
   "reject_notes": [
     "Insufficient scientific impact / significance for JoH"
   ],
-  "status": "ready_to_register",
-  "fully_registered": false,
   "host": "Journal of Water Resources Planning and Management (ASCE)",
   "portal": "https://www.editorialmanager.com/JRNWRENG/",
+  "alt_host": "Journal of Hydrology: Regional Studies",
   "do_not_submit": [
     "Journal of Hydrology same framing"
   ],
@@ -18,13 +18,18 @@
   "trl": 4,
   "trl_note": "ResOpsUS retrospective simulation; TRL 5 not claimed",
   "dataset": "ResOpsUS DOI 10.5281/zenodo.5367383",
-  "pickup_queue": false,
-  "remediations_applied": [
-    "Retarget from JoH to JWRPM ASCE with planning/decision framing",
-    "Table 1 and discussion use ResOpsUS research/results.json metrics only",
-    "REJECT_REMEDIATION quantifies cost/reliability deltas per dam"
+  "status": "ready_to_register",
+  "fully_registered": false,
+  "journal_change": true,
+  "figures": [
+    "fig1_graphical_abstract.png",
+    "fig2_method_flowchart.png",
+    "fig3_time_split.png",
+    "fig4_cost.png",
+    "fig5_reliability_flood.png",
+    "fig6_coverage_closure.png",
+    "fig7_clipped_months.png"
   ],
-  "updated": "2026-12-12 12:57 Asia/Tehran",
   "sidecars": {
     "abstract": "DamOps-JWRPM-abstract.docx",
     "highlights": "DamOps-JWRPM-highlights.docx",
@@ -34,5 +39,6 @@
   },
   "note_fa": " فایل‌های JoH-* فقط مرجع‌اند؛ برای ثبت از DamOps-JWRPM-* استفاده کنید.",
   "slice_a_note": "Confirmed JWRPM pack sidecars present; do not resubmit JoH same framing",
+  "updated": "2026-12-12 13:00 Asia/Tehran",
   "executed_by": "AI agent"
 }

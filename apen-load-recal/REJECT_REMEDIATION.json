@@ -1,13 +1,5 @@
 {
-  "remediation": "APEN transfer offers: new applied-energy host from scratch",
-  "host": "International Journal of Forecasting / Electric Power Systems Research",
-  "figs": [
-    "f1.png",
-    "f2.png",
-    "f3.png",
-    "f4.png",
-    "f5.png",
-    "f6.png"
-  ],
-  "ms": "LoadRecal-REALDATA-manuscript.docx"
+  "remediation": "Promoted fuller LoadForecast MS into archive pack; marked do-not-resubmit because ENB-D-26-10856 active",
+  "host_active": "Energy & Buildings ENB-D-26-10856",
+  "ms": "LoadRecal-ENB-archive-manuscript.docx"
 }

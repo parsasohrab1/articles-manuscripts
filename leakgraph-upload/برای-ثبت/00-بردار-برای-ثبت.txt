@@ -1,6 +1,8 @@
-leakgraph — برای ثبت
-مقصد: Journal of Hydroinformatics
+LeakGraph — Slice D
+1) ترجیح: تکمیل Sent Back در WRENG-8084 (ASCE) با LeakGraph-JWRPM-SentBack-manuscript.docx
+2) پورتال را این ایجنت تغییر نداد (ممنوع).
+3) جایگزین: Journal of Hydroinformatics با LeakGraph-HYDRO-manuscript.docx
 پوشه: leakgraph-upload/برای-ثبت
-manuscript: LeakGraph-HYDRO-manuscript.docx
-وضعیت: ready_to_register (L-Town simulation)
+وضعیت: sent_back_pack_ready_no_portal_touch (L-Town simulation)
+نویسنده: Mohammad Parsa Sohrabi | Petro Pala Toos, Tehran, Iran | oil.ms.sohrabi@gmail.com
 اجرا: AI agent
