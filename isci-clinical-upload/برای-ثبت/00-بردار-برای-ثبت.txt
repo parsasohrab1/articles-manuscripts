@@ -1,0 +1,8 @@
+برداشت برای ثبت — isci-clinical → BMC Medical Informatics and Decision Making
+فایل اصلی: ISCI-ClinicalCalibration-manuscript.docx
+پورتال: https://bmcmedinformdecismak.biomedcentral.com/
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Parsa International Group, Istanbul, Turkey
+TRL4 — small clinical tabular calibration study; honest uncertainty.
+ایجنت پورتال ثبت نمی‌کند.
+به‌روز: 2026-12-12 15:11 Asia/Tehran

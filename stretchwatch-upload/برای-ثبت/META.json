@@ -1,0 +1,16 @@
+{
+  "id": "stretchwatch",
+  "host": "Journal of Chemical Theory and Computation",
+  "portal": "https://pubs.acs.org/journal/jctcce",
+  "ms": "StretchWatch-HF-manuscript.docx",
+  "status": "ready_to_register",
+  "affiliation": "Parsa International Group, Istanbul, Turkey",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "trl_note": "TRL4 — computational chemistry reference study; no fabricated energies.",
+  "source_manuscript": "stretchwatch-hf-reference/stretchwatch-hf-reference-manuscript.docx",
+  "built_for": "next-20-packs-dec12",
+  "note_fa": "پک تکمیل‌شده برای دسته ۲۰تایی بعدی — فقط شواهد موجود؛ بدون ساخت نتیجه.",
+  "updated": "2026-12-12 15:11 Asia/Tehran",
+  "executed_by": "AI agent"
+}

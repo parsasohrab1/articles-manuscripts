@@ -1,0 +1,8 @@
+برداشت برای ثبت — wearshift → Sensors
+فایل اصلی: WearShift-HAR-manuscript.docx
+پورتال: https://www.mdpi.com/journal/sensors
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Parsa International Group, Istanbul, Turkey
+TRL4 — UCI HAR public data; split-protocol critique only.
+ایجنت پورتال ثبت نمی‌کند.
+به‌روز: 2026-12-12 15:11 Asia/Tehran

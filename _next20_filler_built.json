@@ -1,0 +1,71 @@
+{
+  "updated": "2026-12-12 15:11 Asia/Tehran",
+  "built": [
+    {
+      "slug": "srmg-melt-index",
+      "pack": "srmg-melt-index-upload/برای-ثبت",
+      "files": 7,
+      "host": "Computers & Chemical Engineering"
+    },
+    {
+      "slug": "explainguard",
+      "pack": "explainguard-upload/برای-ثبت",
+      "files": 7,
+      "host": "Computers in Biology and Medicine"
+    },
+    {
+      "slug": "apexasset",
+      "pack": "apexasset-upload/برای-ثبت",
+      "files": 7,
+      "host": "Reliability Engineering & System Safety"
+    },
+    {
+      "slug": "fidps",
+      "pack": "fidps-upload/برای-ثبت",
+      "files": 7,
+      "host": "Computers & Geosciences"
+    },
+    {
+      "slug": "qrng-audit",
+      "pack": "qrng-audit-upload/برای-ثبت",
+      "files": 8,
+      "host": "Quantum Information Processing"
+    },
+    {
+      "slug": "readmitcal",
+      "pack": "readmitcal-upload/برای-ثبت",
+      "files": 7,
+      "host": "BMC Medical Informatics and Decision Making"
+    },
+    {
+      "slug": "wearshift",
+      "pack": "wearshift-upload/برای-ثبت",
+      "files": 7,
+      "host": "Sensors"
+    },
+    {
+      "slug": "stretchwatch",
+      "pack": "stretchwatch-upload/برای-ثبت",
+      "files": 7,
+      "host": "Journal of Chemical Theory and Computation"
+    },
+    {
+      "slug": "qshot",
+      "pack": "qshot-upload/برای-ثبت",
+      "files": 7,
+      "host": "Quantum Information Processing"
+    },
+    {
+      "slug": "qgrid",
+      "pack": "qgrid-upload/برای-ثبت",
+      "files": 7,
+      "host": "Electric Power Systems Research"
+    },
+    {
+      "slug": "isci-clinical",
+      "pack": "isci-clinical-upload/برای-ثبت",
+      "files": 7,
+      "host": "BMC Medical Informatics and Decision Making"
+    }
+  ]
+}

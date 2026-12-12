@@ -1,18 +1,19 @@
 {
   "id": "hai-sentinel",
   "reject": "JIMH-97690",
-  "host": "BMC Medical Informatics and Decision Making",
-  "portal": "https://bmcmedinformdecismak.biomedcentral.com/",
+  "host": "International Journal of Infectious Diseases",
+  "portal": "https://www.editorialmanager.com/theijid/",
   "ms": "HAI-Sentinel-BMCMI-manuscript.docx",
-  "status": "ready_to_register",
+  "status": "registered_do_not_resubmit",
   "affiliation": "Parsa International Group, Istanbul, Turkey",
   "author": "Mohammad Parsa Sohrabi",
   "email": "oil.ms.sohrabi@gmail.com",
   "trl": 4,
   "product_repo": "https://github.com/parsasohrab1/inno-medical-hai",
-  "note_fa": "رد JIMH — پک کامل جایگزین stub REALDATA شد.",
+  "note_fa": "ثبت توسط کاربر 2026-12-12 · IJID received; MS# pending",
   "pickup_queue": false,
   "slice_c_batch": "jimh-batch",
-  "updated": "2026-12-12 13:05 Asia/Tehran",
-  "executed_by": "AI agent"
+  "updated": "2026-12-12 15:11 Asia/Tehran",
+  "executed_by": "AI agent",
+  "user_registered": "2026-12-12"
 }

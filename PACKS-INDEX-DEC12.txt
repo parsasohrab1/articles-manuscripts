@@ -1,7 +1,6 @@
-آدرس پک‌های ثبت — به‌روز 2026-12-12 13:30 Asia/Tehran
+آدرس پک‌های ثبت — به‌روز 2026-12-12 15:13 Asia/Tehran
 نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
 ریپو: parsasohrab1/articles-manuscripts
-شاخه: cursor/rejected-packs-remediate-76a1
 ایجنت پورتال ثبت نمی‌کند.
 
 ════════════════════════════════════
@@ -15,7 +14,6 @@
   پورتال: https://www.editorialmanager.com/jggc/
   فایل‌ها: 20
   شناسه: JGGC-D-26-01307
-  manuscript: CO2StoP-IJGGC-manuscript.docx
   یادداشت: ثبت شده — ارسال مجدد نکنید
 
 - gas-offtake
@@ -23,255 +21,299 @@
   وضعیت: registered_do_not_resubmit
   مقصد: Gas Science and Engineering
   پورتال: https://www.editorialmanager.com/jngse/
-  فایل‌ها: 22
+  فایل‌ها: 23
   شناسه: JGSE-D-26-02603
-  manuscript: GasOfftake-GSE-manuscript.docx
-  یادداشت: ثبت شده — Decline all انتقال APEN
+  یادداشت: ثبت شده — ارسال مجدد نکنید
 
 - uavguard
   پوشه: uavguard-upload/برای-ثبت
-  وضعیت: registered_ok_do_not_resubmit
+  وضعیت: registered_do_not_resubmit
   مقصد: Measurement
   پورتال: https://www.editorialmanager.com/meas/
   فایل‌ها: 28
   شناسه: MEAS-D-26-26938
-  manuscript: UAVGuard-Measurement-manuscript.docx
-  یادداشت: ثبت شده MEAS-D-26-26938 — ارسال مجدد نکنید. با HydroGuard MEAS-D-26-26460 قاطی نشود.
+  یادداشت: ثبت شده — ارسال مجدد نکنید
 
-════════════════════════════════════
-ب) برای ثبت (پس از پیش‌نیازها)
-════════════════════════════════════
+- ward-census
+  پوشه: ward-census-upload/برای-ثبت
+  وضعیت: registered_do_not_resubmit
+  مقصد: BMC Health Services Research
+  پورتال: https://www.editorialmanager.com/bmchess/
+  فایل‌ها: 10
+  شناسه: —
+  یادداشت: ثبت توسط کاربر 2026-12-12
+
+- tumour
+  پوشه: tumour-upload/برای-ثبت
+  وضعیت: registered_do_not_resubmit
+  مقصد: Briefings in Bioinformatics
+  پورتال: https://mc.manuscriptcentral.com/bib/
+  فایل‌ها: 10
+  شناسه: BIB-26-3308
+  یادداشت: ثبت توسط کاربر 2026-12-12
+
+- persian-discharge
+  پوشه: persian-discharge-upload/برای-ثبت
+  وضعیت: registered_do_not_resubmit
+  مقصد: Computer Methods and Programs in Biomedicine
+  پورتال: https://www.editorialmanager.com/cmpb/
+  فایل‌ها: 8
+  شناسه: CMPB-D-26-10836
+  یادداشت: ثبت توسط کاربر 2026-12-12
 
 - barekat-genomics
   پوشه: barekat-genomics-upload/برای-ثبت
-  وضعیت: needs_registration_after_methods_upgrade
+  وضعیت: registered_do_not_resubmit
   مقصد: BMC Genomics
   پورتال: https://www.editorialmanager.com/bmcgeno/
-  فایل‌ها: 11
-  manuscript: barekat-Genomics-BMCGenomics-manuscript.docx
-  یادداشت: رد CRMETH — conceptual advance و بنچمارک کمی. فقط شواهد موجود در manuscript/manuscript-cell-reports-methods؛ نامه هنوز خطاب CRMETH است و باید به BMC Genomics بازنویسی شود.
-
-- claimsguard
-  پوشه: claimsguard-upload/برای-ثبت
-  وضعیت: ready_to_register
-  مقصد: Journal of Medical Systems
-  پورتال: https://www.editorialmanager.com/jmeds/
-  فایل‌ها: 20
-  manuscript: ClaimsGuard-REALDATA-manuscript.docx
-  یادداشت: رد JIMH-97649 — پک کامل از inno-medical-claims-guard (TRL4 synthetic). به JIMH برنگردید.
-
-
-- controltune
-  پوشه: controltune-upload/برای-ثبت
-  وضعیت: withdraw_jggc_then_register_jpc
-  مقصد: Journal of Process Control
-  پورتال: https://www.editorialmanager.com/jprocont/
-  فایل‌ها: 30
-  شناسه: JGGC-D-26-01308
-  manuscript: ControlTune-JPC-manuscript.docx
-  یادداشت: JGGC-D-26-01308 ژورنال اشتباه — ابتدا Withdraw در jggc سپس ثبت در jprocont. اصلاح علمی در پک است. ایجنت پورتال ثبت نمی‌کند.
-
-- damops
-  پوشه: damops-upload/برای-ثبت
-  وضعیت: needs_registration
-  مقصد: Journal of Water Resources Planning and Management (ASCE)
-  پورتال: https://www.editorialmanager.com/JRNWRENG/
-  فایل‌ها: 22
-  manuscript: DamOps-JWRPM-manuscript.docx
+  فایل‌ها: 14
+  شناسه: —
+  یادداشت: ثبت توسط کاربر 2026-12-12
 
 - gridguard
   پوشه: gridguard-upload/برای-ثبت
-  وضعیت: ready_to_register
+  وضعیت: registered_do_not_resubmit
   مقصد: IEEE Access
   پورتال: https://mc.manuscriptcentral.com/ieee-access
   فایل‌ها: 31
-  manuscript: GridGuard-IEEEAccess-manuscript.docx
-  یادداشت: رد AEI/EPSR — results.json از trl5-mature همگام؛ AEI/EPSR ممنوع.
+  شناسه: —
+  یادداشت: ثبت توسط کاربر 2026-12-12
 
+- claimsguard
+  پوشه: claimsguard-upload/برای-ثبت
+  وضعیت: registered_do_not_resubmit
+  مقصد: Journal of Biomedical Informatics
+  پورتال: https://www.editorialmanager.com/jbi/
+  فایل‌ها: 25
+  شناسه: JBI-26-4826
+  یادداشت: ثبت توسط کاربر 2026-12-12
+
+- smart-triage
+  پوشه: smart-triage-upload/برای-ثبت
+  وضعیت: registered_do_not_resubmit
+  مقصد: International Journal of Medical Informatics
+  پورتال: https://www.editorialmanager.com/ijmedinf/
+  فایل‌ها: 26
+  شناسه: IJMEDI-D-26-07707
+  یادداشت: ثبت توسط کاربر 2026-12-12
 
 - hai-sentinel
   پوشه: hai-sentinel-upload/برای-ثبت
-  وضعیت: ready_to_register
-  مقصد: BMC Medical Informatics and Decision Making
-  پورتال: https://bmcmedinformdecismak.biomedcentral.com/
-  فایل‌ها: 20
-  manuscript: HAI-Sentinel-REALDATA-manuscript.docx
-  یادداشت: رد JIMH-97690 — پک کامل از inno-medical-hai (TRL4). به JIMH برنگردید.
+  وضعیت: registered_do_not_resubmit
+  مقصد: International Journal of Infectious Diseases
+  پورتال: https://www.editorialmanager.com/theijid/
+  فایل‌ها: 26
+  شناسه: IJID (MS# pending)
+  یادداشت: ثبت توسط کاربر 2026-12-12
 
-
-- ilift-3w
+- ilift
   پوشه: ilift-upload/برای-ثبت
-  وضعیت: needs_registration
+  وضعیت: registered_do_not_resubmit
   مقصد: Journal of Petroleum Science and Engineering
   پورتال: https://www.editorialmanager.com/petrol/
-  فایل‌ها: 18
-  manuscript: iLift-JPSE-manuscript.docx
-  یادداشت: GEOEN خارج از حوزه. مقصد JPSE / SPE / C&G petroleum ML.
+  فایل‌ها: 26
+  شناسه: GEOEN47914
+  یادداشت: ثبت توسط کاربر 2026-12-12
 
-- ipind
-  پوشه: ipind-upload/برای-ثبت
-  وضعیت: pack_ready_no_portal_submit
-  مقصد: International Journal of Pharmaceutics
-  پورتال: https://www.editorialmanager.com/ijpharm/
-  فایل‌ها: 31
-  manuscript: IPIND-IJPHARM-manuscript.docx
-  یادداشت: قبل از ثبت IJP از JMADE Withdraw کنید؛ APC Gold OA نپردازید.
+- mrna
+  پوشه: mrna-upload/برای-ثبت
+  وضعیت: registered_do_not_resubmit
+  مقصد: Journal of Controlled Release
+  پورتال: https://www.editorialmanager.com/jconrel/
+  فایل‌ها: 8
+  شناسه: COREL-D-26-07813
+  یادداشت: ثبت توسط کاربر 2026-12-12
 
-- leakgraph
+════════════════════════════════════
+ب) بیست پک بعدی برای ثبت
+════════════════════════════════════
+
+- 01-omicsguard
+  پوشه: omicsguard-upload/برای-ثبت
+  وضعیت: ready_to_register
+  مقصد: Briefings in Bioinformatics
+  پورتال: https://mc.manuscriptcentral.com/bib
+  فایل‌ها: 14
+  پیش‌نیاز: —
+
+- 02-leakgraph
   پوشه: leakgraph-upload/برای-ثبت
   وضعیت: ready_to_register
   مقصد: Journal of Hydroinformatics
   پورتال: https://www.editorialmanager.com/hydro/
-  فایل‌ها: 24
-  manuscript: LeakGraph-HYDRO-manuscript.docx
-  یادداشت: رد ENVSOFT — شبیه‌سازی L-Town؛ ادعای شبکه میدانی نیست.
+  فایل‌ها: 37
+  پیش‌نیاز: ثبت جدید در Hydroinformatics — با Sent Backِ WRENG-8084 در ASCE قاطی نشود
 
-
-- mrna
-  پوشه: mrna-upload/برای-ثبت
-  وضعیت: stub_missing_word_manuscript
-  مقصد: Journal of Controlled Release
-  پورتال: https://www.editorialmanager.com/jconrel/
-  فایل‌ها: 3
-  یادداشت: mRNA delivery — فقط PDF ADVEI
-
-- npp-hmi
-  پوشه: npp-hmi-upload/برای-ثبت
-  وضعیت: pack_ready_no_portal_submit
-  مقصد: Annals of Nuclear Energy
-  پورتال: https://www.editorialmanager.com/anucene/
-  فایل‌ها: 31
-  manuscript: NPP-HMI-ANUCENE-manuscript.docx
-  یادداشت: اول NED را Unsubmit کنید و ۰۲۶۶۰ را Withdraw کنید؛ نامه را به‌جای MS آپلود نکنید.
-
-- omicsguard
-  پوشه: omicsguard-upload/برای-ثبت
-  وضعیت: needs_registration
-  مقصد: Briefings in Bioinformatics
-  پورتال: https://mc.manuscriptcentral.com/bib
-  فایل‌ها: 14
-  manuscript: OmicsGuard-BIB-manuscript.docx
-  یادداشت: JPR رد — به عنوان review نفرستید. مقالهٔ methods/software با بنچمارک‌های results.json. نامه/چکیده را به BIB یا BMC Bioinformatics بازنویسی کنید.
-
-- persian-discharge-jbi
-  پوشه: persian-discharge-upload/برای-ثبت
-  وضعیت: needs_registration
-  مقصد: International Journal of Medical Informatics
-  پورتال: https://www.editorialmanager.com/ijmedinf/
-  فایل‌ها: 8
-  manuscript: Persian-Discharge-IJMI-manuscript.docx
-  یادداشت: رد JBI — خارج از scope. نامه/چکیده الگو؛ خطاب IJMI بازنویسی شود.
-
-- pgx-jimh
-  پوشه: pgx-jimh-upload/برای-ثبت
-  وضعیت: ready_to_register
-  مقصد: Journal of Medical Systems
-  پورتال: https://www.editorialmanager.com/jmeds/
-  فایل‌ها: 19
-  manuscript: PGx-Panel-REALDATA-manuscript.docx
-  یادداشت: رد JIMH-97692 — manuscript equity کامل جایگزین stub شد.
-
-
-- smart-triage
-  پوشه: smart-triage-upload/برای-ثبت
-  وضعیت: ready_to_register
-  مقصد: JMIR Medical Informatics
-  پورتال: https://medinform.jmir.org/
-  فایل‌ها: 20
-  manuscript: SmartTriage-REALDATA-manuscript.docx
-  یادداشت: رد JIMH-97653 — پک کامل از inno-medical-triage (TRL4).
-
-
-- telecare-ai
+- 03-telecare
   پوشه: telecare-upload/برای-ثبت
   وضعیت: ready_to_register
   مقصد: BMC Medical Informatics and Decision Making
   پورتال: https://bmcmedinformdecismak.biomedcentral.com/
   فایل‌ها: 13
-  manuscript: TeleCare-BMCMI-manuscript.docx
-  یادداشت: رد AIIM — metrics محصول پیوست؛ قبل از ثبت دوگانه با JMS تصمیم بگیرید.
+  پیش‌نیاز: اگر مسیر اصلاح JMS هنوز باز است، از ثبت دوگانه پرهیز کنید
 
+- 04-damops
+  پوشه: damops-upload/برای-ثبت
+  وضعیت: ready_to_register
+  مقصد: Journal of Water Resources Planning and Management (ASCE)
+  پورتال: https://www.editorialmanager.com/JRNWRENG/
+  فایل‌ها: 33
+  پیش‌نیاز: ورود جداگانه ASCE؛ framing جوH را تکرار نکنید
 
-- hydrogate
-  پوشه: hydrogate-upload/برای-ثبت
-  وضعیت: registered_do_not_resubmit
-  مقصد: Journal of Hydrology
-  پورتال: https://www.editorialmanager.com/hydrol/
-  فایل‌ها: 27
-  شناسه: HYDROL90703
-  manuscript: HydroGate-JoH-REALDATA-manuscript.docx
-  یادداشت: ثبت‌شده — ADWR/Hydrology MDPI جایگزین شده‌اند؛ ارسال مجدد نکنید.
+- 05-gasturbine-fuel
+  پوشه: gasturbine-fuel-upload/برای-ثبت
+  وضعیت: ready_to_register
+  مقصد: Fuel
+  پورتال: https://www.editorialmanager.com/jfue/
+  فایل‌ها: 21
+  پیش‌نیاز: Incompleteهای تکراری Measurement را پاک کنید؛ دوگانه نفرستید
 
-- hvac
+- 06-hvac
   پوشه: hvac-upload/برای-ثبت
   وضعیت: ready_to_register
   مقصد: Building Services Engineering Research & Technology
   پورتال: https://mc.manuscriptcentral.com/bsert
   فایل‌ها: 25
-  manuscript: HVAC-BSERT-manuscript.docx
-  یادداشت: رد ENB-D-26-10852 — به ENB با framing قبلی برنگردید.
+  پیش‌نیاز: به ENB با framing قبلی برنگردید
 
-- tumour
-  پوشه: tumour-upload/برای-ثبت
-  وضعیت: stub_missing_word_manuscript
-  مقصد: Briefings in Bioinformatics
-  پورتال: https://mc.manuscriptcentral.com/bib/
-  فایل‌ها: 3
-  یادداشت: Tumour conformal — OmicsGuard-BIB-manuscript.docx در omicsguard-upload مرتبط است؛ بازنویسی خطاب AEI
+- 07-pgx-jimh
+  پوشه: pgx-jimh-upload/برای-ثبت
+  وضعیت: ready_to_register
+  مقصد: Journal of Medical Systems
+  پورتال: https://www.editorialmanager.com/jmeds/
+  فایل‌ها: 36
+  پیش‌نیاز: به JIMH برنگردید
 
-- ward
-  پوشه: ward-census-upload/برای-ثبت
-  وضعیت: stub_missing_word_manuscript
-  مقصد: BMC Health Services Research
-  پورتال: https://www.editorialmanager.com/bmchess/
-  فایل‌ها: 3
-  یادداشت: Ward census — Decline انتقال AEI ترجیح دهید
+- 08-media-imagingqc
+  پوشه: media-imagingqc-upload/برای-ثبت
+  وضعیت: ready_to_register
+  مقصد: Medical Image Analysis
+  پورتال: https://www.editorialmanager.com/media/
+  فایل‌ها: 9
+  پیش‌نیاز: فقط اگر پورتال درخواست اصلاح همان لاگ را داد — submission جدید نسازید
+
+- 09-cisesi-caldrift
+  پوشه: cisesi-caldrift-upload/برای-ثبت
+  وضعیت: ready_to_register
+  مقصد: Computing in Science and Engineering (IEEE)
+  پورتال: https://mc.manuscriptcentral.com/cs-ieee
+  فایل‌ها: 9
+  پیش‌نیاز: جایگزینی زیر همان شماره CISESI — submission جدید نسازید
+
+- 10-srmg-melt-index
+  پوشه: srmg-melt-index-upload/برای-ثبت
+  وضعیت: closest_to_ready_pack_rebuilt
+  مقصد: Computers & Chemical Engineering
+  پورتال: https://www.editorialmanager.com/cace/
+  فایل‌ها: 7
+  پیش‌نیاز: —
+
+- 11-explainguard
+  پوشه: explainguard-upload/برای-ثبت
+  وضعیت: closest_to_ready_pack_rebuilt
+  مقصد: Computers in Biology and Medicine
+  پورتال: https://www.editorialmanager.com/cbm/
+  فایل‌ها: 7
+  پیش‌نیاز: —
+
+- 12-apexasset
+  پوشه: apexasset-upload/برای-ثبت
+  وضعیت: closest_to_ready_pack_rebuilt
+  مقصد: Reliability Engineering & System Safety
+  پورتال: https://www.editorialmanager.com/jress/
+  فایل‌ها: 7
+  پیش‌نیاز: —
+
+- 13-fidps
+  پوشه: fidps-upload/برای-ثبت
+  وضعیت: closest_to_ready_pack_rebuilt
+  مقصد: Computers & Geosciences
+  پورتال: https://www.editorialmanager.com/cageo/
+  فایل‌ها: 7
+  پیش‌نیاز: —
+
+- 14-qrng-audit
+  پوشه: qrng-audit-upload/برای-ثبت
+  وضعیت: closest_to_ready_pack_rebuilt
+  مقصد: Quantum Information Processing
+  پورتال: https://www.springer.com/journal/11128
+  فایل‌ها: 8
+  پیش‌نیاز: —
+
+- 15-readmitcal
+  پوشه: readmitcal-upload/برای-ثبت
+  وضعیت: closest_to_ready_pack_rebuilt
+  مقصد: BMC Medical Informatics and Decision Making
+  پورتال: https://bmcmedinformdecismak.biomedcentral.com/
+  فایل‌ها: 7
+  پیش‌نیاز: —
+
+- 16-wearshift
+  پوشه: wearshift-upload/برای-ثبت
+  وضعیت: closest_to_ready_pack_rebuilt
+  مقصد: Sensors
+  پورتال: https://www.mdpi.com/journal/sensors
+  فایل‌ها: 7
+  پیش‌نیاز: —
+
+- 17-stretchwatch
+  پوشه: stretchwatch-upload/برای-ثبت
+  وضعیت: closest_to_ready_pack_rebuilt
+  مقصد: Journal of Chemical Theory and Computation
+  پورتال: https://pubs.acs.org/journal/jctcce
+  فایل‌ها: 7
+  پیش‌نیاز: —
+
+- 18-qshot
+  پوشه: qshot-upload/برای-ثبت
+  وضعیت: closest_to_ready_pack_rebuilt
+  مقصد: Quantum Information Processing
+  پورتال: https://www.springer.com/journal/11128
+  فایل‌ها: 7
+  پیش‌نیاز: —
+
+- 19-qgrid
+  پوشه: qgrid-upload/برای-ثبت
+  وضعیت: closest_to_ready_pack_rebuilt
+  مقصد: Electric Power Systems Research
+  پورتال: https://www.editorialmanager.com/epsr/
+  فایل‌ها: 7
+  پیش‌نیاز: —
+
+- 20-isci-clinical
+  پوشه: isci-clinical-upload/برای-ثبت
+  وضعیت: closest_to_ready_pack_rebuilt
+  مقصد: BMC Medical Informatics and Decision Making
+  پورتال: https://bmcmedinformdecismak.biomedcentral.com/
+  فایل‌ها: 7
+  پیش‌نیاز: —
 
 ════════════════════════════════════
-ج) بلاکر / ناقص
+ج) بلاک‌شده — داخل ۲۰تایی نیست
 ════════════════════════════════════
+
+- controltune
+  پوشه: controltune-upload/برای-ثبت
+  دلیل: Withdraw JGGC-D-26-01308 سپس ثبت JPC — ایجنت پورتال را لمس نمی‌کند
+
+- npp-hmi
+  پوشه: npp-hmi-upload/برای-ثبت
+  دلیل: Unsubmit NED + Withdraw NETJOURNAL-D-26-02660 سپس Annals/PNE
+
+- ipind
+  پوشه: ipind-upload/برای-ثبت
+  دلیل: حذف Incomplete در JMADE؛ APC نپردازید؛ سپس IJP Subscription
+
+- hqca-jmgm
+  پوشه: hqca-jmgm-upload/برای-ثبت
+  دلیل: تکمیل Sent Back JMGM → Build PDF → Approve (Gmail: JMGM-D-26-03651 دیده شد — اگر Approve شد، در رجیستری بعداً sync شود)
+
+- wreng-8084
+  پوشه: leakgraph-upload/برای-ثبت
+  دلیل: Sent Back ASCE/JWRPM — نیاز به لاگین ASCE؛ با ثبت جدید LeakGraph/HYDRO قاطی نشود
 
 ════════════════════════════════════
 د) اقدامات پورتال
 ════════════════════════════════════
 portal-actions/00-اقدامات-پورتال-بدون-پک-علمی.txt
 
-════════════════════════════════════
-ج) Slice A corrections (2026-12-12 12:57 Asia/Tehran) — AI agent
-════════════════════════════════════
-- ward-census-upload/برای-ثبت → BMC Health Services Research (ready_to_register)
-- tumour-upload/برای-ثبت → Briefings in Bioinformatics (ready_to_register)
-- media-imagingqc-upload/برای-ثبت → MedIA same-log author correction (ready_to_register)
-- cisesi-caldrift-upload/برای-ثبت → CISESI replace blank PDF same log (ready_to_register)
-- hvac-bsert-upload/برای-ثبت → BSERT after ENB-10731/10852 reject (ready_to_register)
-- gasturbine-fuel-upload/برای-ثبت → Fuel after ENB-10855 reject (ready_to_register)
-- persian-discharge-upload / barekat-genomics-upload / gridguard-upload / damops-upload → cover+META refresh (ready_to_register)
-- controltune-upload / npp-hmi-upload → pack ready; portal untouched
-- gas-apen-upload / hydrogate / hydroguard Measurement → registered_do_not_resubmit
-
-════════════════════════════════════
-و) Slice B corrections — merged via main (PR #5)
-شاخه: cursor/corrections-b-a9f0 → main
-════════════════════════════════════
-- See PR #5 for GridGuard/telecare/ilift and related B packs; overlapping JIMH/LeakGraph kept from fuller Slice C manuscripts after merge.
-
-════════════════════════════════════
-ط) Slice D corrections — merged via main (PR #6)
-════════════════════════════════════
-- Overlaps with C resolved: LeakGraph HYDRO MS from D; HQCA/IPIND/NPP primary packs from C (PNE for NPP); WRENG-8084 untouched.
-
-════════════════════════════════════
-ح) Slice C corrections — 2026-12-12 12:58 Asia/Tehran
-شاخه: cursor/corrections-c-8ab7
-ایجنت پورتال ثبت نمی‌کند.
-════════════════════════════════════
-- hqca-jmgm → hqca-jmgm-upload/برای-ثبت (JMGM Sent Back pack)
-- npp-hmi / npp-anucene-prior → npp-hmi-upload/برای-ثبت (Progress in Nuclear Energy)
-- ipind / JMADE-Incomplete → ipind-upload/برای-ثبت (IJP Subscription)
-- jimh-batch → claimsguard/hai-sentinel/smart-triage/pgx-jimh-upload
-- ESWA LeakGraph → leakgraph-upload/برای-ثبت
-- CRMETH barekat → barekat-genomics-upload/برای-ثبت
-- omicsguard / pr-2026 → omicsguard-upload/برای-ثبت
-- mrna ADVEI → mrna-upload/برای-ثبت (JCR review Word rebuilt)
-- amiajnl-2026-021633 → persian-discharge-upload (under review — do not resubmit)
-- controltune / jpse-inventory / EGY-D-26-28952 → status notes only (portal blocked or already registered)

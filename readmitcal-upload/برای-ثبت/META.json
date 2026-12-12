@@ -1,0 +1,16 @@
+{
+  "id": "readmitcal",
+  "host": "BMC Medical Informatics and Decision Making",
+  "portal": "https://bmcmedinformdecismak.biomedcentral.com/",
+  "ms": "ReadmitCal-manuscript.docx",
+  "status": "ready_to_register",
+  "affiliation": "Parsa International Group, Istanbul, Turkey",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "trl_note": "TRL4 — public diabetes readmission set; negative-result calibration honesty.",
+  "source_manuscript": "readmitcal-readmission/readmitcal-readmission-manuscript.docx",
+  "built_for": "next-20-packs-dec12",
+  "note_fa": "پک تکمیل‌شده برای دسته ۲۰تایی بعدی — فقط شواهد موجود؛ بدون ساخت نتیجه.",
+  "updated": "2026-12-12 15:11 Asia/Tehran",
+  "executed_by": "AI agent"
+}

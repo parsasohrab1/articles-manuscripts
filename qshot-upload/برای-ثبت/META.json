@@ -1,0 +1,16 @@
+{
+  "id": "qshot",
+  "host": "Quantum Information Processing",
+  "portal": "https://www.editorialmanager.com/qinp/",
+  "ms": "QShot-Allocation-manuscript.docx",
+  "status": "ready_to_register",
+  "affiliation": "Parsa International Group, Istanbul, Turkey",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "trl_note": "TRL4 — simulation study; classical-shadow comparison only.",
+  "source_manuscript": "qshot-allocation/qshot-allocation-manuscript.docx",
+  "built_for": "next-20-packs-dec12",
+  "note_fa": "پک تکمیل‌شده برای دسته ۲۰تایی بعدی — فقط شواهد موجود؛ بدون ساخت نتیجه.",
+  "updated": "2026-12-12 15:11 Asia/Tehran",
+  "executed_by": "AI agent"
+}

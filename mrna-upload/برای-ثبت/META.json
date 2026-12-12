@@ -12,14 +12,17 @@
   ],
   "portal": "https://www.editorialmanager.com/jconrel/",
   "ms": "mRNA-Polymer-Delivery-JCR-manuscript.docx",
-  "status": "needs_registration",
+  "status": "registered_do_not_resubmit",
   "article_type": "review_literature_only",
   "affiliation": "Parsa International Group, Istanbul, Turkey",
   "author": "Mohammad Parsa Sohrabi",
   "email": "oil.ms.sohrabi@gmail.com",
-  "note_fa": "Word از PDF بازسازی شد؛ مرور ادبیات بدون آزمایش جدید.",
+  "note_fa": "ثبت توسط کاربر 2026-12-12",
   "pickup_queue": false,
   "blocker": null,
-  "updated": "2026-12-12 12:58 Asia/Tehran",
-  "executed_by": "AI agent"
+  "updated": "2026-12-12 15:11 Asia/Tehran",
+  "executed_by": "AI agent",
+  "portal_id": "COREL-D-26-07813",
+  "reg": "COREL-D-26-07813",
+  "user_registered": "2026-12-12"
 }
