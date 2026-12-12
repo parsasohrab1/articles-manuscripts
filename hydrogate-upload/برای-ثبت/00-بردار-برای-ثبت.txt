@@ -1,0 +1,6 @@
+hydrogate — ثبت‌شده، ارسال مجدد نکنید
+مقصد: Journal of Hydrology
+شناسه: HYDROL90703
+پوشه: hydrogate-upload/برای-ثبت
+manuscript: HydroGate-JoH-REALDATA-manuscript.docx
+وضعیت: registered_do_not_resubmit

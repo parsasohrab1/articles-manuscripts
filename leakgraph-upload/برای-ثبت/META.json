@@ -1,17 +1,19 @@
 {
   "id": "leakgraph",
   "slice": "D",
-  "regs": [
-    "WRENG-8084"
-  ],
+  "regs": ["WRENG-8084"],
+  "reject": "ENVSOFT-D-26-04512; ESWA-D-26-47625",
   "host_sent_back": "Journal of Water Resources Planning and Management (ASCE)",
   "portal_sent_back": "https://www.editorialmanager.com/jrnwreng/",
-  "alt_host": "Journal of Hydroinformatics",
+  "host": "Journal of Hydroinformatics",
+  "portal": "https://www.editorialmanager.com/hydro/",
+  "alt_host": "Water Research",
   "alt_portal": "https://www.editorialmanager.com/hydro/",
   "author": "Mohammad Parsa Sohrabi",
   "affiliation": "Petro Pala Toos, Tehran, Iran",
   "email": "oil.ms.sohrabi@gmail.com",
   "ms_sent_back": "LeakGraph-JWRPM-SentBack-manuscript.docx",
+  "ms": "LeakGraph-HYDRO-manuscript.docx",
   "ms_alt": "LeakGraph-HYDRO-manuscript.docx",
   "benchmark": "BattLeDIM L-Town simulation (not field)",
   "status": "sent_back_pack_ready_no_portal_touch",
@@ -27,6 +29,7 @@
     "fig5.png",
     "fig6.png"
   ],
-  "updated": "2026-12-12 Asia/Tehran",
+  "note_fa": "ترجیح: تکمیل WRENG-8084 Sent Back؛ جایگزین Hydroinformatics. شبیه‌سازی L-Town؛ ادعای شبکه میدانی نیست.",
+  "updated": "2026-12-12 13:05 Asia/Tehran",
   "executed_by": "AI agent"
 }

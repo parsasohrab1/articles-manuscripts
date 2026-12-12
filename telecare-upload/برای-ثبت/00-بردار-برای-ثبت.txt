@@ -2,4 +2,7 @@ TeleCare — Slice D (journal change)
 مقصد اصلی: BMC Medical Informatics and Decision Making
 فایل: TeleCare-BMCMI-manuscript.docx + cover/abstract/highlights/declaration
 جایگزین: JMS اگر مسیر amendment هنوز باز است — ثبت دوگانه نکنید
-Mohammad Parsa Sohrabi | Parsa International Group, Istanbul, Turkey | oil.ms.sohrabi@gmail.com
+پوشه: telecare-upload/برای-ثبت
+وضعیت: ready_to_register (TRL4 synthetic + full MS)
+نویسنده: Mohammad Parsa Sohrabi | Parsa International Group, Istanbul, Turkey | oil.ms.sohrabi@gmail.com
+اجرا: AI agent

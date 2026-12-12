@@ -2,6 +2,11 @@
   "reject": "AIIM-D-26-07903",
   "revive_path": "change_journal_plus_technical_upgrade",
   "host": "BMC Medical Informatics and Decision Making",
-  "remediation": "Retargeted from AIIM; kept full methods/results MS; refreshed cover/declaration/META; honest synthetic TRL",
-  "ms": "TeleCare-BMCMI-manuscript.docx"
+  "ms": "TeleCare-BMCMI-manuscript.docx",
+  "remediation": [
+    "Retargeted from AIIM; kept full methods/results MS",
+    "Refreshed cover/declaration/META; honest synthetic TRL",
+    "Attached product validation metrics where available"
+  ],
+  "executed_by": "AI agent"
 }

@@ -11,5 +11,7 @@
   "status": "registered_do_not_resubmit",
   "pickup_queue": false,
   "note_fa": "ثبت شده — ارسال مجدد نکنید",
-  "updated": "2026-12-12 12:28 Asia/Tehran"
+  "updated": "2026-12-12 Asia/Tehran",
+  "executed_by": "AI agent",
+  "slice_b_note": "No scientific rewrite; already registered — do not resubmit"
 }

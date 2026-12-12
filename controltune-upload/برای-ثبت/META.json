@@ -11,9 +11,10 @@
   "status": "withdraw_jggc_then_register_jpc",
   "pickup_queue": false,
   "trl_claim": "TRL5 on public DaISy process records (see product docs)",
-  "updated": "2026-12-12 12:57 Asia/Tehran",
-  "note_fa": "پک JPC آماده است؛ Withdraw JGGC-D-26-01308 فقط با تأیید کاربر — ایجنت پورتال را لمس نکرد.",
-  "slice_a": "portal_state_untouched_per_brief",
   "pack_ready": true,
-  "executed_by": "AI agent"
+  "slice_a": "portal_state_untouched_per_brief",
+  "slice_b_note": "Scientific pack verified; portal state JGGC-D-26-01308 NOT touched (brief forbid)",
+  "executed_by": "AI agent",
+  "updated": "2026-12-12 Asia/Tehran",
+  "note_fa": "پک JPC آماده است؛ Withdraw JGGC-D-26-01308 فقط با تأیید کاربر — ایجنت پورتال را لمس نکرد."
 }

@@ -4,7 +4,7 @@
   "reject": "AIIM-D-26-07903",
   "host": "BMC Medical Informatics and Decision Making",
   "alt_host": "Journal of Medical Systems",
-  "portal": "https://www.editorialmanager.com/bmcmed/",
+  "portal": "https://bmcmedinformdecismak.biomedcentral.com/",
   "alt_portal": "https://www.editorialmanager.com/jmeds/",
   "author": "Mohammad Parsa Sohrabi",
   "affiliation": "Parsa International Group, Istanbul, Turkey",
@@ -13,7 +13,10 @@
   "alt_ms": "TeleCare_AI_Manuscript_Journal_of_Medical_Systems_Revised.docx",
   "status": "ready_to_register",
   "journal_change": true,
+  "trl": 4,
   "trl_note": "Synthetic validation; clinical TRL5 multi-site evidence not claimed",
-  "updated": "2026-12-12 Asia/Tehran",
+  "product_repo": "https://github.com/parsasohrab1/inno-medical-telecare",
+  "note_fa": "رد AIIM. مسیر اصلاح JMS ممکن است باز باشد — قبل از ثبت دوگانه تصمیم بگیرید.",
+  "updated": "2026-12-12 13:05 Asia/Tehran",
   "executed_by": "AI agent"
 }

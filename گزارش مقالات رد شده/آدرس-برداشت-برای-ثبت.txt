@@ -1,4 +1,4 @@
-آدرس پک‌های ثبت — به‌روز 2026-12-12 12:30 Asia/Tehran
+آدرس پک‌های ثبت — به‌روز 2026-12-12 13:30 Asia/Tehran
 نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
 ریپو: parsasohrab1/articles-manuscripts
 شاخه: cursor/rejected-packs-remediate-76a1
@@ -53,12 +53,13 @@
 
 - claimsguard
   پوشه: claimsguard-upload/برای-ثبت
-  وضعیت: needs_registration
+  وضعیت: ready_to_register
   مقصد: Journal of Medical Systems
   پورتال: https://www.editorialmanager.com/jmeds/
-  فایل‌ها: 8
+  فایل‌ها: 20
   manuscript: ClaimsGuard-REALDATA-manuscript.docx
-  یادداشت: رد JIMH — به JIMH برنگردید. پک REALDATA برای میزبان جدید.
+  یادداشت: رد JIMH-97649 — پک کامل از inno-medical-claims-guard (TRL4 synthetic). به JIMH برنگردید.
+
 
 - controltune
   پوشه: controltune-upload/برای-ثبت
@@ -80,20 +81,23 @@
 
 - gridguard
   پوشه: gridguard-upload/برای-ثبت
-  وضعیت: needs_registration
+  وضعیت: ready_to_register
   مقصد: IEEE Access
   پورتال: https://mc.manuscriptcentral.com/ieee-access
-  فایل‌ها: 30
+  فایل‌ها: 31
   manuscript: GridGuard-IEEEAccess-manuscript.docx
+  یادداشت: رد AEI/EPSR — results.json از trl5-mature همگام؛ AEI/EPSR ممنوع.
+
 
 - hai-sentinel
   پوشه: hai-sentinel-upload/برای-ثبت
-  وضعیت: needs_registration
+  وضعیت: ready_to_register
   مقصد: BMC Medical Informatics and Decision Making
   پورتال: https://bmcmedinformdecismak.biomedcentral.com/
-  فایل‌ها: 8
+  فایل‌ها: 20
   manuscript: HAI-Sentinel-REALDATA-manuscript.docx
-  یادداشت: رد JIMH — به JIMH برنگردید. پک REALDATA برای میزبان جدید.
+  یادداشت: رد JIMH-97690 — پک کامل از inno-medical-hai (TRL4). به JIMH برنگردید.
+
 
 - ilift-3w
   پوشه: ilift-upload/برای-ثبت
@@ -115,12 +119,13 @@
 
 - leakgraph
   پوشه: leakgraph-upload/برای-ثبت
-  وضعیت: pack_ready_no_portal_submit
+  وضعیت: ready_to_register
   مقصد: Journal of Hydroinformatics
   پورتال: https://www.editorialmanager.com/hydro/
-  فایل‌ها: 23
+  فایل‌ها: 24
   manuscript: LeakGraph-HYDRO-manuscript.docx
-  یادداشت: شبیه‌سازی L-Town؛ ادعای شبکه میدانی نیست.
+  یادداشت: رد ENVSOFT — شبیه‌سازی L-Town؛ ادعای شبکه میدانی نیست.
+
 
 - mrna
   پوشه: mrna-upload/برای-ثبت
@@ -159,30 +164,52 @@
 
 - pgx-jimh
   پوشه: pgx-jimh-upload/برای-ثبت
-  وضعیت: needs_registration
+  وضعیت: ready_to_register
   مقصد: Journal of Medical Systems
   پورتال: https://www.editorialmanager.com/jmeds/
-  فایل‌ها: 9
+  فایل‌ها: 19
   manuscript: PGx-Panel-REALDATA-manuscript.docx
-  یادداشت: رد JIMH — به JIMH برنگردید. پک REALDATA برای میزبان جدید.
+  یادداشت: رد JIMH-97692 — manuscript equity کامل جایگزین stub شد.
+
 
 - smart-triage
   پوشه: smart-triage-upload/برای-ثبت
-  وضعیت: needs_registration
+  وضعیت: ready_to_register
   مقصد: JMIR Medical Informatics
   پورتال: https://medinform.jmir.org/
-  فایل‌ها: 8
+  فایل‌ها: 20
   manuscript: SmartTriage-REALDATA-manuscript.docx
-  یادداشت: رد JIMH — به JIMH برنگردید. پک REALDATA برای میزبان جدید.
+  یادداشت: رد JIMH-97653 — پک کامل از inno-medical-triage (TRL4).
+
 
 - telecare-ai
   پوشه: telecare-upload/برای-ثبت
-  وضعیت: needs_registration
+  وضعیت: ready_to_register
   مقصد: BMC Medical Informatics and Decision Making
-  پورتال: https://www.editorialmanager.com/bmcmed/
-  فایل‌ها: 12
+  پورتال: https://bmcmedinformdecismak.biomedcentral.com/
+  فایل‌ها: 13
   manuscript: TeleCare-BMCMI-manuscript.docx
-  یادداشت: رد AIIM. مسیر اصلاح JMS ممکن است باز باشد — قبل از ثبت دوگانه تصمیم بگیرید. نامه الگو است.
+  یادداشت: رد AIIM — metrics محصول پیوست؛ قبل از ثبت دوگانه با JMS تصمیم بگیرید.
+
+
+- hydrogate
+  پوشه: hydrogate-upload/برای-ثبت
+  وضعیت: registered_do_not_resubmit
+  مقصد: Journal of Hydrology
+  پورتال: https://www.editorialmanager.com/hydrol/
+  فایل‌ها: 27
+  شناسه: HYDROL90703
+  manuscript: HydroGate-JoH-REALDATA-manuscript.docx
+  یادداشت: ثبت‌شده — ADWR/Hydrology MDPI جایگزین شده‌اند؛ ارسال مجدد نکنید.
+
+- hvac
+  پوشه: hvac-upload/برای-ثبت
+  وضعیت: ready_to_register
+  مقصد: Building Services Engineering Research & Technology
+  پورتال: https://mc.manuscriptcentral.com/bsert
+  فایل‌ها: 25
+  manuscript: HVAC-BSERT-manuscript.docx
+  یادداشت: رد ENB-D-26-10852 — به ENB با framing قبلی برنگردید.
 
 - tumour
   پوشه: tumour-upload/برای-ثبت
