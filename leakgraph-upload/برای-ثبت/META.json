@@ -1,0 +1,14 @@
+{
+  "id": "leakgraph",
+  "host": "Journal of Hydroinformatics",
+  "portal": "https://www.editorialmanager.com/hydro/",
+  "alt_host": "Water Research",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "ms": "LeakGraph-HYDRO-manuscript.docx",
+  "benchmark": "BattLeDIM L-Town simulation (not field)",
+  "status": "pack_ready_no_portal_submit",
+  "pickup_queue": false,
+  "note_fa": "شبیه‌سازی L-Town؛ ادعای شبکه میدانی نیست."
+}

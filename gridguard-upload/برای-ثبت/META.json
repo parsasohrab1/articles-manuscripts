@@ -1,14 +1,42 @@
 {
   "id": "gridguard",
-  "reject": "ADVEI-D-26-14101",
-  "also_id": "ADVEI-D-26-13970",
-  "host": "Electric Power Systems Research",
-  "portal": "https://www.editorialmanager.com/epsr/",
+  "reject": "ADVEI-D-26-13970 / ADVEI-D-26-14101; EPSR-D-26-12747 returned",
+  "reject_notes": [
+    "AEI: insufficient methodological advance for engineering informatics",
+    "EPSR-D-26-12747: simulated conformal study does not match journal interests"
+  ],
+  "status": "needs_registration",
+  "fully_registered": false,
+  "host": "IEEE Access",
+  "portal": "https://mc.manuscriptcentral.com/ieee-access",
+  "alt_hosts": [
+    {
+      "host": "Electric Power Components and Systems",
+      "portal": "https://www.editorialmanager.com/epcs/"
+    },
+    {
+      "host": "International Journal of Electrical Power & Energy Systems",
+      "portal": "https://www.editorialmanager.com/ijepes/"
+    }
+  ],
+  "do_not_submit": [
+    "https://www.editorialmanager.com/epsr/",
+    "https://www.editorialmanager.com/advei/"
+  ],
   "author": "Mohammad Parsa Sohrabi",
   "affiliation": "Petro Pala Toos, Tehran, Iran",
   "email": "oil.ms.sohrabi@gmail.com",
-  "ms": "GridGuard-EPSR-manuscript.docx",
-  "status": "needs_registration",
+  "ms": "GridGuard-IEEEAccess-manuscript.docx",
+  "trl": 5,
+  "trl_note": "TRL 5 simulator-relevant environment on UCI four-node data; not field PMU/SCADA",
+  "dataset": "UCI Electrical Grid Stability Simulated Data (DOI 10.24432/C5PG66)",
   "pickup_queue": false,
-  "note_fa": "تا ۹ دسامبر Confirming EPSR نیست. به AEI برنگردد. ثبت در EPSR با پک این پوشه. ایجنت پورتال ثبت نمی‌کند."
+  "remediations_applied": [
+    "Retarget primary host to IEEE Access (power/AI decision-support framing)",
+    "Strengthen Introduction/Discussion engineering triage policy wording",
+    "Class-conditional metrics from mature outputs/results.json unchanged",
+    "Honest TRL limit documented per docs/TRL.md"
+  ],
+  "source_pack": "/agent/repos/_reject-mature-5/articles-GridGuard/pack",
+  "updated": "2026-12-12"
 }

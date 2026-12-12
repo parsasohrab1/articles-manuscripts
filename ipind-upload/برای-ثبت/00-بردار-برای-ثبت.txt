@@ -1,13 +1,15 @@
-وضعیت ۹ دسامبر ۲۰۲۶: ثبت شد — JMADE-D-26-08860 — پرداخت Gold OA نکنید
+IPIND — International Journal of Pharmaceutics (اشتراکی)
+رد JMADE: JMADE-D-26-08860 (اصالت/ارجاع؛ منطق طراحی مواد)
+مبدأ: ADVEI-D-26-14005
+پورتال: https://www.editorialmanager.com/ijpharm/
+قبل از ثبت: JMADE Withdraw — APC نپردازید.
 
-IPIND — Materials & Design
-شماره جدید: JMADE-D-26-08860
-شماره قبلی انتقال: ADVEI-D-26-14005
-پورتال: https://www.editorialmanager.com/JMADE/
+فایل‌ها:
+IPIND-IJPHARM-manuscript.docx
+cover-letter.docx abstract.docx highlights.docx keywords.docx declaration.docx
+figures/ (۷ شکل)
+REJECT_REMEDIATION.json META.json
 
-هشدار: Materials & Design فقط Gold OA است (APC حدود ۳۷۵۰ دلار بدون مالیات). پرداخت نکنید مگر صریحاً بخواهید.
-اگر مسیر بدون APC می‌خواهید: قبل از پرداخت از JMADE Withdraw کنید و در International Journal of Pharmaceutics فقط Subscription ثبت کنید.
-نامه این پوشه هنوز خطاب به Materials & Design است و برای IJP باید عوض شود.
-
-پک علمی این پوشه فقط مرجع است — ارسال دوم به JMADE نسازید.
-نویسنده: Mohammad Parsa Sohrabi · Parsa International Group, Istanbul, Turkey · oil.ms.sohrabi@gmail.com
+نویسنده: Mohammad Parsa Sohrabi
+وابستگی: Parsa International Group, Istanbul, Turkey
+ایمیل: oil.ms.sohrabi@gmail.com

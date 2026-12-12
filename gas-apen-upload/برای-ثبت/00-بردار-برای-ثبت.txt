@@ -1,10 +1,4 @@
-وضعیت: ثبت شد — JGSE-D-26-02603 — ارسال دوم نسازید
-
-Gas offtake — برای ثبت (مرجع)
-رد قبلی: APEN-D-26-31176 (Applied Energy)
-مقصد: Gas Science and Engineering
-شناسه: JGSE-D-26-02603 (تأیید ۹ دسامبر ۲۰۲۶)
-اقدام باقی: پیشنهاد انتقال APEN را Decline all کنید.
-
-پوشه: gas-apen-upload\برای-ثبت
-نویسنده: Mohammad Parsa Sohrabi · Petro Pala Toos, Tehran, Iran · oil.ms.sohrabi@gmail.com
+وضعیت 2026-12-12 12:28 Asia/Tehran
+gas-apen-upload — ثبت شده — Decline all انتقال APEN
+شناسه: JGSE-D-26-02603
+پورتال: https://www.editorialmanager.com/jngse/
