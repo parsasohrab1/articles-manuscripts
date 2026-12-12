@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/clincal/__init__.py
+src/clincal/data.py
+src/clincal/eval_utils.py
+src/clincal/ops_replay.py
+src/clincal/run.py
+src/clincal.egg-info/PKG-INFO
+src/clincal.egg-info/SOURCES.txt
+src/clincal.egg-info/dependency_links.txt
+src/clincal.egg-info/requires.txt
+src/clincal.egg-info/top_level.txt
+tests/test_all.py

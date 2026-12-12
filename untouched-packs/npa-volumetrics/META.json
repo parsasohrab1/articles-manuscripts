@@ -1,0 +1,44 @@
+{
+  "id": "npa-volumetrics",
+  "title": "MRI-Derived Brain Volumetrics for Dementia Screening Alerts: Baselines, Calibration, Conformal Sets, and OASIS-2 Operational Replay",
+  "host": "PCI Mathematical and Computational Biology (recommendation) → Peer Community Journal",
+  "portal": "https://mathcompbiol.peercommunityin.org/",
+  "pcj_portal": "https://peercommunityjournal.org/",
+  "fallback_host": "eLife",
+  "fallback_portal": "https://elifesciences.org/submit-your-research",
+  "fallback2_host": "Heliyon",
+  "fallback2_portal": "https://www.editorialmanager.com/heliyon/",
+  "choice_oneline": "PCI Math Comp Biol fits computational screening methods on public neuroimaging tables; PCJ is the fee-free path after recommendation.",
+  "fallback_oneline": "If PCI scope/capacity fails: eLife (biomedical computational study) then Heliyon (broad OA methods; APC).",
+  "ms": "NPA-Volumetrics-PCI-MCB-manuscript.docx",
+  "status": "pack_ready",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "affiliations": [
+    "Parsa International Group, Istanbul, Turkey",
+    "Petro Pala Toos, Tehran, Iran"
+  ],
+  "orcid": "ORCID: not available in author records (do not invent)",
+  "trl_note": "TRL5: integrated prototype (ingest→train→infer→conformal alerts) validated on real OASIS-1 with operational replay on OASIS-2 first visit; external cohort OASIS-2 first-visit AUC reported. Scope is public imaging-table screening replay — not hospital deployment.",
+  "field": "health",
+  "venue_type": "pci",
+  "apc_primary": {
+    "apc_amount": "USD 0 — PCI recommendation review is free; PCJ publishes PCI-recommended articles free of charge (PCJ About page).",
+    "waiver_policy_published": "Not applicable (no APC). PCJ publishes unconditionally free of charge articles recommended by a PCI.",
+    "waiver_request_step": "None for PCI/PCJ fees. Author posts a preprint then submits a PCI recommendation request on the thematic PCI site.",
+    "iran_sanctions_or_eligibility_note": "No APC/country-eligibility gate found for PCI/PCJ fees. Preprint servers may have their own account rules — verify separately. Do not claim a fee waiver: there is no fee."
+  },
+  "pre_steps": [
+    "Deposit preprint on bioRxiv/medRxiv (or arXiv/Zenodo) BEFORE the PCI recommendation request.",
+    "Submit recommendation request at https://mathcompbiol.peercommunityin.org/.",
+    "After recommendation: publish in PCJ (free) OR a PCI-friendly journal.",
+    "Do not dual-submit with neuropredict (JMS).",
+    "Accept OASIS data-use terms."
+  ],
+  "novelty": "Real OASIS-1 volumetrics + OASIS-2 external validation + conformal screening ops replay — distinct from neuropredict.",
+  "product_path": "untouched-products/npa-volumetrics/",
+  "product_repo_push": "denied_to_cursor_bot — code under untouched-products",
+  "built_for": "untouched-shard-C-dec13-pci",
+  "updated": "2026-12-12 23:39 Asia/Tehran",
+  "executed_by": "AI agent (shard C bc-ae603fb3)"
+}

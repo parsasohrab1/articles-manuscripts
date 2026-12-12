@@ -1,0 +1,14 @@
+برداشت برای ثبت — riskstrat → PCI Health (recommendation) → Peer Community Journal
+عنوان: Conformal Risk Stratification with Abstention on UCI Diabetes 130: Temporal and Unit Hold-Out Plus Heart External Replay
+فایل اصلی: RiskStrat-PCI-Health-manuscript.docx
+پورتال: https://health.peercommunityin.org/
+انتخاب یک‌خطی: PCI Health fits clinical risk-stratification methods on real hospital-extract tables with temporal/unit validation.
+فالبک یک‌خطی: If PCI Health unfit: eLife then Heliyon. Disclose difference from readmitcal.
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Parsa International Group, Istanbul, Turkey ؛ Petro Pala Toos, Tehran, Iran
+TRL5: integrated risk-stratification prototype with conformal abstention validated on real UCI Diabetes 130 (temporal + unit held-out) with external real UCI Heart and operational-replay streaming (public EHR-extract tables; not hospital CDSS deployment)
+پیش‌نیاز: Post medRxiv preprint before PCI request. | Submit to https://health.peercommunityin.org/. | Emphasise outcome is NOT 30-day readmission (distinct from readmitcal). | If Heliyon fallback: complete Research4Life/geographic APC step in EM.
+APC/waiver: جزئیات در JOURNAL.md — ادعای معافیت کامل بدون تأیید پورتال نکنید
+کد: untouched-products/riskstrat/
+ایجنت پورتال ثبت / Submit نمی‌کند.
+به‌روز: 2026-12-12 23:39 Asia/Tehran

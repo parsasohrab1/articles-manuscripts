@@ -1,0 +1,14 @@
+برداشت برای ثبت — npa-volumetrics → PCI Mathematical and Computational Biology (recommendation) → Peer Community Journal
+عنوان: MRI-Derived Brain Volumetrics for Dementia Screening Alerts: Baselines, Calibration, Conformal Sets, and OASIS-2 Operational Replay
+فایل اصلی: NPA-Volumetrics-PCI-MCB-manuscript.docx
+پورتال: https://mathcompbiol.peercommunityin.org/
+انتخاب یک‌خطی: PCI Math Comp Biol fits computational screening methods on public neuroimaging tables; PCJ is the fee-free path after recommendation.
+فالبک یک‌خطی: If PCI scope/capacity fails: eLife (biomedical computational study) then Heliyon (broad OA methods; APC).
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Parsa International Group, Istanbul, Turkey ؛ Petro Pala Toos, Tehran, Iran
+TRL5: integrated prototype (ingest→train→infer→conformal alerts) validated on real OASIS-1 with operational replay on OASIS-2 first visit; external cohort OASIS-2 first-visit AUC reported. Scope is public imaging-table screening replay — not hospital deployment.
+پیش‌نیاز: Deposit preprint on bioRxiv/medRxiv (or arXiv/Zenodo) BEFORE the PCI recommendation request. | Submit recommendation request at https://mathcompbiol.peercommunityin.org/. | After recommendation: publish in PCJ (free) OR a PCI-friendly journal. | Do not dual-submit with neuropredict (JMS). | Accept OASIS data-use terms.
+APC/waiver: جزئیات در JOURNAL.md — ادعای معافیت کامل بدون تأیید پورتال نکنید
+کد: untouched-products/npa-volumetrics/
+ایجنت پورتال ثبت / Submit نمی‌کند.
+به‌روز: 2026-12-12 23:39 Asia/Tehran

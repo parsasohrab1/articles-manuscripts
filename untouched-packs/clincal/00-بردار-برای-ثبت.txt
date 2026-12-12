@@ -1,0 +1,14 @@
+برداشت برای ثبت — clincal → PCI Mathematical and Computational Biology (recommendation) → Peer Community Journal
+عنوان: Post-Hoc Calibration and Conformal Reliability Alerts on Real Clinical Tables: Heart Disease and an Independent WDBC Operational Replay
+فایل اصلی: ClinCal-PCI-MCB-manuscript.docx
+پورتال: https://mathcompbiol.peercommunityin.org/
+انتخاب یک‌خطی: PCI Math Comp Biol matches calibration/conformal reliability methodology on full UCI clinical tables.
+فالبک یک‌خطی: If PCI unfit: Heliyon (APC — see waiver steps); eLife only if framed as biomedical methods.
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Parsa International Group, Istanbul, Turkey ؛ Petro Pala Toos, Tehran, Iran
+TRL5: integrated calibration/conformal prototype validated on real UCI Heart Disease with second independent real dataset UCI WDBC and operational-replay streams (public tabular clinical data; not bedside deployment)
+پیش‌نیاز: Post preprint (arXiv stat.ML or medRxiv) before PCI request. | Submit PCI Math Comp Biol recommendation request. | Do not dual-submit with readmitcal. | If Heliyon fallback: complete APC geographic/discount step in EM.
+APC/waiver: جزئیات در JOURNAL.md — ادعای معافیت کامل بدون تأیید پورتال نکنید
+کد: untouched-products/clincal/
+ایجنت پورتال ثبت / Submit نمی‌کند.
+به‌روز: 2026-12-12 23:39 Asia/Tehran

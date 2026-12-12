@@ -1,0 +1,13 @@
+[project]
+name = "clincal"
+version = "0.1.0"
+description = "Post-hoc calibration and conformal reliability on real UCI clinical tables"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scikit-learn", "matplotlib"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+addopts = "--cov=clincal --cov-report=term-missing --cov-fail-under=80"
+
+[tool.setuptools.packages.find]
+where = ["src"]

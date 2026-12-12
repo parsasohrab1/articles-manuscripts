@@ -1,0 +1,13 @@
+[project]
+name = "qsysprofile"
+version = "0.1.0"
+description = "IBM device calibration profiling using real fake-backend property snapshots"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scikit-learn", "matplotlib", "qiskit>=1.0", "qiskit-ibm-runtime"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+addopts = "--cov=qsysprofile --cov-report=term-missing --cov-fail-under=75"
+
+[tool.setuptools.packages.find]
+where = ["src"]

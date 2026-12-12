@@ -1,0 +1,264 @@
+{
+ "n": 235,
+ "n_dementia": 100,
+ "n_control": 135,
+ "age_range": [
+  33.0,
+  96.0
+ ],
+ "models": {
+  "age|logit": {
+   "n": 235,
+   "auc": 0.6548888888888889,
+   "ci": [
+    0.5842240942940369,
+    0.7268066449198217
+   ],
+   "ece": 0.13279920302988926
+  },
+  "age|rf": {
+   "n": 235,
+   "auc": 0.6641481481481482,
+   "ci": [
+    0.5967650951199338,
+    0.7324649509280068
+   ],
+   "ece": 0.17058051333206828
+  },
+  "age+sex|logit": {
+   "n": 235,
+   "auc": 0.6760740740740742,
+   "ci": [
+    0.6078855079946813,
+    0.7447031977166289
+   ],
+   "ece": 0.10132031688466676
+  },
+  "age+sex|rf": {
+   "n": 235,
+   "auc": 0.6613333333333333,
+   "ci": [
+    0.5930425823166077,
+    0.7276261109309832
+   ],
+   "ece": 0.14986081026675663
+  },
+  "nWBV|logit": {
+   "n": 235,
+   "auc": 0.7832592592592593,
+   "ci": [
+    0.723335603380108,
+    0.8415311749201699
+   ],
+   "ece": 0.06010306405590209
+  },
+  "nWBV|rf": {
+   "n": 235,
+   "auc": 0.7157037037037037,
+   "ci": [
+    0.6467282966588049,
+    0.782878720287742
+   ],
+   "ece": 0.13361225663476092
+  },
+  "eTIV+nWBV+ASF|logit": {
+   "n": 235,
+   "auc": 0.7767407407407407,
+   "ci": [
+    0.7162676566731677,
+    0.8363204512210483
+   ],
+   "ece": 0.07717476230865136
+  },
+  "eTIV+nWBV+ASF|rf": {
+   "n": 235,
+   "auc": 0.7322222222222222,
+   "ci": [
+    0.6649251561977142,
+    0.7978550737402009
+   ],
+   "ece": 0.10238863531371979
+  },
+  "age+sex+volumes|logit": {
+   "n": 235,
+   "auc": 0.7751851851851852,
+   "ci": [
+    0.7126649321784917,
+    0.8354013292077618
+   ],
+   "ece": 0.06717822309559282
+  },
+  "age+sex+volumes|rf": {
+   "n": 235,
+   "auc": 0.7537777777777777,
+   "ci": [
+    0.6900379265354748,
+    0.8143078913553051
+   ],
+   "ece": 0.07060053304515443
+  },
+  "age+sex+volumes+MMSE|logit": {
+   "n": 235,
+   "auc": 0.9031851851851852,
+   "ci": [
+    0.8625208456588377,
+    0.9392460109689242
+   ],
+   "ece": 0.02832932316311706
+  },
+  "age+sex+volumes+MMSE|rf": {
+   "n": 235,
+   "auc": 0.9045185185185185,
+   "ci": [
+    0.8658211316646023,
+    0.9395673481750719
+   ],
+   "ece": 0.0710033263368865
+  }
+ },
+ "trl_claim": "TRL5: integrated prototype (ingest\u2192train\u2192infer\u2192conformal alerts) validated on real OASIS-1 with operational replay on OASIS-2 first visit; external cohort OASIS-2 first-visit AUC reported. Scope is public imaging-table screening replay \u2014 not hospital deployment.",
+ "gain_volumes_over_age_sex_logit": {
+  "delta_auc": 0.09911111111111104,
+  "lo": 0.04600812349233967,
+  "hi": 0.1567173593894912
+ },
+ "conformal": {
+  "coverage": 0.8983050847457628,
+  "share_single_label": 0.5423728813559322,
+  "share_both": 0.4576271186440678,
+  "by_age": {
+   "75+": 0.8571428571428571,
+   "<75": 0.927536231884058
+  },
+  "by_sex": {
+   "female": 0.9240506329113924,
+   "male": 0.8461538461538461
+  },
+  "accuracy_when_single": 0.8125
+ },
+ "subgroup_auc": {
+  "age": {
+   "75+": 0.6078014184397162,
+   "<75": 0.8767045454545455
+  },
+  "sex": {
+   "female": 0.7864756246723745,
+   "male": 0.7137355584082157
+  }
+ },
+ "reliability": [
+  [
+   0.11401139813253364,
+   0.0425531914893617
+  ],
+  [
+   0.2526226706598136,
+   0.2765957446808511
+  ],
+  [
+   0.38774492289424994,
+   0.46808510638297873
+  ],
+  [
+   0.5923926959201219,
+   0.6170212765957447
+  ],
+  [
+   0.7756308888401269,
+   0.723404255319149
+  ]
+ ],
+ "external_oasis2": {
+  "status": "ok",
+  "n_test": 150,
+  "n_dementia": 65,
+  "n_control": 85,
+  "source_url": "https://raw.githubusercontent.com/skent259/rsmatch/main/data-raw/oasis_longitudinal.csv",
+  "note": "External cohort = OASIS-2 longitudinal first visit. Accept OASIS data-use terms before use. Not a hospital TRL5 study.",
+  "models": {
+   "age+sex": {
+    "n": 150,
+    "auc": 0.5453393665158371,
+    "ci": [
+     0.44371216886568315,
+     0.6357036576289207
+    ],
+    "ece": 0.08688438890080527
+   },
+   "age+sex+volumes": {
+    "n": 150,
+    "auc": 0.6807239819004525,
+    "ci": [
+     0.5924058033861116,
+     0.7603577584850538
+    ],
+    "ece": 0.0817251987519634
+   },
+   "nWBV": {
+    "n": 150,
+    "auc": 0.6519457013574661,
+    "ci": [
+     0.5606602191014763,
+     0.7333906911739587
+    ],
+    "ece": 0.07662662534077558
+   }
+  },
+  "gain_volumes_over_age_sex_logit": {
+   "delta_auc": 0.13538461538461533,
+   "lo": 0.05274833539112804,
+   "hi": 0.22040014925572926
+  }
+ },
+ "ops_replay": {
+  "n_stream": 150,
+  "batch_size": 10,
+  "mean_latency_ms_per_subject": 0.4972193799994784,
+  "p95_latency_ms_per_subject": 0.5852250199995978,
+  "wall_clock_s": 0.0770543109999835,
+  "empirical_coverage": 0.9066666666666666,
+  "decision_counts": {
+   "abstain_ambiguous": 98,
+   "alert_dementia_screen": 24,
+   "clear_screen": 28
+  },
+  "failure_cases_n": 0,
+  "failure_cases_sample": [],
+  "coverage_drift_windows": [
+   {
+    "start": 0,
+    "n": 30,
+    "coverage": 0.9333333333333333
+   },
+   {
+    "start": 30,
+    "n": 30,
+    "coverage": 0.9
+   },
+   {
+    "start": 60,
+    "n": 30,
+    "coverage": 0.9666666666666667
+   },
+   {
+    "start": 90,
+    "n": 30,
+    "coverage": 0.8666666666666667
+   },
+   {
+    "start": 120,
+    "n": 30,
+    "coverage": 0.8666666666666667
+   }
+  ],
+  "alert_rate": 0.16,
+  "abstain_rate": 0.6533333333333333
+ },
+ "trl5_evidence": {
+  "integrated_prototype": true,
+  "real_primary_dataset": "OASIS-1 cross-sectional clinical table (full download)",
+  "external_dataset": "OASIS-2",
+  "ops_replay": "OASIS-2 first visit",
+  "decision_output": "conformal alert / abstain / clear"
+ }
+}
