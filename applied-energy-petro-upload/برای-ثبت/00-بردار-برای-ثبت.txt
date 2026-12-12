@@ -1,10 +1,14 @@
 برداشت برای ثبت — applied-energy-petro → Journal of Cleaner Production
 عنوان: Design of Real-Time Energy Forecasting and Carbon Accounting System for Petrochemical Units Using Virtual Sample Generation
 فایل اصلی: iEMS-JCP-manuscript.docx
+Title page: TITLE-PAGE-author-details.docx (+ .txt/.md)
 پورتال: https://www.editorialmanager.com/jclepro/
 نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
 وابستگی: Petro Pala Toos, Tehran, Iran
+Peer review: single anonymized — title page packaged; MS may show authors.
 TRL 3–4 design/methods paper: architecture + VSG/ELM/LSTM design targets; MAPE<5% is a requirement target, not a measured plant result.
 پیش‌نیاز: Do NOT dual-submit with ccus pack (same iEMS product) — choose one journal host. | Confirm Gmail has no live full-paper submission of this exact title. | State clearly in cover letter that MAPE<5% is a design target.
+شکاف اختیاری: Graphical abstract (JCP encouraged) not in pack.
+ORCID: not in registry — placeholder only on title page.
 ایجنت پورتال ثبت / Submit / Withdraw / Delete نمی‌کند.
-به‌روز: 2026-12-12 15:26 Asia/Tehran
+به‌روز: 2026-12-12 17:31 Asia/Tehran

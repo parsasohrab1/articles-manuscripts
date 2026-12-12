@@ -2,8 +2,6 @@
 
 What Share of Field Values Stated by a Language Model Match the NTSB Record? A Sample of Public Occurrence Narratives
 
-Mohammad Parsa Sohrabi · Parsa International Group, Istanbul, Türkiye · Petro Pala Toos · oil.ms.sohrabi@gmail.com
-
 Abstract
 
 Language models can summarise an aviation occurrence and still state a fact the source narrative does not support. This study measured that risk on public records rather than on invented claims. One language model (Qwen/Qwen2.5-0.5B-Instruct) read a random sample of 200 narratives from the NTSB pre-2008 aviation database (27443 records, 1974–2007) and was asked to state four values: highest injury, basic weather, light, and whether the event was a mid-air collision. It was instructed to answer unknown when the narrative did not say. Each answer was compared with the structured field stored for the same event. Of 800 field slots, the model gave a code for 669 and abstained on 131. Among the codes it gave, 350 matched the structured field (52.3%) and 319 did not. Matched rates by field, among answered claims, were 58.4% for injury, 79.7% for weather, 84.1% for light and 6.1% for mid-air. On a held-out part of the sample, a separate text classifier trained only on other narratives assigned a support score to each stated code. For midair, 0.0% of 37 mismatched held-out claims were above the cutoff, and 100.0% of 3 matched claims were. The language model saw only the sample, so these rates are not a performance figure for the full database. No investigator reviewed the statements. Nothing here is a basis for accepting a summary in an investigation, and the calibration rule that turns a support score into a cutoff is not described in this abstract.
@@ -84,19 +82,19 @@ On a sample of 200 public NTSB narratives, a small language model stated field v
 
 Implementation and reproducibility
 
-The study is the repository articles-avguard-grounding, branch feat/avguard-grounding-realdata: src/avguard (llm_audit.py, conformal.py, verifier.py, record.py) and scripts/run_experiment.py, which writes every number in this paper to outputs/results.json together with the SHA-256 of the sample and the model responses. No API key is stored in the repository. Unit tests (10) use synthetic fixtures and are not used for any reported result.
+The study code lives in a public/product research repository (name withheld for double anonymized review); key modules: src/avguard (llm_audit.py, conformal.py, verifier.py, record.py) and scripts/run_experiment.py, which writes every number in this paper to outputs/results.json together with the SHA-256 of the sample and the model responses. No API key is stored in the repository. Unit tests (10) use synthetic fixtures and are not used for any reported result.
 
 Data and code availability
 
-The NTSB data are public. The code and result files are in the author's repository [visibility to be confirmed before submission] and are available on request.
+The NTSB data are public. The code and result files are available on request (repository URL withheld for double anonymized review; visibility to be confirmed before submission).
 
 Declarations
 
-Author contributions: the author designed the study, wrote the code, ran the experiments, analysed the results and wrote the manuscript.
+Author contributions: see title page (removed for double anonymized review).
 
-The author received no specific external funding for this work.
+Funding statement: see title page (removed for double anonymized review).
 
-Competing interests: The author is the founder and chief executive of Petro Pala Toos, which develops industrial AI products and has filed patent applications in related application areas. No claim of those applications is disclosed, implemented or evaluated in this paper; all methods used here are standard published components.
+Competing interests: see title page (removed for double anonymized review).
 
 References
 

@@ -16,3 +16,6 @@
 - Synthetic generator in SRS is illustrative, not a measured campaign.
 
 Updated: 2026-12-12 15:26 Asia/Tehran
+
+**Title page:** `TITLE-PAGE-author-details.docx` (required packaging). JCP uses single anonymized review — authors may remain on the manuscript.
+Updated: 2026-12-12 17:31 Asia/Tehran
