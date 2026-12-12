@@ -1,166 +1,210 @@
-آدرس پک‌های ثبت — به‌روز 2026-12-12 12:29 Asia/Tehran
+آدرس پک‌های ثبت — به‌روز 2026-12-12 12:30 Asia/Tehran
 نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
-ریپو: parsasohrab1/articles-manuscripts · شاخه cursor/rejected-packs-remediate-76a1
+ریپو: parsasohrab1/articles-manuscripts
+شاخه: cursor/rejected-packs-remediate-76a1
 ایجنت پورتال ثبت نمی‌کند.
 
 ════════════════════════════════════
-الف) ثبت‌شده — پک آرشیو؛ ارسال مجدد نکنید
+الف) ثبت‌شده — ارسال مجدد نکنید
 ════════════════════════════════════
+
 - co2store
   پوشه: co2-storage-upload/برای-ثبت
   وضعیت: registered_do_not_resubmit
   مقصد: International Journal of Greenhouse Gas Control
   پورتال: https://www.editorialmanager.com/jggc/
+  فایل‌ها: 20
   شناسه: JGGC-D-26-01307
-  یادداشت: ثبت شده — ارسال مجدد نکنید
   manuscript: CO2StoP-IJGGC-manuscript.docx
+  یادداشت: ثبت شده — ارسال مجدد نکنید
+
 - gas-offtake
   پوشه: gas-apen-upload/برای-ثبت
   وضعیت: registered_do_not_resubmit
   مقصد: Gas Science and Engineering
   پورتال: https://www.editorialmanager.com/jngse/
+  فایل‌ها: 22
   شناسه: JGSE-D-26-02603
-  یادداشت: ثبت شده — Decline all انتقال APEN
   manuscript: GasOfftake-GSE-manuscript.docx
+  یادداشت: ثبت شده — Decline all انتقال APEN
+
 - uavguard
   پوشه: uavguard-upload/برای-ثبت
   وضعیت: registered_ok_do_not_resubmit
   مقصد: Measurement
   پورتال: https://www.editorialmanager.com/meas/
+  فایل‌ها: 28
   شناسه: MEAS-D-26-26938
-  یادداشت: ثبت شده MEAS-D-26-26938 — ارسال مجدد نکنید. با HydroGuard MEAS-D-26-26460 قاطی نشود.
   manuscript: UAVGuard-Measurement-manuscript.docx
+  یادداشت: ثبت شده MEAS-D-26-26938 — ارسال مجدد نکنید. با HydroGuard MEAS-D-26-26460 قاطی نشود.
 
 ════════════════════════════════════
-ب) آماده ثبت / پس از پیش‌نیاز پورتال
+ب) برای ثبت (پس از پیش‌نیازها)
 ════════════════════════════════════
-- barekat-crmethods
+
+- barekat-genomics
   پوشه: barekat-genomics-upload/برای-ثبت
-  وضعیت: needs_registration
+  وضعیت: needs_registration_after_methods_upgrade
   مقصد: BMC Genomics
-  پورتال: https://bmcgenomics.biomedcentral.com/
+  پورتال: https://www.editorialmanager.com/bmcgeno/
+  فایل‌ها: 11
+  manuscript: barekat-Genomics-BMCGenomics-manuscript.docx
+  یادداشت: رد CRMETH — conceptual advance و بنچمارک کمی. فقط شواهد موجود در manuscript/manuscript-cell-reports-methods؛ نامه هنوز خطاب CRMETH است و باید به BMC Genomics بازنویسی شود.
+
 - claimsguard
   پوشه: claimsguard-upload/برای-ثبت
   وضعیت: needs_registration
   مقصد: Journal of Medical Systems
   پورتال: https://www.editorialmanager.com/jmeds/
-  یادداشت: رد JIMH — به JIMH برنگردید. پک REALDATA برای میزبان جدید.
+  فایل‌ها: 8
   manuscript: ClaimsGuard-REALDATA-manuscript.docx
+  یادداشت: رد JIMH — به JIMH برنگردید. پک REALDATA برای میزبان جدید.
+
 - controltune
   پوشه: controltune-upload/برای-ثبت
   وضعیت: withdraw_jggc_then_register_jpc
   مقصد: Journal of Process Control
   پورتال: https://www.editorialmanager.com/jprocont/
+  فایل‌ها: 30
   شناسه: JGGC-D-26-01308
-  یادداشت: JGGC-D-26-01308 ژورنال اشتباه — ابتدا Withdraw در jggc سپس ثبت در jprocont. اصلاح علمی در پک است. ایجنت پورتال ثبت نمی‌کند.
   manuscript: ControlTune-JPC-manuscript.docx
+  یادداشت: JGGC-D-26-01308 ژورنال اشتباه — ابتدا Withdraw در jggc سپس ثبت در jprocont. اصلاح علمی در پک است. ایجنت پورتال ثبت نمی‌کند.
+
 - damops
   پوشه: damops-upload/برای-ثبت
   وضعیت: needs_registration
   مقصد: Journal of Water Resources Planning and Management (ASCE)
   پورتال: https://www.editorialmanager.com/JRNWRENG/
-  یادداشت: JoH به‌خاطر impact رد شد. مقصد JWRPM. دوباره JoH با همان framing نفرستید.
+  فایل‌ها: 22
   manuscript: DamOps-JWRPM-manuscript.docx
+
 - gridguard
   پوشه: gridguard-upload/برای-ثبت
-  وضعیت: needs_registration_after_framing_upgrade
-  مقصد: IEEE Access (power/AI)
+  وضعیت: needs_registration
+  مقصد: IEEE Access
   پورتال: https://mc.manuscriptcentral.com/ieee-access
-  یادداشت: EPSR و AEI با همین framing ممنوع. مقصد IEEE Access / EPCS / IJEPES بعد از قاب تصمیم‌یار. داده: UCI شبیه‌سازی چهارگره — بدون PMU.
+  فایل‌ها: 30
   manuscript: GridGuard-IEEEAccess-manuscript.docx
+
 - hai-sentinel
   پوشه: hai-sentinel-upload/برای-ثبت
   وضعیت: needs_registration
   مقصد: BMC Medical Informatics and Decision Making
   پورتال: https://bmcmedinformdecismak.biomedcentral.com/
-  یادداشت: رد JIMH — به JIMH برنگردید. پک REALDATA برای میزبان جدید.
+  فایل‌ها: 8
   manuscript: HAI-Sentinel-REALDATA-manuscript.docx
+  یادداشت: رد JIMH — به JIMH برنگردید. پک REALDATA برای میزبان جدید.
+
 - ilift-3w
   پوشه: ilift-upload/برای-ثبت
   وضعیت: needs_registration
   مقصد: Journal of Petroleum Science and Engineering
   پورتال: https://www.editorialmanager.com/petrol/
-  یادداشت: GEOEN خارج از حوزه. مقصد JPSE / SPE / C&G petroleum ML.
+  فایل‌ها: 18
   manuscript: iLift-JPSE-manuscript.docx
+  یادداشت: GEOEN خارج از حوزه. مقصد JPSE / SPE / C&G petroleum ML.
+
 - ipind
   پوشه: ipind-upload/برای-ثبت
-  وضعیت: withdraw_jmade_optional_then_ijp_subscription
-  مقصد: International Journal of Pharmaceutics (Subscription track)
+  وضعیت: pack_ready_no_portal_submit
+  مقصد: International Journal of Pharmaceutics
   پورتال: https://www.editorialmanager.com/ijpharm/
-  یادداشت: JMADE رد شد. APC نپردازید. قبل از مسیر IJP در صورت نیاز Withdraw از JMADE. نامه را خطاب به IJP کنید.
-  manuscript: IPIND-IJP-manuscript.docx
+  فایل‌ها: 31
+  manuscript: IPIND-IJPHARM-manuscript.docx
+  یادداشت: قبل از ثبت IJP از JMADE Withdraw کنید؛ APC Gold OA نپردازید.
+
+- leakgraph
+  پوشه: leakgraph-upload/برای-ثبت
+  وضعیت: pack_ready_no_portal_submit
+  مقصد: Journal of Hydroinformatics
+  پورتال: https://www.editorialmanager.com/hydro/
+  فایل‌ها: 23
+  manuscript: LeakGraph-HYDRO-manuscript.docx
+  یادداشت: شبیه‌سازی L-Town؛ ادعای شبکه میدانی نیست.
+
+- mrna
+  پوشه: mrna-upload/برای-ثبت
+  وضعیت: stub_missing_word_manuscript
+  مقصد: Journal of Controlled Release
+  پورتال: https://www.editorialmanager.com/jconrel/
+  فایل‌ها: 3
+  یادداشت: mRNA delivery — فقط PDF ADVEI
+
+- npp-hmi
+  پوشه: npp-hmi-upload/برای-ثبت
+  وضعیت: pack_ready_no_portal_submit
+  مقصد: Annals of Nuclear Energy
+  پورتال: https://www.editorialmanager.com/anucene/
+  فایل‌ها: 31
+  manuscript: NPP-HMI-ANUCENE-manuscript.docx
+  یادداشت: اول NED را Unsubmit کنید و ۰۲۶۶۰ را Withdraw کنید؛ نامه را به‌جای MS آپلود نکنید.
+
 - omicsguard
   پوشه: omicsguard-upload/برای-ثبت
   وضعیت: needs_registration
-  مقصد: Briefings in Bioinformatics (methods/software)
+  مقصد: Briefings in Bioinformatics
   پورتال: https://mc.manuscriptcentral.com/bib
+  فایل‌ها: 14
   manuscript: OmicsGuard-BIB-manuscript.docx
-  یادداشت: JPR رد — review نفرستید؛ نامه/چکیده الگو
-- leakgraph
-  پوشه: leakgraph-upload/برای-ثبت
-  وضعیت: needs_registration
-  مقصد: Journal of Hydroinformatics
-  پورتال: https://www.editorialmanager.com/hydro/
-  یادداشت: Desk decline ENVSOFT. مقصد Hydroinformatics / Water Research. به ENVSOFT برنگردید.
-  manuscript: LeakGraph-Hydroinformatics-manuscript.docx
-- npp-hmi
-  پوشه: npp-hmi-upload/برای-ثبت
-  وضعیت: cleanup_portal_then_register_ane
-  مقصد: Annals of Nuclear Energy
-  پورتال: https://www.editorialmanager.com/anucene/
-  یادداشت: قبل از ثبت ANE: NED را Approve نکنید/حذف کنید؛ 02660 را Withdraw کنید. کاورلتر را به‌عنوان MS نفرستید.
-  manuscript: NPP-HMI-ANE-manuscript.docx
-- persian-discharge
+  یادداشت: JPR رد — به عنوان review نفرستید. مقالهٔ methods/software با بنچمارک‌های results.json. نامه/چکیده را به BIB یا BMC Bioinformatics بازنویسی کنید.
+
+- persian-discharge-jbi
   پوشه: persian-discharge-upload/برای-ثبت
   وضعیت: needs_registration
-  مقصد: Journal of Biomedical Semantics
-  پورتال: https://jbiomedsem.biomedcentral.com/
-  یادداشت: پک از منابع موجود
+  مقصد: International Journal of Medical Informatics
+  پورتال: https://www.editorialmanager.com/ijmedinf/
+  فایل‌ها: 8
+  manuscript: Persian-Discharge-IJMI-manuscript.docx
+  یادداشت: رد JBI — خارج از scope. نامه/چکیده الگو؛ خطاب IJMI بازنویسی شود.
+
 - pgx-jimh
   پوشه: pgx-jimh-upload/برای-ثبت
   وضعیت: needs_registration
   مقصد: Journal of Medical Systems
   پورتال: https://www.editorialmanager.com/jmeds/
-  یادداشت: رد JIMH — به JIMH برنگردید. پک REALDATA برای میزبان جدید.
+  فایل‌ها: 9
   manuscript: PGx-Panel-REALDATA-manuscript.docx
+  یادداشت: رد JIMH — به JIMH برنگردید. پک REALDATA برای میزبان جدید.
+
 - smart-triage
   پوشه: smart-triage-upload/برای-ثبت
   وضعیت: needs_registration
   مقصد: JMIR Medical Informatics
   پورتال: https://medinform.jmir.org/
-  یادداشت: رد JIMH — به JIMH برنگردید. پک REALDATA برای میزبان جدید.
+  فایل‌ها: 8
   manuscript: SmartTriage-REALDATA-manuscript.docx
-- telecare
+  یادداشت: رد JIMH — به JIMH برنگردید. پک REALDATA برای میزبان جدید.
+
+- telecare-ai
   پوشه: telecare-upload/برای-ثبت
   وضعیت: needs_registration
-  مقصد: Journal of Medical Systems
-  پورتال: https://www.editorialmanager.com/jmeds/
-  یادداشت: پک از منابع موجود
+  مقصد: BMC Medical Informatics and Decision Making
+  پورتال: https://www.editorialmanager.com/bmcmed/
+  فایل‌ها: 12
+  manuscript: TeleCare-BMCMI-manuscript.docx
+  یادداشت: رد AIIM. مسیر اصلاح JMS ممکن است باز باشد — قبل از ثبت دوگانه تصمیم بگیرید. نامه الگو است.
 
-════════════════════════════════════
-ج) بلاکر — manuscript کامل نیست
-════════════════════════════════════
-- mrna-delivery
-  پوشه: mrna-upload/برای-ثبت
-  وضعیت: stub_missing_word_manuscript
-  مقصد: Journal of Controlled Release
-  پورتال: https://www.editorialmanager.com/jconrel/
-  یادداشت: فقط ADVEI-D-26-13657.pdf — Word بازنویسی‌شده لازم
-- tumour-conformal
+- tumour
   پوشه: tumour-upload/برای-ثبت
   وضعیت: stub_missing_word_manuscript
   مقصد: Briefings in Bioinformatics
-  پورتال: https://mc.manuscriptcentral.com/bib
-  یادداشت: ADVEI-D-26-14021.pdf؛ نسخه Word: omicsguard-upload مرتبط — بازنویسی خطاب AEI
-- ward-census
+  پورتال: https://mc.manuscriptcentral.com/bib/
+  فایل‌ها: 3
+  یادداشت: Tumour conformal — OmicsGuard-BIB-manuscript.docx در omicsguard-upload مرتبط است؛ بازنویسی خطاب AEI
+
+- ward
   پوشه: ward-census-upload/برای-ثبت
   وضعیت: stub_missing_word_manuscript
   مقصد: BMC Health Services Research
   پورتال: https://www.editorialmanager.com/bmchess/
-  یادداشت: ADVEI-D-26-13653.pdf؛ Decline انتقال AEI ترجیح دهید
+  فایل‌ها: 3
+  یادداشت: Ward census — Decline انتقال AEI ترجیح دهید
 
 ════════════════════════════════════
-د) اقدامات پورتال (بدون پک علمی جدید)
+ج) بلاکر / ناقص
 ════════════════════════════════════
-جزئیات: portal-actions/00-اقدامات-پورتال-بدون-پک-علمی.txt
-همچنین: portal-actions/hqca-jmgm.txt · loadrecal-ijepes.txt · fuel-incomplete.txt · wreng-8084.txt · egyr-incomplete.txt
+
+════════════════════════════════════
+د) اقدامات پورتال
+════════════════════════════════════
+portal-actions/00-اقدامات-پورتال-بدون-پک-علمی.txt
