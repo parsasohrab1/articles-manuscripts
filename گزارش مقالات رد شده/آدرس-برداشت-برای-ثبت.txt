@@ -1,7 +1,7 @@
-آدرس پک‌های ثبت — به‌روز 2026-12-12 12:30 Asia/Tehran
+آدرس پک‌های ثبت — به‌روز 2026-12-12 12:59 Asia/Tehran
 نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
 ریپو: parsasohrab1/articles-manuscripts
-شاخه: cursor/rejected-packs-remediate-76a1
+شاخه: cursor/corrections-c-8ab7
 ایجنت پورتال ثبت نمی‌کند.
 
 ════════════════════════════════════
@@ -124,7 +124,7 @@
 
 - mrna
   پوشه: mrna-upload/برای-ثبت
-  وضعیت: stub_missing_word_manuscript
+  وضعیت: needs_registration
   مقصد: Journal of Controlled Release
   پورتال: https://www.editorialmanager.com/jconrel/
   فایل‌ها: 3
@@ -186,7 +186,7 @@
 
 - tumour
   پوشه: tumour-upload/برای-ثبت
-  وضعیت: stub_missing_word_manuscript
+  وضعیت: needs_registration
   مقصد: Briefings in Bioinformatics
   پورتال: https://mc.manuscriptcentral.com/bib/
   فایل‌ها: 3
@@ -194,7 +194,7 @@
 
 - ward
   پوشه: ward-census-upload/برای-ثبت
-  وضعیت: stub_missing_word_manuscript
+  وضعیت: needs_registration
   مقصد: BMC Health Services Research
   پورتال: https://www.editorialmanager.com/bmchess/
   فایل‌ها: 3
@@ -208,3 +208,33 @@
 د) اقدامات پورتال
 ════════════════════════════════════
 portal-actions/00-اقدامات-پورتال-بدون-پک-علمی.txt
+
+════════════════════════════════════
+ج) Slice C — 2026-12-12 12:59 Asia/Tehran
+شاخه: cursor/corrections-c-8ab7
+════════════════════════════════════
+
+- hqca-jmgm
+  پوشه: hqca-jmgm-upload/برای-ثبت
+  وضعیت: sent_back_pack_ready
+  مقصد: Journal of Molecular Graphics and Modelling
+  manuscript: HQCA-JMGM-manuscript.docx
+  یادداشت: Sent Back — Edit/Build/Approve توسط کاربر
+
+- mrna
+  پوشه: mrna-upload/برای-ثبت
+  وضعیت: needs_registration
+  مقصد: Journal of Controlled Release
+  manuscript: mRNA-Polymer-Delivery-JCR-manuscript.docx
+  یادداشت: Word از PDF بازسازی شد (review)
+
+- npp-hmi
+  پوشه: npp-hmi-upload/برای-ثبت
+  وضعیت: pack_ready_awaiting_portal_cleanup
+  مقصد: Progress in Nuclear Energy
+  manuscript: NPP-HMI-PNE-manuscript.docx
+  یادداشت: قبل از ثبت NED Unsubmit و 02660 Withdraw
+
+- jimh claims/hai/triage/pgx
+  پک‌های کامل جایگزین stub؛ مقاصد JMS / BMC MIDM / JMIR MI / JMS
+

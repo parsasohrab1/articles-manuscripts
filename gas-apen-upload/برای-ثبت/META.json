@@ -12,5 +12,7 @@
   "pickup_queue": false,
   "note_fa": "ثبت شده — Decline all انتقال APEN",
   "portal": "https://www.editorialmanager.com/jngse/",
-  "updated": "2026-12-12 12:28 Asia/Tehran"
+  "updated": "2026-12-12 12:58 Asia/Tehran",
+  "slice_c": "egy_reject_superseded_by_jgse",
+  "executed_by": "AI agent"
 }

@@ -1,14 +1,16 @@
 {
-  "author": "Mohammad Parsa Sohrabi",
-  "affiliation": "Parsa International Group, Istanbul, Turkey",
-  "email": "oil.ms.sohrabi@gmail.com",
   "id": "pgx-jimh",
-  "reject": "JIMH Nov 30 2026 decision letters",
+  "reject": "JIMH-97692",
   "host": "Journal of Medical Systems",
   "portal": "https://www.editorialmanager.com/jmeds/",
-  "ms": "PGx-Panel-REALDATA-manuscript.docx",
+  "ms": "PGx-Panel-Equity-JMS-manuscript.docx",
   "status": "needs_registration",
+  "affiliation": "Parsa International Group, Istanbul, Turkey",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "note_fa": "رد JIMH — پک کامل جایگزین stub REALDATA شد.",
   "pickup_queue": false,
-  "updated": "2026-12-12 12:28 Asia/Tehran",
-  "note_fa": "رد JIMH — به JIMH برنگردید. پک REALDATA برای میزبان جدید."
+  "slice_c_batch": "jimh-batch",
+  "updated": "2026-12-12 12:58 Asia/Tehran",
+  "executed_by": "AI agent"
 }

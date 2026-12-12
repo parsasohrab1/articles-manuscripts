@@ -1,13 +1,9 @@
 {
-  "remediation": "Remediate MDPI discipline/novelty/significance via energy-ops framing + negative coverage result",
-  "host": "Journal of Petroleum Science and Engineering / Energy storage ops",
-  "figs": [
-    "fig01_cov.png",
-    "fig02_gain.png",
-    "fig03_n.png",
-    "fig04_split.png",
-    "fig05_proxy.png",
-    "fig06_h.png"
-  ],
-  "ms": "Inventory-Conformal-REALDATA-manuscript.docx"
+  "reject": "JPSE-D-26-00829",
+  "revive_path": "none_monitor",
+  "registered_as": "EGYR-D-26-05441",
+  "host": "Energy Reports",
+  "status": "registered_do_not_resubmit",
+  "updated": "2026-12-12 12:58 Asia/Tehran",
+  "executed_by": "AI agent"
 }

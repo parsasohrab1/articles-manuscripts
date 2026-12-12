@@ -1,5 +1,2 @@
-وضعیت 2026-12-12 09:15 Asia/Tehran
-Persian discharge NLP — برای ثبت
-رد: JBI-26-4453
-مقصد: International Journal of Medical Informatics — https://www.editorialmanager.com/ijmedinf/
-پوشه: persian-discharge-upload/برای-ثبت
+وضعیت: amiajnl-2026-021633 تحت بررسی JAMIA است — ارسال مجدد نکنید.
+در صورت Sent Back واقعی، همین پوشه را برای اصلاحات نویسنده استفاده کنید.

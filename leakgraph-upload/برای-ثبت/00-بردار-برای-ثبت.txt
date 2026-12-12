@@ -1,11 +1,4 @@
-LeakGraph — Journal of Hydroinformatics
-رد: ESWA-D-26-47625؛ ENVSOFT desk decline
-پورتال: https://www.editorialmanager.com/hydro/
-
-فایل‌ها:
-LeakGraph-HYDRO-manuscript.docx
-cover-letter.docx abstract.docx highlights.docx keywords.docx declaration.docx
-figures/ (۷ شکل)
-REJECT_REMEDIATION.json META.json
-
-نویسنده: Mohammad Parsa Sohrabi — Petro Pala Toos, Tehran, Iran
+برداشت برای ثبت — LeakGraph → Journal of Hydroinformatics
+رد قبلی: ESWA-D-26-47625
+فایل اصلی: LeakGraph-HYDRO-manuscript.docx
+شبیه‌سازی BattLeDIM — ادعای میدان نکنید.

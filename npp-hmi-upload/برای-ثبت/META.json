@@ -1,26 +1,30 @@
 {
   "id": "npp-hmi",
-  "manuscript_id": "ADVEI-D-26-14006",
-  "portal_id_declined": "NETJOURNAL-D-26-02604",
-  "portal_id_withdraw": "NETJOURNAL-D-26-02660",
-  "wrong_portal_draft": "https://www.editorialmanager.com/ned/",
-  "action": "new_submission_anucene",
-  "host": "Annals of Nuclear Energy",
-  "portal": "https://www.editorialmanager.com/anucene/",
-  "author": "Mohammad Parsa Sohrabi",
+  "also_covers": [
+    "npp-anucene-prior",
+    "ANUCENE-D-26-01912"
+  ],
+  "reject": [
+    "ANUCENE-D-26-01912",
+    "NETJOURNAL-D-26-02604"
+  ],
+  "host": "Progress in Nuclear Energy",
+  "alt_host": "Annals of Nuclear Energy (only after major novelty upgrade; prior desk reject)",
+  "portal": "https://www.editorialmanager.com/pnucene/",
+  "ms": "NPP-HMI-PNE-manuscript.docx",
+  "status": "pack_ready_awaiting_portal_cleanup",
   "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "author": "Mohammad Parsa Sohrabi",
   "email": "oil.ms.sohrabi@gmail.com",
-  "ms": "NPP-HMI-ANUCENE-manuscript.docx",
-  "title_page": "title-page.docx",
-  "n_runs": 316,
+  "trl_claimed": 4,
   "operator_study": false,
   "plant_data": false,
-  "trl_claimed": 4,
   "withdraw_before_submit": [
     "Unsubmit NED draft",
-    "Withdraw NETJOURNAL-D-26-02660"
+    "Withdraw NETJOURNAL-D-26-02660 (agent must not touch)"
   ],
-  "status": "pack_ready_no_portal_submit",
+  "note_fa": "ANUCENE قبلی رد شده؛ مقصد PNE. پورتال NED/02660 دست نخورده.",
   "pickup_queue": false,
-  "note_fa": "اول NED را Unsubmit کنید و ۰۲۶۶۰ را Withdraw کنید؛ نامه را به‌جای MS آپلود نکنید."
+  "updated": "2026-12-12 12:58 Asia/Tehran",
+  "executed_by": "AI agent"
 }

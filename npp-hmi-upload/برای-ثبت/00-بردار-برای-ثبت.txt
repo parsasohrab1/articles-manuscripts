@@ -1,13 +1,5 @@
-NPP-HMI — Annals of Nuclear Energy
-رد NET: NETJOURNAL-D-26-02604 (نوآوری)
-حذف اشتباه: NETJOURNAL-D-26-02660 (نامه به‌جای MS)
-پیش‌نویس NED: Unsubmit قبل از ثبت
-پورتال: https://www.editorialmanager.com/anucene/
-
-فایل‌ها:
-title-page.docx
-NPP-HMI-ANUCENE-manuscript.docx
-cover-letter.docx abstract.docx highlights.docx keywords.docx declaration.docx
-figures/ (۷ شکل)
-
-نویسنده: Mohammad Parsa Sohrabi — Petro Pala Toos, Tehran, Iran
+برداشت برای ثبت — NPP-HMI → Progress in Nuclear Energy
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com · Petro Pala Toos, Tehran, Iran
+قبل از ثبت: Unsubmit NED + Withdraw NETJOURNAL-D-26-02660 (تأیید کاربر؛ ایجنت پورتال را لمس نمی‌کند).
+نامه را به‌جای manuscript آپلود نکنید.
+فایل اصلی: NPP-HMI-PNE-manuscript.docx

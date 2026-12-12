@@ -1,6 +1,5 @@
-وضعیت 2026-12-12 12:28 Asia/Tehran
-hai-sentinel-jimh — برای ثبت
-مقصد: BMC Medical Informatics and Decision Making
+برداشت برای ثبت — hai-sentinel → BMC Medical Informatics and Decision Making
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com · Parsa International Group, Istanbul, Turkey
+رد قبلی: JIMH-97690 (JIMH) — به JIMH برنگردید.
+فایل اصلی: HAI-Sentinel-BMCMI-manuscript.docx
 پورتال: https://bmcmedinformdecismak.biomedcentral.com/
-پوشه: hai-sentinel-upload/برای-ثبت
-وابستگی: Parsa International Group, Istanbul, Turkey

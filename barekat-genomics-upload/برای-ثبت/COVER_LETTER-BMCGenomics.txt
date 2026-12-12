@@ -1,8 +1,7 @@
-Dear Editors of BMC Genomics,
+To the Editors, BMC Genomics
+From: Mohammad Parsa Sohrabi, Parsa International Group, Istanbul, Turkey
+Email: oil.ms.sohrabi@gmail.com
 
-Prior reject: CR-METHODS-D-26-00833 (conceptual advance + quantitative benchmarking).
-This pack retargets BMC Genomics using existing validation evidence only. No invented metrics.
+CR-METHODS-D-26-00833 was rejected for conceptual advance / quantitative benchmarking. This submission is a methods/software article for BMC Genomics with simulated concordance metrics from the public product repository and an explicit non-clinical disclaimer.
 
-Mohammad Parsa Sohrabi
-Parsa International Group, Istanbul, Turkey
-oil.ms.sohrabi@gmail.com
+Manuscript: barekat-Genomics-BMCGenomics-manuscript.docx

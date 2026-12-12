@@ -1,15 +1,18 @@
 {
-  "author": "Mohammad Parsa Sohrabi",
+  "id": "amiajnl-2026-021633",
+  "also_covers": [
+    "persian-discharge-jbi"
+  ],
+  "host": "Journal of the American Medical Informatics Association",
+  "portal": "https://mc.manuscriptcentral.com/jamia",
+  "reg": "amiajnl-2026-021633",
+  "ms": "JAMIA-JBI-26-4453-Persian-Clinical-NLP.docx",
+  "status": "under_review_do_not_resubmit",
   "affiliation": "Parsa International Group, Istanbul, Turkey",
+  "author": "Mohammad Parsa Sohrabi",
   "email": "oil.ms.sohrabi@gmail.com",
-  "id": "persian-discharge-jbi",
-  "reject": "JBI-26-4453",
-  "host": "International Journal of Medical Informatics",
-  "alt_hosts": ["Journal of Biomedical Semantics", "Language Resources and Evaluation"],
-  "portal": "https://www.editorialmanager.com/ijmedinf/",
-  "ms": "Persian-Discharge-IJMI-manuscript.docx",
-  "status": "needs_registration",
+  "note_fa": "در حال داوری JAMIA — ارسال مجدد نکنید مگر Sent Back واقعی.",
   "pickup_queue": false,
-  "updated": "2026-12-12 09:15 Asia/Tehran",
-  "note_fa": "رد JBI — خارج از scope. نامه/چکیده الگو؛ خطاب IJMI بازنویسی شود."
+  "updated": "2026-12-12 12:58 Asia/Tehran",
+  "executed_by": "AI agent"
 }

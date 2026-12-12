@@ -1,6 +1,5 @@
-وضعیت 2026-12-12 12:28 Asia/Tehran
-smart-triage-jimh — برای ثبت
-مقصد: JMIR Medical Informatics
+برداشت برای ثبت — smart-triage → JMIR Medical Informatics
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com · Parsa International Group, Istanbul, Turkey
+رد قبلی: JIMH-97653 (JIMH) — به JIMH برنگردید.
+فایل اصلی: SmartTriage-JMIR-MI-manuscript.docx
 پورتال: https://medinform.jmir.org/
-پوشه: smart-triage-upload/برای-ثبت
-وابستگی: Parsa International Group, Istanbul, Turkey

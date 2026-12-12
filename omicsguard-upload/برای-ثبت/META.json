@@ -1,8 +1,8 @@
 {
-  "author": "Mohammad Parsa Sohrabi",
-  "affiliation": "Parsa International Group, Istanbul, Turkey",
-  "email": "oil.ms.sohrabi@gmail.com",
   "id": "omicsguard",
+  "also_covers": [
+    "pr-2026-011017"
+  ],
   "reject": "pr-2026-011017",
   "host": "Briefings in Bioinformatics",
   "alt_host": "BMC Bioinformatics",
@@ -11,7 +11,11 @@
   "ms": "OmicsGuard-BIB-manuscript.docx",
   "article_type": "methods_or_software_not_unsolicited_review",
   "status": "needs_registration",
+  "affiliation": "Parsa International Group, Istanbul, Turkey",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "note_fa": "JPR رد — نامه BIB اصلاح شد؛ مقاله methods/software.",
   "pickup_queue": false,
-  "updated": "2026-12-12 09:15 Asia/Tehran",
-  "note_fa": "JPR رد — به عنوان review نفرستید. مقالهٔ methods/software با بنچمارک‌های results.json. نامه/چکیده را به BIB یا BMC Bioinformatics بازنویسی کنید."
+  "updated": "2026-12-12 12:58 Asia/Tehran",
+  "executed_by": "AI agent"
 }

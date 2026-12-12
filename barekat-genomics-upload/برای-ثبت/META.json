@@ -1,19 +1,18 @@
 {
-  "author": "Mohammad Parsa Sohrabi",
-  "affiliation": "Parsa International Group, Istanbul, Turkey",
-  "email": "oil.ms.sohrabi@gmail.com",
   "id": "barekat-genomics",
+  "also_covers": [
+    "CR-METHODS-D-26-00833"
+  ],
   "reject": "CR-METHODS-D-26-00833",
   "host": "BMC Genomics",
-  "alt_hosts": [
-    "NAR Genomics and Bioinformatics",
-    "GigaScience"
-  ],
   "portal": "https://www.editorialmanager.com/bmcgeno/",
   "ms": "barekat-Genomics-BMCGenomics-manuscript.docx",
-  "status": "needs_registration_after_methods_upgrade",
+  "status": "needs_registration",
+  "affiliation": "Parsa International Group, Istanbul, Turkey",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "note_fa": "نامه BMC Genomics؛ بنچمارک شبیه‌سازی در validation_metrics.json.",
   "pickup_queue": false,
-  "updated": "2026-12-12 09:15 Asia/Tehran",
-  "note_fa": "نامه خطاب به BMC Genomics است؛ منبع CRMETH فقط آرشیو.",
-  "cover": "cover-letter.docx"
+  "updated": "2026-12-12 12:58 Asia/Tehran",
+  "executed_by": "AI agent"
 }

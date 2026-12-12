@@ -1,0 +1,5 @@
+Slice C (2026-12-12 12:58 Asia/Tehran)
+Article: jpse-inventory / JPSE-D-26-00829
+Status: superseded — already registered as EGYR-D-26-05441 (Energy Reports, 2026-12-08).
+Do NOT resubmit to JPSE or open a second Energy Reports submission.
+Executed by AI agent: status note only; no new pack registration.

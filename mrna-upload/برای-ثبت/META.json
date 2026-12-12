@@ -1,15 +1,25 @@
 {
-  "author": "Mohammad Parsa Sohrabi",
-  "affiliation": "Parsa International Group, Istanbul, Turkey",
-  "email": "oil.ms.sohrabi@gmail.com",
   "id": "mrna",
+  "also_covers": [
+    "mrna-delivery-advei",
+    "ADVEI-D-26-13657"
+  ],
   "reject": "ADVEI-D-26-13657",
   "host": "Journal of Controlled Release",
+  "alt_hosts": [
+    "International Journal of Pharmaceutics",
+    "Biomaterials Science"
+  ],
   "portal": "https://www.editorialmanager.com/jconrel/",
-  "ms": null,
-  "status": "blocker_pdf_only_stub",
+  "ms": "mRNA-Polymer-Delivery-JCR-manuscript.docx",
+  "status": "needs_registration",
+  "article_type": "review_literature_only",
+  "affiliation": "Parsa International Group, Istanbul, Turkey",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "note_fa": "Word از PDF بازسازی شد؛ مرور ادبیات بدون آزمایش جدید.",
   "pickup_queue": false,
-  "updated": "2026-12-12 12:34 Asia/Tehran",
-  "blocker": "فقط PDF آرشیو — دست‌نوشته Word بازنویسی‌شده لازم است",
-  "note_fa": "فقط PDF رد/META موجود است؛ دست‌نوشته Word بازنویسی‌شده نیست — قبل از ثبت باید MS کامل از ریپوی محصول ساخته شود."
+  "blocker": null,
+  "updated": "2026-12-12 12:58 Asia/Tehran",
+  "executed_by": "AI agent"
 }

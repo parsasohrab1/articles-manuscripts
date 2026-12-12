@@ -1,0 +1,22 @@
+{
+  "id": "hqca-jmgm",
+  "also_covers": [
+    "hqca-cibm",
+    "CIBM-D-26-07889",
+    "hqca-jmgm"
+  ],
+  "reject": "CIBM-D-26-07889",
+  "host": "Journal of Molecular Graphics and Modelling",
+  "portal": "https://www.editorialmanager.com/JMGM/",
+  "status": "sent_back_pack_ready",
+  "ms": "HQCA-JMGM-manuscript.docx",
+  "affiliation": "Parsa International Group, Istanbul, Turkey",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "trl_claimed": 4,
+  "architecture_disclosure": false,
+  "note_fa": "پک Sent Back آماده؛ تکمیل پورتال با تأیید کاربر.",
+  "pickup_queue": false,
+  "updated": "2026-12-12 12:58 Asia/Tehran",
+  "executed_by": "AI agent"
+}
