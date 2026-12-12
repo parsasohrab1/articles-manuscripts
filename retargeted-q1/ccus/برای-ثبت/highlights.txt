@@ -1,0 +1,6 @@
+Highlights (≤85 characters each):
+• Cleaner-production framing for petrochemical energy/carbon platform
+• Virtual sample generation addresses small operational datasets
+• Design-stage MAPE targets — not plant-measured results
+• MUTEX with applied-energy-petro — submit only one JCP paper
+• Subscription track — decline Gold OA / APC

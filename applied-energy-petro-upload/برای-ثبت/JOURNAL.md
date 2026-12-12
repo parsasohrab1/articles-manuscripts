@@ -19,3 +19,5 @@ Updated: 2026-12-12 15:26 Asia/Tehran
 
 **Title page:** `TITLE-PAGE-author-details.docx` (required packaging). JCP uses single anonymized review — authors may remain on the manuscript.
 Updated: 2026-12-12 17:31 Asia/Tehran
+
+**MUTEX update 2026-12-13:** ccus retargeted to JCP at `retargeted-q1/ccus/برای-ثبت` — register ONLY ONE of applied-energy-petro or ccus.

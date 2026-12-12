@@ -1,0 +1,6 @@
+Highlights (≤85 characters each):
+• Criticality-aware routing design for field telecom
+• Fuzzy-AHP path utility across heterogeneous links
+• Event-driven failover for critical streams specified
+• Honest TRL3 — no field-measured uptime claimed
+• Design targets only until runnable evaluation exists

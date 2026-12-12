@@ -1,0 +1,12 @@
+برداشت برای ثبت — stratguard-reliability → Geoenergy Science and Engineering
+فایل اصلی: StratGuard-Facies-Reliability-Geoenergy-manuscript.docx
+پورتال: https://www.editorialmanager.com/geoen/
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Petro Pala Toos, Tehran, Iran · Parsa International Group, Istanbul, Türkiye
+مسیر APC: اشتراک / بدون Gold OA (SUB-0 — بدون APC)
+TRL4–5 on public SEG 2016 / FORCE 2020 wells; reliability tables/figures measured. Not a field pilot.
+پیش‌نیاز: Check textual overlap with CAGEO-D-26-02428 StratGuard before submit — different framing (reliability vs primary facies paper) but same product family. Choose subscription / no Gold OA.
+شکاف: Per-facies coverage; more basins; field pilot not done.
+ایجنت پورتال ثبت نمی‌کند.
+پوشه معتبر: retargeted-q1/stratguard-reliability/برای-ثبت
+به‌روز: 2026-12-12 23:52 Asia/Tehran

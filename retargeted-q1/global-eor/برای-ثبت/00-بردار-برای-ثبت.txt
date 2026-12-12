@@ -1,0 +1,12 @@
+برداشت برای ثبت — global-eor → Fuel
+فایل اصلی: iEOR-Fuel-Optimization-Design-manuscript.docx
+پورتال: https://www.editorialmanager.com/jfue/
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Petro Pala Toos, Tehran, Iran
+مسیر APC: اشتراک / بدون Gold OA (SUB-0 — بدون APC)
+TRL3–4 design study — simulated/design framing only; 12–15% recovery targets are design targets, not field-measured.
+پیش‌نیاز: No dual with EGYR-D-26-05440 EORScreen. VERIFY Global Energy Show concurrent-journal rules. Do not resubmit Geoenergy or JPEPT for this family. Choose subscription / no Gold OA.
+شکاف: No executed closed-loop simulation or history-matched field case; cannot claim TRL5.
+ایجنت پورتال ثبت نمی‌کند.
+پوشه معتبر: retargeted-q1/global-eor/برای-ثبت
+به‌روز: 2026-12-12 23:52 Asia/Tehran
