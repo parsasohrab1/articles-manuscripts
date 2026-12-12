@@ -1,0 +1,56 @@
+{
+  "updated": "2026-12-12 15:29 Asia/Tehran",
+  "shard": "B",
+  "index_mod": 1,
+  "universe": "internal/remaining-universe-dec12.md",
+  "built": [
+    {
+      "slug": "adwr-streamflow",
+      "host": "Journal of Hydrologic Engineering (ASCE)",
+      "portal": "https://ascelibrary.org/journal/jhyeff",
+      "title": "Where Do Conformal Streamflow Forecast Intervals Fail? Gauge-Level and Flow-State Coverage on 120 USGS Gauges",
+      "pack": "adwr-streamflow-upload/برای-ثبت",
+      "files": 15
+    },
+    {
+      "slug": "cart",
+      "host": "Cytotherapy",
+      "portal": "https://www.editorialmanager.com/jcty/",
+      "title": "An Explainable Platform for Designing and Simulating Personalized CAR-T Cell Therapies",
+      "pack": "cart-upload/برای-ثبت",
+      "files": 11
+    },
+    {
+      "slug": "global-eor",
+      "host": "Journal of Petroleum Exploration and Production Technology",
+      "portal": "https://www.editorialmanager.com/pept/",
+      "title": "AI-Based Optimization of Gas, Chemical, and Steam Injection for Enhanced Oil Recovery: Reservoir Simulation Design Study",
+      "pack": "global-eor-upload/برای-ثبت",
+      "files": 9
+    },
+    {
+      "slug": "intellisys-uav",
+      "host": "Journal of Intelligent & Robotic Systems",
+      "portal": "https://www.editorialmanager.com/jirs/",
+      "title": "Multi-Mode Adaptive Decision System for UAV Missions: Design and Simulation Study",
+      "pack": "intellisys-uav-upload/برای-ثبت",
+      "files": 10
+    },
+    {
+      "slug": "neuropredict",
+      "host": "Journal of Medical Systems",
+      "portal": "https://www.editorialmanager.com/jmeds/",
+      "title": "NeuroPredict-AI: An Explainable Multimodal Clinical Decision Support Framework for Neurodegenerative Disease Risk Assessment",
+      "pack": "neuropredict-upload/برای-ثبت",
+      "files": 10
+    },
+    {
+      "slug": "stratguard-reliability",
+      "host": "Petroleum Geoscience",
+      "portal": "https://www.editorialmanager.com/pg/",
+      "title": "How Reliable Are Conformal Facies Sets? Well-by-Well Coverage and Certified Reservoir-Fraction Bounds on SEG 2016 and FORCE 2020 Well Logs",
+      "pack": "stratguard-reliability-upload/برای-ثبت",
+      "files": 18
+    }
+  ]
+}

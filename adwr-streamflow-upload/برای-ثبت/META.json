@@ -1,0 +1,16 @@
+{
+  "id": "adwr-streamflow",
+  "title": "Where Do Conformal Streamflow Forecast Intervals Fail? Gauge-Level and Flow-State Coverage on 120 USGS Gauges",
+  "host": "Journal of Hydrologic Engineering (ASCE)",
+  "portal": "https://ascelibrary.org/journal/jhyeff",
+  "ms": "ADWR-Streamflow-JHE-manuscript.docx",
+  "status": "pack_ready",
+  "trl_note": "TRL4 — USGS public gauges; conformal coverage measured; not field flood-warning deployment.",
+  "gmail_check": "ADWR-D-26-02170 rejected 2026-12-01; JoH HydroGate HYDROL90703 active — distinct framing.",
+  "pre_steps_user": "Confirm ASCE JHE portal; do not resubmit ADWR; do not dual with JoH HydroGate.",
+  "remaining_gaps": "Portal jrnheeng historically noted under development; ASCE login may be required.",
+  "journal_justification": "Applied hydrologic engineering host after ADWR fundamental-scope reject; distinct from JoH HydroGate gating paper.",
+  "updated": "2026-12-12 15:29 Asia/Tehran",
+  "executed_by": "AI agent",
+  "shard": "B"
+}
