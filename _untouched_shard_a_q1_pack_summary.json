@@ -1,0 +1,119 @@
+{
+  "built": "2026-12-12 23:52 Asia/Tehran",
+  "packs": [
+    {
+      "slug": "bearingrul",
+      "host": "Mechanical Systems and Signal Processing",
+      "short": "MSSP",
+      "portal": "https://www.editorialmanager.com/mssp/",
+      "fallback": "Reliability Engineering & System Safety (https://www.editorialmanager.com/jress/)",
+      "files": 35,
+      "ms": "bearingrul-MSSP-manuscript.docx",
+      "trl": "TRL5 — integrated prototype validated on real NASA IMS bearing run-to-failure features in a relevant operational-replay environment (streaming snapshot scoring with latency/drift/failure-case reporting), with external validation on XJTU-SY and FEMTO/PRONOSTIA feature tables. Not plant fleet deployment.",
+      "moved_superseded": [
+        "bearingrul-PCI-StatML-manuscript.md",
+        "bearingrul-PCI-StatML-manuscript-ANONYMISED.md",
+        "bearingrul-PCI-StatML-manuscript-WITH-AUTHORS.docx",
+        "bearingrul-PCI-StatML-manuscript-ANONYMISED.docx",
+        "bearingrul-PCI-StatML-manuscript-WITH-AUTHORS.md",
+        "bearingrul-PCI-StatML-manuscript.docx",
+        "PREPRINT-AND-PCI-STEPS.md"
+      ]
+    },
+    {
+      "slug": "twindrift",
+      "host": "Reliability Engineering & System Safety",
+      "short": "RESS",
+      "portal": "https://www.editorialmanager.com/jress/",
+      "fallback": "Mechanical Systems and Signal Processing (https://www.editorialmanager.com/mssp/)",
+      "files": 33,
+      "ms": "twindrift-RESS-manuscript.docx",
+      "trl": "TRL5 — integrated prototype validated on real NASA PCoE Li-ion ageing cycles (primary FY08Q4 cells B0005/6/7/18) in a relevant operational-replay environment (cycle-stream twin residual monitoring with latency/drift/failure-case reporting), with external validation on independent NASA PCoE cells from other batches. Not OEM digital-twin plant deployment.",
+      "moved_superseded": [
+        "twindrift-PCI-StatML-manuscript-ANONYMISED.md",
+        "twindrift-PCI-StatML-manuscript-WITH-AUTHORS.docx",
+        "twindrift-PCI-StatML-manuscript.md",
+        "twindrift-PCI-StatML-manuscript-WITH-AUTHORS.md",
+        "twindrift-PCI-StatML-manuscript.docx",
+        "PREPRINT-AND-PCI-STEPS.md",
+        "twindrift-PCI-StatML-manuscript-ANONYMISED.docx"
+      ]
+    },
+    {
+      "slug": "pumpprognosis",
+      "host": "Reliability Engineering & System Safety",
+      "short": "RESS",
+      "portal": "https://www.editorialmanager.com/jress/",
+      "fallback": "Mechanical Systems and Signal Processing (https://www.editorialmanager.com/mssp/)",
+      "files": 35,
+      "ms": "pumpprognosis-RESS-manuscript.docx",
+      "trl": "TRL5 — integrated prototype validated on real water-pump sensor data (machine_status NORMAL/RECOVERING/BROKEN) in a relevant operational-replay environment (event-centered streaming scoring around labeled failures with latency/drift/failure-case reporting), with external validation on the independent UCI hydraulic-systems pump-leakage labels. Not plant SCADA deployment.",
+      "moved_superseded": [
+        "pumpprognosis-PCI-StatML-manuscript.docx",
+        "pumpprognosis-PCI-StatML-manuscript-ANONYMISED.docx",
+        "pumpprognosis-PCI-StatML-manuscript-ANONYMISED.md",
+        "PREPRINT-AND-PCI-STEPS.md",
+        "pumpprognosis-PCI-StatML-manuscript-WITH-AUTHORS.docx",
+        "pumpprognosis-PCI-StatML-manuscript-WITH-AUTHORS.md",
+        "pumpprognosis-PCI-StatML-manuscript.md"
+      ]
+    },
+    {
+      "slug": "pumpsave",
+      "host": "Applied Energy",
+      "short": "APEN",
+      "portal": "https://www.editorialmanager.com/apen/",
+      "fallback": "Energy (https://www.editorialmanager.com/egy/)",
+      "files": 33,
+      "ms": "pumpsave-APEN-manuscript.docx",
+      "trl": "TRL5 — integrated prototype validated on real UCI hydraulic-systems efficiency signals (SE/CE/CP) in a relevant operational-replay environment (cycle-stream efficiency lower-bound alerts with latency/drift/failure-case reporting), with external validation on OPSD household heat-pump load and CIRA centrifugal-pump operating days (Zenodo 10.5281/zenodo.15301820). Not plant energy-management deployment.",
+      "moved_superseded": [
+        "pumpsave-PCI-StatML-manuscript.docx",
+        "pumpsave-PCI-StatML-manuscript-WITH-AUTHORS.md",
+        "pumpsave-PCI-StatML-manuscript-ANONYMISED.docx",
+        "pumpsave-PCI-StatML-manuscript.md",
+        "pumpsave-PCI-StatML-manuscript-WITH-AUTHORS.docx",
+        "pumpsave-PCI-StatML-manuscript-ANONYMISED.md",
+        "PREPRINT-AND-PCI-STEPS.md"
+      ]
+    },
+    {
+      "slug": "piperisk",
+      "host": "Process Safety and Environmental Protection",
+      "short": "PSEP",
+      "portal": "https://www.editorialmanager.com/psep/",
+      "fallback": "Reliability Engineering & System Safety (https://www.editorialmanager.com/jress/)",
+      "files": 35,
+      "ms": "piperisk-PSEP-manuscript.docx",
+      "trl": "TRL5 — integrated prototype validated on real PHMSA pipeline incident records (n=7588) in a relevant operational-replay environment (year-ordered streaming risk scoring with latency/drift/failure-case reporting), with leave-one-system-type-out and external validation transferring a Gas Transmission–trained model to Hazardous Liquids and Gas Distribution incidents. Predictors deliberately exclude cost/release/casualty fields that define SIGNIFICANT. Not operator integrity-management deployment.",
+      "moved_superseded": [
+        "piperisk-PCI-StatML-manuscript-WITH-AUTHORS.md",
+        "piperisk-PCI-StatML-manuscript.md",
+        "piperisk-PCI-StatML-manuscript-ANONYMISED.docx",
+        "piperisk-PCI-StatML-manuscript-WITH-AUTHORS.docx",
+        "piperisk-PCI-StatML-manuscript.docx",
+        "PREPRINT-AND-PCI-STEPS.md",
+        "piperisk-PCI-StatML-manuscript-ANONYMISED.md"
+      ]
+    },
+    {
+      "slug": "loadforecast",
+      "host": "Energy",
+      "short": "EGY",
+      "portal": "https://www.editorialmanager.com/egy/",
+      "fallback": "Applied Energy (https://www.editorialmanager.com/apen/) — only if Energy declines and APEN not conflicting",
+      "files": 35,
+      "ms": "loadforecast-EGY-manuscript.docx",
+      "trl": "TRL5 — integrated prototype validated on real Open Power System Data ENTSO-E transparency load series for Germany in a relevant operational-replay environment (hourly streaming forecast with conformal intervals, latency/drift/failure-case reporting), with external zero-shot validation on Austria and Netherlands load series. Not TSO dispatch deployment. Distinct from GridGuard/LoadRecal packs (different claim + series framing).",
+      "moved_superseded": [
+        "loadforecast-PCI-StatML-manuscript.md",
+        "loadforecast-PCI-StatML-manuscript-ANONYMISED.md",
+        "loadforecast-PCI-StatML-manuscript-WITH-AUTHORS.docx",
+        "loadforecast-PCI-StatML-manuscript-WITH-AUTHORS.md",
+        "loadforecast-PCI-StatML-manuscript-ANONYMISED.docx",
+        "PREPRINT-AND-PCI-STEPS.md",
+        "loadforecast-PCI-StatML-manuscript.docx"
+      ]
+    }
+  ]
+}

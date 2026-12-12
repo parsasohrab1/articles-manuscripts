@@ -1,10 +1,13 @@
 {
   "id": "pumpsave",
-  "host": "Peer Community in Statistics and Machine Learning (PCI StatML)",
-  "portal": "https://statml.peercommunityin.org/",
-  "fallback_host": "Heliyon (Cell Press / Elsevier)",
-  "fallback_portal": "https://www.editorialmanager.com/heliyon/",
-  "ms": "pumpsave-PCI-StatML-manuscript.docx",
+  "host": "Applied Energy",
+  "short": "APEN",
+  "portal": "https://www.editorialmanager.com/apen/",
+  "scimago": "Q1 Energy / Renewable (Scimago SJR ~2.86)",
+  "apc_status": "SUB-0",
+  "no_oa_step": "At acceptance / rights form: choose the **subscription** publication route. Do **not** select Gold Open Access / Open Choice / Paid OA. Elsevier hybrid journals: subscription publish at **no APC** (elsevier.com/about/policies-and-standards/pricing). Iran is not on Research4Life A/B — irrelevant for SUB-0 if OA is not chosen.",
+  "fallback": "Energy (https://www.editorialmanager.com/egy/)",
+  "ms": "pumpsave-APEN-manuscript.docx",
   "status": "pack_ready",
   "author": "Mohammad Parsa Sohrabi",
   "email": "oil.ms.sohrabi@gmail.com",
@@ -14,13 +17,15 @@
     "Parsa International Group, Istanbul, Turkey"
   ],
   "trl_note": "TRL5 — integrated prototype validated on real UCI hydraulic-systems efficiency signals (SE/CE/CP) in a relevant operational-replay environment (cycle-stream efficiency lower-bound alerts with latency/drift/failure-case reporting), with external validation on OPSD household heat-pump load and CIRA centrifugal-pump operating days (Zenodo 10.5281/zenodo.15301820). Not plant energy-management deployment.",
-  "pci_justify": "PCI StatML covers conformal regression / decision-threshold evaluation; energy application is secondary to the statistical protocol.",
-  "heliyon_justify": "Heliyon Energy/Engineering fallback if PCI prefers pure-methods framing.",
-  "apc_pci": "PCI evaluation: free. Peer Community Journal: diamond OA, no APC.",
-  "apc_heliyon": "USD 2,270 (excl. taxes) — published Heliyon OA page (verify at submit).",
-  "product_code_path": "untouched-products/pumpsave/",
-  "product_repo_push": "403 — code kept in articles-manuscripts",
-  "built_for": "untouched-shard-A-dec13",
-  "updated": "2026-12-12 23:38 Asia/Tehran",
+  "justify": "Applied Energy Q1 fits pump efficiency decision support with conformal lower bounds on UCI hydraulic SE/CE/CP plus OPSD/centrifugal external checks. Chosen over Energy to keep loadforecast on Energy without same-journal clash.",
+  "siblings": "gas-offtake was rejected at Applied Energy (different paper) — this is a new title/claim; do not resubmit gas-offtake. applied-energy-petro is at JCP.",
+  "sanctions_note": "Elsevier geographic sanctions include Iran. Publishing services are allowed if the author is not an SDN and publishes in a personal capacity (not on behalf of the Iranian government or a sanctioned entity). Employment at a government-controlled academic/research institution does not by itself disqualify. Source: elsevier.com/about/policies-and-standards/trade-sanctions. Self-check OFAC SDN list.",
+  "superseded": [
+    "PCI StatML",
+    "PCJ",
+    "Heliyon"
+  ],
+  "built_for": "untouched-shard-A-q1-sub0-dec13",
+  "updated": "2026-12-12 23:52 Asia/Tehran",
   "executed_by": "AI agent"
 }

@@ -1,10 +1,13 @@
 {
   "id": "twindrift",
-  "host": "Peer Community in Statistics and Machine Learning (PCI StatML)",
-  "portal": "https://statml.peercommunityin.org/",
-  "fallback_host": "Heliyon (Cell Press / Elsevier)",
-  "fallback_portal": "https://www.editorialmanager.com/heliyon/",
-  "ms": "twindrift-PCI-StatML-manuscript.docx",
+  "host": "Reliability Engineering & System Safety",
+  "short": "RESS",
+  "portal": "https://www.editorialmanager.com/jress/",
+  "scimago": "Q1 Safety, Risk, Reliability and Quality (Scimago SJR ~2.84)",
+  "apc_status": "SUB-0",
+  "no_oa_step": "At acceptance / rights form: choose the **subscription** publication route. Do **not** select Gold Open Access / Open Choice / Paid OA. Elsevier hybrid journals: subscription publish at **no APC** (elsevier.com/about/policies-and-standards/pricing). Iran is not on Research4Life A/B — irrelevant for SUB-0 if OA is not chosen.",
+  "fallback": "Mechanical Systems and Signal Processing (https://www.editorialmanager.com/mssp/)",
+  "ms": "twindrift-RESS-manuscript.docx",
   "status": "pack_ready",
   "author": "Mohammad Parsa Sohrabi",
   "email": "oil.ms.sohrabi@gmail.com",
@@ -14,13 +17,15 @@
     "Parsa International Group, Istanbul, Turkey"
   ],
   "trl_note": "TRL5 — integrated prototype validated on real NASA PCoE Li-ion ageing cycles (primary FY08Q4 cells B0005/6/7/18) in a relevant operational-replay environment (cycle-stream twin residual monitoring with latency/drift/failure-case reporting), with external validation on independent NASA PCoE cells from other batches. Not OEM digital-twin plant deployment.",
-  "pci_justify": "PCI StatML matches residual/conformal monitoring and leave-one-unit-out ML evaluation on public ageing trajectories.",
-  "heliyon_justify": "Heliyon is the multidisciplinary OA fallback if PCI StatML declines scope/capacity.",
-  "apc_pci": "PCI evaluation: free. Peer Community Journal: diamond OA, no APC.",
-  "apc_heliyon": "USD 2,270 (excl. taxes) — published Heliyon OA page (verify at submit).",
-  "product_code_path": "untouched-products/twindrift/",
-  "product_repo_push": "403 — code kept in articles-manuscripts",
-  "built_for": "untouched-shard-A-dec13",
-  "updated": "2026-12-12 23:38 Asia/Tehran",
+  "justify": "RESS Q1 reliability venue for digital-twin drift / residual monitoring on NASA battery ageing with leave-one-cell-out and cross-batch external validation.",
+  "siblings": "ApexAsset also targets RESS (bearing RUL) — different asset class and claim; stagger submissions; do not reuse identical text.",
+  "sanctions_note": "Elsevier geographic sanctions include Iran. Publishing services are allowed if the author is not an SDN and publishes in a personal capacity (not on behalf of the Iranian government or a sanctioned entity). Employment at a government-controlled academic/research institution does not by itself disqualify. Source: elsevier.com/about/policies-and-standards/trade-sanctions. Self-check OFAC SDN list.",
+  "superseded": [
+    "PCI StatML",
+    "PCJ",
+    "Heliyon"
+  ],
+  "built_for": "untouched-shard-A-q1-sub0-dec13",
+  "updated": "2026-12-12 23:52 Asia/Tehran",
   "executed_by": "AI agent"
 }

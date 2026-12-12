@@ -1,7 +1,8 @@
 # Pipeline Incident Significance Screening on PHMSA Records without Outcome Leakage: Temporal, Leave-One-System-Out and Cross-System External Validation
 
-- Author: Mohammad Parsa Sohrabi
-- Email: oil.ms.sohrabi@gmail.com
+- Mohammad Parsa Sohrabi
+- oil.ms.sohrabi@gmail.com
 - ORCID: [ORCID placeholder — add before submit]
-- Affiliation: Petro Pala Toos, Tehran, Iran
-- Affiliation: Parsa International Group, Istanbul, Turkey
+- Petro Pala Toos, Tehran, Iran
+- Parsa International Group, Istanbul, Turkey
+- Journal: Process Safety and Environmental Protection

@@ -1,10 +1,13 @@
 {
   "id": "bearingrul",
-  "host": "Peer Community in Statistics and Machine Learning (PCI StatML)",
-  "portal": "https://statml.peercommunityin.org/",
-  "fallback_host": "Heliyon (Cell Press / Elsevier)",
-  "fallback_portal": "https://www.editorialmanager.com/heliyon/",
-  "ms": "bearingrul-PCI-StatML-manuscript.docx",
+  "host": "Mechanical Systems and Signal Processing",
+  "short": "MSSP",
+  "portal": "https://www.editorialmanager.com/mssp/",
+  "scimago": "Q1 Signal Processing / Mechanical / Control (Scimago SJR ~2.34)",
+  "apc_status": "SUB-0",
+  "no_oa_step": "At acceptance / rights form: choose the **subscription** publication route. Do **not** select Gold Open Access / Open Choice / Paid OA. Elsevier hybrid journals: subscription publish at **no APC** (elsevier.com/about/policies-and-standards/pricing). Iran is not on Research4Life A/B — irrelevant for SUB-0 if OA is not chosen.",
+  "fallback": "Reliability Engineering & System Safety (https://www.editorialmanager.com/jress/)",
+  "ms": "bearingrul-MSSP-manuscript.docx",
   "status": "pack_ready",
   "author": "Mohammad Parsa Sohrabi",
   "email": "oil.ms.sohrabi@gmail.com",
@@ -14,13 +17,15 @@
     "Parsa International Group, Istanbul, Turkey"
   ],
   "trl_note": "TRL5 — integrated prototype validated on real NASA IMS bearing run-to-failure features in a relevant operational-replay environment (streaming snapshot scoring with latency/drift/failure-case reporting), with external validation on XJTU-SY and FEMTO/PRONOSTIA feature tables. Not plant fleet deployment.",
-  "pci_justify": "PCI StatML fits conformal prediction / ML evaluation methodology on public run-to-failure features; not a plant-deployment case study.",
-  "heliyon_justify": "Heliyon Engineering section accepts reproducible applied-ML studies if PCI recommender capacity or scope fit is insufficient.",
-  "apc_pci": "PCI evaluation: free. Peer Community Journal: diamond OA, no APC.",
-  "apc_heliyon": "USD 2,270 (excl. taxes) — published Heliyon OA page (verify at submit).",
-  "product_code_path": "untouched-products/bearingrul/",
-  "product_repo_push": "403 — code kept in articles-manuscripts",
-  "built_for": "untouched-shard-A-dec13",
-  "updated": "2026-12-12 23:38 Asia/Tehran",
+  "justify": "MSSP is Scimago Q1 for vibration/signal PHM; conformal lower-bound RUL alerts on IMS/XJTU/FEMTO features fit signal-processing prognostics. Sibling ApexAsset is at RESS — different journal and conformal-alert framing.",
+  "siblings": "Do not dual-submit with ApexAsset (RESS, NASA IMS lower-bound RUL).",
+  "sanctions_note": "Elsevier geographic sanctions include Iran. Publishing services are allowed if the author is not an SDN and publishes in a personal capacity (not on behalf of the Iranian government or a sanctioned entity). Employment at a government-controlled academic/research institution does not by itself disqualify. Source: elsevier.com/about/policies-and-standards/trade-sanctions. Self-check OFAC SDN list.",
+  "superseded": [
+    "PCI StatML",
+    "PCJ",
+    "Heliyon"
+  ],
+  "built_for": "untouched-shard-A-q1-sub0-dec13",
+  "updated": "2026-12-12 23:52 Asia/Tehran",
   "executed_by": "AI agent"
 }

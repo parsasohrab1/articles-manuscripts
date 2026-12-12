@@ -1,14 +1,13 @@
 برداشت برای ثبت — twindrift
-مقصد اول: Peer Community in Statistics and Machine Learning (PCI StatML)
-پورتال PCI: https://statml.peercommunityin.org/
-پیش‌چاپ: arXiv/Zenodo/HAL سپس درخواست recommendation
-ژورنال پس از توصیه: Peer Community Journal (بدون APC)
-Fallback: Heliyon (Cell Press / Elsevier) — https://www.editorialmanager.com/heliyon/
-APC هلیون (منتشرشده): USD 2,270 (excl. taxes) — published Heliyon OA page (verify at submit). — معافیت خودکار Research4Life برای ایران تأیید نشد؛ درخواست موردی از وب‌فرم Elsevier
+مقصد: Reliability Engineering & System Safety (RESS) — Scimago Q1 · اشتراک بدون APC
+پورتال: https://www.editorialmanager.com/jress/
+مسیر هزینه صفر: Subscription / عدم انتخاب Gold OA
+Fallback: Mechanical Systems and Signal Processing (https://www.editorialmanager.com/mssp/)
+PCI/Heliyon: منسوخ — پوشه SUPERSEDED-PCI-HELIYON-DO-NOT-UPLOAD
 نویسنده: Mohammad Parsa Sohrabi <oil.ms.sohrabi@gmail.com>
 وابستگی: Petro Pala Toos, Tehran, Iran; Parsa International Group, Istanbul, Turkey
 TRL5 — integrated prototype validated on real NASA PCoE Li-ion ageing cycles (primary FY08Q4 cells B0005/6/7/18) in a relevant operational-replay environment (cycle-stream twin residual monitoring with latency/drift/failure-case reporting), with external validation on independent NASA PCoE cells from other batches. Not OEM digital-twin plant deployment.
+Sibling: ApexAsset also targets RESS (bearing RUL) — different asset class and claim; stagger submissions; do not reuse identical text.
 ایجنت پورتال ثبت نمی‌کند.
-کد محصول: untouched-products/twindrift/ (پوش به articles-twindrift = 403)
 sync: artifacts/untouched-packs-dec13/twindrift/
-به‌روز: 2026-12-12 23:38 Asia/Tehran
+به‌روز: 2026-12-12 23:52 Asia/Tehran

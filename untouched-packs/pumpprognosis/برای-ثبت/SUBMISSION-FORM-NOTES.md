@@ -1,17 +1,12 @@
-# Submission form notes — pumpprognosis
+# Submission form notes — pumpprognosis → RESS
 
-## PCI StatML form fields (typical)
-- Preprint URL (arXiv/Zenodo/HAL)
-- Title: Event-Centered Pump Fault Prognosis on Real Sensor Streams with External Validation on UCI Hydraulic Pump Leakage Labels
-- Authors / affiliations / email: Mohammad Parsa Sohrabi, oil.ms.sohrabi@gmail.com; Petro Pala Toos, Tehran, Iran; Parsa International Group, Istanbul, Turkey
-- ORCID: [ORCID placeholder — add before submit]
-- Suggest recommenders optional (leave blank if unsure)
-- Data/code availability: point to untouched-products/pumpprognosis/ and results.json
-- Competing interests: as in declaration.docx
-
-## Heliyon fallback (Editorial Manager)
-- Article type: Research article (confirm section: Engineering / Energy as offered)
-- Single-anonymized default; double-anonymized optional — if double, upload TITLE-PAGE separately and ANONYMISED manuscript
-- Enter both affiliations; corresponding author email oil.ms.sohrabi@gmail.com
-- Funding: None
-- APC acknowledgement: yes, with waiver webform path recorded in JOURNAL.md (do not claim waiver granted)
+1. Open https://www.editorialmanager.com/jress/
+2. Article type: Original research paper
+3. Upload `pumpprognosis-RESS-manuscript.docx` (with authors; journal is single anonymized by default)
+4. Upload `TITLE-PAGE-author-details.docx` if EM asks for a separate title page
+5. Upload `cover-letter.docx`, `highlights.docx`, `abstract.docx` / paste abstract, keywords
+6. Upload figures + `graphical-abstract.png` if prompted
+7. Declarations: use `declaration.docx`
+8. **Publishing option:** Subscription / **no Gold OA** → expect **no APC**
+9. Suggest no dual submission with siblings listed in JOURNAL.md
+10. Confirm personal-capacity / non-SDN if EM asks sanctions questions

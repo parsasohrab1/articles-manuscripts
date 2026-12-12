@@ -1,10 +1,13 @@
 {
   "id": "loadforecast",
-  "host": "Peer Community in Statistics and Machine Learning (PCI StatML)",
-  "portal": "https://statml.peercommunityin.org/",
-  "fallback_host": "Heliyon (Cell Press / Elsevier)",
-  "fallback_portal": "https://www.editorialmanager.com/heliyon/",
-  "ms": "loadforecast-PCI-StatML-manuscript.docx",
+  "host": "Energy",
+  "short": "EGY",
+  "portal": "https://www.editorialmanager.com/egy/",
+  "scimago": "Q1 Energy Engineering (Scimago)",
+  "apc_status": "SUB-0",
+  "no_oa_step": "At acceptance / rights form: choose the **subscription** publication route. Do **not** select Gold Open Access / Open Choice / Paid OA. Elsevier hybrid journals: subscription publish at **no APC** (elsevier.com/about/policies-and-standards/pricing). Iran is not on Research4Life A/B — irrelevant for SUB-0 if OA is not chosen.",
+  "fallback": "Applied Energy (https://www.editorialmanager.com/apen/) — only if Energy declines and APEN not conflicting",
+  "ms": "loadforecast-EGY-manuscript.docx",
   "status": "pack_ready",
   "author": "Mohammad Parsa Sohrabi",
   "email": "oil.ms.sohrabi@gmail.com",
@@ -14,13 +17,15 @@
     "Parsa International Group, Istanbul, Turkey"
   ],
   "trl_note": "TRL5 — integrated prototype validated on real Open Power System Data ENTSO-E transparency load series for Germany in a relevant operational-replay environment (hourly streaming forecast with conformal intervals, latency/drift/failure-case reporting), with external zero-shot validation on Austria and Netherlands load series. Not TSO dispatch deployment. Distinct from GridGuard/LoadRecal packs (different claim + series framing).",
-  "pci_justify": "PCI StatML matches conformal forecast evaluation and cross-country external domain-shift tests on public ENTSO-E series.",
-  "heliyon_justify": "Heliyon Energy fallback if PCI capacity/scope is insufficient.",
-  "apc_pci": "PCI evaluation: free. Peer Community Journal: diamond OA, no APC.",
-  "apc_heliyon": "USD 2,270 (excl. taxes) — published Heliyon OA page (verify at submit).",
-  "product_code_path": "untouched-products/loadforecast/",
-  "product_repo_push": "403 — code kept in articles-manuscripts",
-  "built_for": "untouched-shard-A-dec13",
-  "updated": "2026-12-12 23:38 Asia/Tehran",
+  "justify": "Energy Q1 fits OPSD/ENTSO-E short-term load forecasting with conformal intervals. **Not** Energy & Buildings: LoadRecal is active at ENB (ENB-D-26-10856) — avoid dual.",
+  "siblings": "LoadRecal registered at Energy & Buildings — do not submit this pack to ENB. GridGuard registered elsewhere. Distinct OPSD series + conformal claim.",
+  "sanctions_note": "Elsevier geographic sanctions include Iran. Publishing services are allowed if the author is not an SDN and publishes in a personal capacity (not on behalf of the Iranian government or a sanctioned entity). Employment at a government-controlled academic/research institution does not by itself disqualify. Source: elsevier.com/about/policies-and-standards/trade-sanctions. Self-check OFAC SDN list.",
+  "superseded": [
+    "PCI StatML",
+    "PCJ",
+    "Heliyon"
+  ],
+  "built_for": "untouched-shard-A-q1-sub0-dec13",
+  "updated": "2026-12-12 23:52 Asia/Tehran",
   "executed_by": "AI agent"
 }
