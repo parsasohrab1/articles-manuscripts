@@ -248,3 +248,30 @@ portal-actions/00-اقدامات-پورتال-بدون-پک-علمی.txt
 - persian-discharge-upload / barekat-genomics-upload / gridguard-upload / damops-upload → cover+META refresh (ready_to_register)
 - controltune-upload / npp-hmi-upload → pack ready; portal untouched
 - gas-apen-upload / hydrogate / hydroguard Measurement → registered_do_not_resubmit
+
+════════════════════════════════════
+و) Slice B corrections — merged via main (PR #5)
+شاخه: cursor/corrections-b-a9f0 → main
+════════════════════════════════════
+- See PR #5 for GridGuard/telecare/ilift and related B packs; overlapping JIMH/LeakGraph kept from fuller Slice C manuscripts after merge.
+
+════════════════════════════════════
+ط) Slice D corrections — merged via main (PR #6)
+════════════════════════════════════
+- Overlaps with C resolved: LeakGraph HYDRO MS from D; HQCA/IPIND/NPP primary packs from C (PNE for NPP); WRENG-8084 untouched.
+
+════════════════════════════════════
+ح) Slice C corrections — 2026-12-12 12:58 Asia/Tehran
+شاخه: cursor/corrections-c-8ab7
+ایجنت پورتال ثبت نمی‌کند.
+════════════════════════════════════
+- hqca-jmgm → hqca-jmgm-upload/برای-ثبت (JMGM Sent Back pack)
+- npp-hmi / npp-anucene-prior → npp-hmi-upload/برای-ثبت (Progress in Nuclear Energy)
+- ipind / JMADE-Incomplete → ipind-upload/برای-ثبت (IJP Subscription)
+- jimh-batch → claimsguard/hai-sentinel/smart-triage/pgx-jimh-upload
+- ESWA LeakGraph → leakgraph-upload/برای-ثبت
+- CRMETH barekat → barekat-genomics-upload/برای-ثبت
+- omicsguard / pr-2026 → omicsguard-upload/برای-ثبت
+- mrna ADVEI → mrna-upload/برای-ثبت (JCR review Word rebuilt)
+- amiajnl-2026-021633 → persian-discharge-upload (under review — do not resubmit)
+- controltune / jpse-inventory / EGY-D-26-28952 → status notes only (portal blocked or already registered)

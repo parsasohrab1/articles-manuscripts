@@ -1,15 +1,24 @@
 {
-  "id": "JMGM-HQCA",
-  "slice": "D",
+  "id": "hqca-jmgm",
+  "also_covers": [
+    "hqca-cibm",
+    "CIBM-D-26-07889",
+    "JMGM-HQCA"
+  ],
+  "slice": [
+    "C",
+    "D"
+  ],
+  "reject": "CIBM-D-26-07889",
   "host": "Journal of Molecular Graphics and Modelling",
   "portal": "https://www.editorialmanager.com/JMGM/",
-  "status": "sent_back_pack_ready_await_user_approve",
-  "author": "Mohammad Parsa Sohrabi",
-  "affiliation": "Parsa International Group, Istanbul, Turkey",
-  "email": "oil.ms.sohrabi@gmail.com",
+  "status": "sent_back_pack_ready",
   "ms": "HQCA-JMGM-manuscript.docx",
-  "updated": "2026-12-12 Asia/Tehran",
-  "executed_by": "AI agent",
+  "affiliation": "Parsa International Group, Istanbul, Turkey",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "trl_claimed": 4,
+  "architecture_disclosure": false,
   "figures": [
     "fig1.png",
     "fig2.png",
@@ -18,5 +27,9 @@
     "fig5.png",
     "fig6.png",
     "fig7.png"
-  ]
+  ],
+  "note_fa": "پک Sent Back آماده؛ تکمیل پورتال با تأیید کاربر. MS از slice C (EGFR conformal کامل‌تر).",
+  "pickup_queue": false,
+  "updated": "2026-12-12 13:10 Asia/Tehran",
+  "executed_by": "AI agent"
 }

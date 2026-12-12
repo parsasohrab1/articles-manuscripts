@@ -1,7 +1,3 @@
-وضعیت 2026-12-12 12:57 Asia/Tehran
-Persian discharge NLP — برای ثبت
-رد: JBI-26-4453 (خارج از scope)
-مقصد: International Journal of Medical Informatics
-پوشه: persian-discharge-upload/برای-ثبت
-manuscript: Persian-Discharge-IJMI-manuscript.docx
-اجرا: AI agent
+وضعیت: amiajnl-2026-021633 تحت بررسی JAMIA است — ارسال مجدد نکنید.
+در صورت Sent Back واقعی، همین پوشه را برای اصلاحات نویسنده استفاده کنید.
+مسیر جایگزین (فقط اگر JAMIA رد شود): International Journal of Medical Informatics — Persian-Discharge-IJMI-manuscript.docx

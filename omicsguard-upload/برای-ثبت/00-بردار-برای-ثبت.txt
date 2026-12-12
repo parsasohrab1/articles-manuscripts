@@ -1,9 +1,4 @@
-وضعیت 2026-12-12 09:15 Asia/Tehran
-OmicsGuard — برای ثبت (methods/software، نه review)
-رد: pr-2026-011017 در Journal of Proteome Research
-مقصد پیشنهادی: Briefings in Bioinformatics — https://mc.manuscriptcentral.com/bib
-جایگزین: BMC Bioinformatics — https://www.editorialmanager.com/bmcbi/
-پوشه: omicsguard-upload/برای-ثبت
-یادداشت: cover-letter و abstract هنوز الگو هستند — قبل از ثبت به میزبان جدید بازنویسی شود.
-نویسنده: Mohammad Parsa Sohrabi · Parsa International Group, Istanbul, Turkey · oil.ms.sohrabi@gmail.com
-ایجنت پورتال ثبت نمی‌کند.
+برداشت برای ثبت — OmicsGuard → Briefings in Bioinformatics
+رد قبلی: pr-2026-011017 (JPR scope/review)
+نوع مقاله: methods/software — نه review ناخواسته
+فایل اصلی: OmicsGuard-BIB-manuscript.docx

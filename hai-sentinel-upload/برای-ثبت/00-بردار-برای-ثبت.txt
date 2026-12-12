@@ -1,6 +1,5 @@
-hai-sentinel — برای ثبت
-مقصد: BMC Medical Informatics and Decision Making
-پوشه: hai-sentinel-upload/برای-ثبت
-manuscript: HAI-Sentinel-REALDATA-manuscript.docx
-وضعیت: ready_to_register (TRL4 synthetic)
-اجرا: AI agent
+برداشت برای ثبت — hai-sentinel → BMC Medical Informatics and Decision Making
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com · Parsa International Group, Istanbul, Turkey
+رد قبلی: JIMH-97690 (JIMH) — به JIMH برنگردید.
+فایل اصلی: HAI-Sentinel-BMCMI-manuscript.docx
+پورتال: https://bmcmedinformdecismak.biomedcentral.com/

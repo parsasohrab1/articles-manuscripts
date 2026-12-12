@@ -14,7 +14,8 @@
   "pack_ready": true,
   "slice_a": "portal_state_untouched_per_brief",
   "slice_b_note": "Scientific pack verified; portal state JGGC-D-26-01308 NOT touched (brief forbid)",
+  "slice_c": "portal_withdraw_blocked_by_brief; pack_untouched",
   "executed_by": "AI agent",
-  "updated": "2026-12-12 Asia/Tehran",
-  "note_fa": "پک JPC آماده است؛ Withdraw JGGC-D-26-01308 فقط با تأیید کاربر — ایجنت پورتال را لمس نکرد."
+  "updated": "2026-12-12 13:05 Asia/Tehran",
+  "note_fa": "پک JPC آماده است؛ Withdraw JGGC-D-26-01308 فقط با تأیید کاربر — ایجنت پورتال را لمس نکرد. JPC draft در slice C دست نخورده."
 }

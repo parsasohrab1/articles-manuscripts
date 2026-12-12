@@ -1,21 +1,26 @@
 {
   "id": "ipind",
-  "slice": "D",
+  "also_covers": [
+    "JMADE-Incomplete-IPIND",
+    "JMADE-D-26-08860"
+  ],
+  "slice": [
+    "C",
+    "D"
+  ],
+  "reject": "JMADE-D-26-08860",
   "manuscript_id": "ADVEI-D-26-14005",
-  "portal_id_reject": "JMADE-D-26-08860",
-  "action": "new_submission_ijpharm_subscription",
   "host": "International Journal of Pharmaceutics",
+  "publishing": "Subscription",
   "portal": "https://www.editorialmanager.com/ijpharm/",
-  "author": "Mohammad Parsa Sohrabi",
-  "affiliation": "Parsa International Group, Istanbul, Turkey",
-  "email": "oil.ms.sohrabi@gmail.com",
   "ms": "IPIND-IJPHARM-manuscript.docx",
-  "status": "ready_to_register",
+  "status": "pack_ready_awaiting_jmade_incomplete_delete",
+  "affiliation": "Parsa International Group, Istanbul, Turkey",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
   "withdraw_before_submit": [
     "Delete JMADE Incomplete; do not pay APC"
   ],
-  "updated": "2026-12-12 Asia/Tehran",
-  "executed_by": "AI agent",
   "figures": [
     "fig1.png",
     "fig2.png",
@@ -24,5 +29,9 @@
     "fig5.png",
     "fig6.png",
     "fig7.png"
-  ]
+  ],
+  "note_fa": "Incomplete JMADE را کاربر پاک کند؛ سپس IJP Subscription. MS applicability-domain از slice C.",
+  "pickup_queue": false,
+  "updated": "2026-12-12 13:10 Asia/Tehran",
+  "executed_by": "AI agent"
 }

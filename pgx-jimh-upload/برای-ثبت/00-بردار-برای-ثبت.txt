@@ -1,6 +1,5 @@
-pgx-jimh — برای ثبت
-مقصد: Journal of Medical Systems
-پوشه: pgx-jimh-upload/برای-ثبت
-manuscript: PGx-Panel-REALDATA-manuscript.docx
-وضعیت: ready_to_register
-اجرا: AI agent
+برداشت برای ثبت — pgx-jimh → Journal of Medical Systems
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com · Parsa International Group, Istanbul, Turkey
+رد قبلی: JIMH-97692 (JIMH) — به JIMH برنگردید.
+فایل اصلی: PGx-Panel-Equity-JMS-manuscript.docx
+پورتال: https://www.editorialmanager.com/jmeds/

@@ -1,10 +1,6 @@
-وضعیت 2026-12-12 13:00 Asia/Tehran
-NPP-HMI — Slice D — پک Annals آماده؛ پورتال مسدود تا cleanup
-NETJOURNAL-D-26-02604 رد novelty → Annals of Nuclear Energy
-Withdraw لازم: NETJOURNAL-D-26-02660 (عنوان Cover letter)
-Unsubmit لازم: NED Waiting Approval
-مقصد: Annals of Nuclear Energy
-پوشه: npp-hmi-upload/برای-ثبت
-manuscript: NPP-HMI-ANUCENE-manuscript.docx + title-page.docx
-نویسنده: Mohammad Parsa Sohrabi | Petro Pala Toos, Tehran, Iran | oil.ms.sohrabi@gmail.com
-اجرا: AI agent (بدون mutate پورتال)
+برداشت برای ثبت — NPP-HMI → Progress in Nuclear Energy
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com · Petro Pala Toos, Tehran, Iran
+قبل از ثبت: Unsubmit NED + Withdraw NETJOURNAL-D-26-02660 (تأیید کاربر؛ ایجنت پورتال را لمس نمی‌کند).
+نامه را به‌جای manuscript آپلود نکنید.
+فایل اصلی: NPP-HMI-PNE-manuscript.docx
+یادداشت slice A/C: پورتال دست نخورده؛ ANUCENE قبلی رد شده — مقصد PNE.

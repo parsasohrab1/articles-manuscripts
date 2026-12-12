@@ -10,9 +10,10 @@
   "portal_id": "JGSE-D-26-02603",
   "status": "registered_do_not_resubmit",
   "pickup_queue": false,
-  "note_fa": "APEN رد شده؛ JGSE-D-26-02603 با ادیتور است. Decline انتقال APEN. ثبت مجدد نکنید.",
+  "note_fa": "APEN رد شده؛ JGSE-D-26-02603 با ادیتور است. Decline انتقال APEN. ثبت مجدد نکنید. EGY-D-26-28952 هم با این مسیر جایگزین شده.",
   "portal": "https://www.editorialmanager.com/jngse/",
-  "updated": "2026-12-12 12:57 Asia/Tehran",
+  "updated": "2026-12-12 13:00 Asia/Tehran",
+  "slice_c": "egy_reject_superseded_by_jgse",
   "portal_action_needed": "Decline all APEN transfer offers",
   "executed_by": "AI agent"
 }

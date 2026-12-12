@@ -1,0 +1,5 @@
+Slice C (2026-12-12 12:58 Asia/Tehran) — JMADE-Incomplete-IPIND
+Portal action required (user confirm): Delete Incomplete draft on Materials & Design.
+Do NOT pay APC. Rejected JMADE-D-26-08860 stays as historical.
+Agent did not mutate portal state.
+After cleanup: new submit to https://www.editorialmanager.com/ijpharm/ (Subscription) using this pack.
