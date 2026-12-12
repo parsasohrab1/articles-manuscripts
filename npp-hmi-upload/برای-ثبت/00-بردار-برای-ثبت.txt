@@ -3,3 +3,4 @@
 قبل از ثبت: Unsubmit NED + Withdraw NETJOURNAL-D-26-02660 (تأیید کاربر؛ ایجنت پورتال را لمس نمی‌کند).
 نامه را به‌جای manuscript آپلود نکنید.
 فایل اصلی: NPP-HMI-PNE-manuscript.docx
+یادداشت slice A/C: پورتال دست نخورده؛ ANUCENE قبلی رد شده — مقصد PNE.

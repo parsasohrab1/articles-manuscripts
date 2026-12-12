@@ -2,7 +2,8 @@
   "id": "npp-hmi",
   "also_covers": [
     "npp-anucene-prior",
-    "ANUCENE-D-26-01912"
+    "ANUCENE-D-26-01912",
+    "NETJOURNAL-D-26-02660"
   ],
   "reject": [
     "ANUCENE-D-26-01912",
@@ -23,8 +24,10 @@
     "Unsubmit NED draft",
     "Withdraw NETJOURNAL-D-26-02660 (agent must not touch)"
   ],
-  "note_fa": "ANUCENE قبلی رد شده؛ مقصد PNE. پورتال NED/02660 دست نخورده.",
+  "note_fa": "ANUCENE قبلی رد شده؛ مقصد PNE. پورتال NED/02660 دست نخورده (slice A+C).",
   "pickup_queue": false,
-  "updated": "2026-12-12 12:58 Asia/Tehran",
+  "updated": "2026-12-12 13:00 Asia/Tehran",
+  "slice_a": "portal_state_untouched_per_brief",
+  "slice_c": "retarget_pne_full_ms",
   "executed_by": "AI agent"
 }

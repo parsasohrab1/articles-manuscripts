@@ -210,11 +210,23 @@
 portal-actions/00-اقدامات-پورتال-بدون-پک-علمی.txt
 
 ════════════════════════════════════
-ج) Slice C corrections — 2026-12-12 12:58 Asia/Tehran
+ج) Slice A corrections (2026-12-12 12:57 Asia/Tehran) — AI agent
+════════════════════════════════════
+- ward-census-upload/برای-ثبت → BMC Health Services Research (ready_to_register)
+- tumour-upload/برای-ثبت → Briefings in Bioinformatics (ready_to_register)
+- media-imagingqc-upload/برای-ثبت → MedIA same-log author correction (ready_to_register)
+- cisesi-caldrift-upload/برای-ثبت → CISESI replace blank PDF same log (ready_to_register)
+- hvac-bsert-upload/برای-ثبت → BSERT after ENB-10731/10852 reject (ready_to_register)
+- gasturbine-fuel-upload/برای-ثبت → Fuel after ENB-10855 reject (ready_to_register)
+- persian-discharge-upload / barekat-genomics-upload / gridguard-upload / damops-upload → cover+META refresh (ready_to_register)
+- controltune-upload / npp-hmi-upload → pack ready; portal untouched
+- gas-apen-upload / hydrogate / hydroguard Measurement → registered_do_not_resubmit
+
+════════════════════════════════════
+ح) Slice C corrections — 2026-12-12 12:58 Asia/Tehran
 شاخه: cursor/corrections-c-8ab7
 ایجنت پورتال ثبت نمی‌کند.
 ════════════════════════════════════
-
 - hqca-jmgm → hqca-jmgm-upload/برای-ثبت (JMGM Sent Back pack)
 - npp-hmi / npp-anucene-prior → npp-hmi-upload/برای-ثبت (Progress in Nuclear Energy)
 - ipind / JMADE-Incomplete → ipind-upload/برای-ثبت (IJP Subscription)

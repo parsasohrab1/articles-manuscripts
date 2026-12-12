@@ -3,6 +3,7 @@
   "also_covers": [
     "persian-discharge-jbi"
   ],
+  "reject": "JBI-26-4453",
   "host": "Journal of the American Medical Informatics Association",
   "portal": "https://mc.manuscriptcentral.com/jamia",
   "reg": "amiajnl-2026-021633",
@@ -11,8 +12,13 @@
   "affiliation": "Parsa International Group, Istanbul, Turkey",
   "author": "Mohammad Parsa Sohrabi",
   "email": "oil.ms.sohrabi@gmail.com",
-  "note_fa": "در حال داوری JAMIA — ارسال مجدد نکنید مگر Sent Back واقعی.",
+  "alt_host": "International Journal of Medical Informatics",
+  "alt_portal": "https://www.editorialmanager.com/ijmedinf/",
+  "alt_ms": "Persian-Discharge-IJMI-manuscript.docx",
+  "note_fa": "amiajnl-2026-021633 در حال داوری JAMIA — ارسال مجدد/ثبت IJMI نکنید مگر رد JAMIA. کاور IJMI فقط مسیر جایگزین است.",
   "pickup_queue": false,
-  "updated": "2026-12-12 12:58 Asia/Tehran",
+  "updated": "2026-12-12 13:00 Asia/Tehran",
+  "slice_a": "ijmi_alt_pack",
+  "slice_c": "jamia_under_review",
   "executed_by": "AI agent"
 }

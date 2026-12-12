@@ -1,18 +1,22 @@
 {
   "id": "barekat-genomics",
   "also_covers": [
-    "CR-METHODS-D-26-00833"
+    "CR-METHODS-D-26-00833",
+    "barekat-crmethods"
   ],
   "reject": "CR-METHODS-D-26-00833",
   "host": "BMC Genomics",
   "portal": "https://www.editorialmanager.com/bmcgeno/",
   "ms": "barekat-Genomics-BMCGenomics-manuscript.docx",
-  "status": "needs_registration",
+  "status": "ready_to_register",
   "affiliation": "Parsa International Group, Istanbul, Turkey",
   "author": "Mohammad Parsa Sohrabi",
   "email": "oil.ms.sohrabi@gmail.com",
-  "note_fa": "نامه BMC Genomics؛ بنچمارک شبیه‌سازی در validation_metrics.json.",
-  "pickup_queue": false,
-  "updated": "2026-12-12 12:58 Asia/Tehran",
-  "executed_by": "AI agent"
+  "trl_note": "Existing validation only; deeper held-out benchmarks still desirable",
+  "note_fa": "نامه BMC Genomics؛ بنچمارک شبیه‌سازی در validation_metrics.json. ارتقای بنچمارک اختیاری برای TRL5 قوی‌تر.",
+  "pickup_queue": true,
+  "updated": "2026-12-12 13:00 Asia/Tehran",
+  "executed_by": "AI agent",
+  "slice_a": true,
+  "slice_c": true
 }
