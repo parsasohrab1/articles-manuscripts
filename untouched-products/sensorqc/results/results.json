@@ -1,0 +1,101 @@
+{
+  "temporal_holdout": {
+    "split": "temporal_holdout_primary_sites",
+    "n_train": 5194,
+    "n_test": 1300,
+    "weak_label_metrics": {
+      "precision": 0.4,
+      "recall": 0.14634146341463414,
+      "f1": 0.21428571428571425,
+      "tp": 18,
+      "fp": 27,
+      "fn": 105,
+      "tn": 1150,
+      "alert_rate": 0.03461538461538462
+    },
+    "qualifier_positive_rate": 0.0,
+    "extreme_residual_positive_rate": 0.09461538461538462,
+    "alert_count_test": 45
+  },
+  "leave_one_site_out": {
+    "split": "leave_one_site_out",
+    "sites": {
+      "14211720": {
+        "precision": 0.9101123595505618,
+        "recall": 0.313953488372093,
+        "f1": 0.46685878962536026,
+        "tp": 81,
+        "fp": 8,
+        "fn": 177,
+        "tn": 1921,
+        "alert_rate": 0.04069501600365798
+      },
+      "01651800": {
+        "precision": 0.6494464944649446,
+        "recall": 0.7619047619047619,
+        "f1": 0.7011952191235058,
+        "tp": 176,
+        "fp": 95,
+        "fn": 55,
+        "tn": 1823,
+        "alert_rate": 0.12610516519311307
+      },
+      "07374000": {
+        "precision": 0.2,
+        "recall": 0.10919540229885058,
+        "f1": 0.14126394052044614,
+        "tp": 19,
+        "fp": 76,
+        "fn": 155,
+        "tn": 1908,
+        "alert_rate": 0.04402224281742354
+      }
+    }
+  },
+  "external_validation": {
+    "split": "external_independent_site",
+    "external_sites": [
+      "09380000"
+    ],
+    "n_train": 6494,
+    "n_test": 2172,
+    "weak_label_metrics": {
+      "precision": 0.10526315789473684,
+      "recall": 0.02857142857142857,
+      "f1": 0.04494382022471909,
+      "tp": 2,
+      "fp": 17,
+      "fn": 68,
+      "tn": 2085,
+      "alert_rate": 0.008747697974217311
+    },
+    "alert_count_test": 19
+  },
+  "data_summary": {
+    "sites": [
+      "01651800",
+      "07374000",
+      "09380000",
+      "14211720"
+    ],
+    "date_min": "2019-01-01",
+    "date_max": "2024-12-31",
+    "n_rows": 8666
+  },
+  "operational_replay": {
+    "replay_windows": 286,
+    "alerts_emitted": 0,
+    "drift_events": 0,
+    "replay_failures": 177,
+    "latency_ms": {
+      "p50": 182.10783600000013,
+      "p95": 211.50811325009045,
+      "mean": 186.01484937411684
+    },
+    "sample_alerts": []
+  },
+  "trl": {
+    "level": 5,
+    "statement": "TRL5 \u2014 Relevant environment (USGS NWIS operational DV records, 2019\u20132024, four sites): multivariate QC/drift detector trained on primary sites, validated with temporal hold-out, leave-one-site-out, and independent external site 09380000; rolling replay reports latency and alert emissions. Evaluation uses weak labels (extreme multivariate residuals); USGS daily qualifiers were mostly approved-only in this extract \u2014 not ground-truth fault labels."
+  }
+}

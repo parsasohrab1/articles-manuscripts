@@ -1,0 +1,18 @@
+{
+  "id": "reusetwin",
+  "title": "A Membrane-Plant Digital Twin for Industrial Water Reuse: Fouling Forecasts, Multi-Objective Setpoints, and Cross-Dataset Validation",
+  "host": "Heliyon (Cell Press) — Engineering / Environment section as assigned at EM",
+  "choice": "Heliyon",
+  "justification": "No thematic PCI truly covers industrial membrane-process digital twins / water-reuse operations engineering; Heliyon all-science OA is the honest first fit. eLife out of scope (not life-science/biomedical clinical).",
+  "fallback": "PCI Ecotoxicology only if reframed purely as environmental chemistry of fouling (not preferred — process-engineering core).",
+  "portal": "https://www.editorialmanager.com/heliyon/",
+  "ms": "reusetwin-manuscript.docx",
+  "status": "pack_ready",
+  "trl": "TRL5 — Relevant environment: 422-day UF field cycle_table (Zenodo 23024722) for fouling twin training; temporal hold-out on cycle sequence; independent lab membrane flux/rejection table (Zenodo 4882713) for external LOO benchmark; rolling cycle replay emits Pareto setpoints with latency/drift flags. UCI water treatment data not used as membrane validation.",
+  "product_repo": "https://github.com/parsasohrab1/articles-ReuseTwin",
+  "kind": "heliyon",
+  "updated": "2026-12-12 23:38 Asia/Tehran",
+  "executed_by": "AI agent",
+  "shard": "B",
+  "apc_note": "APC (published): USD $2,270 excluding taxes (Cell Press Open Access / Heliyon open-access page)."
+}

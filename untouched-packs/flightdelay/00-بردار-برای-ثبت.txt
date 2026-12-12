@@ -1,0 +1,9 @@
+برداشت برای ثبت — flightdelay → PCI Statistics and Machine Learning
+فایل اصلی: flightdelay-manuscript.docx
+پورتال: https://statml.peercommunityin.org/
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Petro Pala Toos, Tehran, Iran ؛ Parsa International Group, Istanbul, Türkiye
+TRL5: departure delay (>15 min) classification validated on full BTS On-Time Performance months Jan and Jul 2023 with temporal day holdout within January, independent July season external test, leave-one-carrier-out checks, and daily rolling operational replay with latency/drift/failure reporting.
+Fallback: Heliyon (Computer Science / Decision Sciences) if no StatML recommender handles it.
+ایجنت پورتال ثبت / Submit نمی‌کند.
+به‌روز: 2026-12-12 23:38 Asia/Tehran

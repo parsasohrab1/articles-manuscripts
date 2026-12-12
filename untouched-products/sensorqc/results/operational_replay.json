@@ -1,0 +1,12 @@
+{
+  "replay_windows": 286,
+  "alerts_emitted": 0,
+  "drift_events": 0,
+  "replay_failures": 177,
+  "latency_ms": {
+    "p50": 182.10783600000013,
+    "p95": 211.50811325009045,
+    "mean": 186.01484937411684
+  },
+  "sample_alerts": []
+}
