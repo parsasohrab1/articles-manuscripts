@@ -1,0 +1,8 @@
+{
+  "reject": "pr-2026-011017",
+  "reason": "outside JPR scope; unsolicited review not aligned",
+  "remediation": "Retarget as methods/software article with TCGA benchmarks; not as review",
+  "host": "Briefings in Bioinformatics OR BMC Bioinformatics",
+  "ms": "OmicsGuard-BIB-manuscript.docx",
+  "evidence": ["results.json", "TRL.md"]
+}

@@ -1,0 +1,4 @@
+• Open qPCR kit analysis chain: import → Ct → QC → call → report.
+• Simulator harness 14/14 acceptance criteria PASS (2026-12-12); evidence is SIMULATED.
+• Held-out instrument Se 0.9867 / Sp 0.9988 with Wilson CIs — not clinical performance.
+• CMPB subscription track (no APC); clinical TRL stays 4 until real instrument data.

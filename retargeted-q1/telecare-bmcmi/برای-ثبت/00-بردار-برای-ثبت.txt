@@ -1,0 +1,10 @@
+slug: telecare-bmcmi
+journal: Journal of Medical Systems
+portal: https://www.editorialmanager.com/jmeds/
+oa: subscription / no APC (SUB-0)
+ms: TeleCare-JMS-manuscript.docx
+trl: TRL4 synthetic validation only — no multi-site clinical TRL5 claim.
+status: pack_ready
+pack: retargeted-q1/telecare-bmcmi/برای-ثبت
+agent: does NOT submit portals
+updated: 2026-12-12 23:55 Asia/Tehran

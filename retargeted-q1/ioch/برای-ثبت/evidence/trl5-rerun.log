@@ -1,0 +1,17 @@
+[PASS] A1_ct_bias                   observed=0.272  (|bias| <= 0.3 cycles)
+[PASS] A1_ct_sd                     observed=0.639  (SD <= 0.8 cycles)
+[PASS] A2_clean_ntc                 observed=0.00333  (<= 0.005 of template-free wells called amplified)
+[PASS] A3_heldout_se_ci_lower       observed=0.9758  (Wilson 95% lower bound >= 0.9)
+[PASS] A3_heldout_sp_ci_lower       observed=0.9933  (Wilson 95% lower bound >= 0.95)
+[PASS] A4_lot_se_worst              observed=0.9869  (every held-out lot >= 0.9)
+[PASS] A4_lot_sp_worst              observed=0.9932  (every held-out lot >= 0.95)
+[PASS] A5_sens_ge3_copies           observed=0.9945  (>= 0.9 when >=3 molecules present (n=728))
+[PASS] A6_stress_se                 observed=0.9048  (>= 0.9 at 2x noise/drift)
+[PASS] A6_stress_sp                 observed=1.0  (>= 0.95 at 2x noise/drift)
+[PASS] A7_e2e_agreement             observed=1.0  (pipeline output == direct model output)
+[PASS] A7_e2e_no_fallback           observed=0  (no sample served by rule-based fallback)
+[PASS] A8_latency_p95_ms            observed=25.9  (p95 <= 100.0 ms)
+[PASS] A9_reproducible              observed=True  (re-run gives identical features and predictions)
+
+OVERALL (simulated relevant environment): PASS
+Wrote /tmp/diag-prod/docs/evidence/trl5_report.md

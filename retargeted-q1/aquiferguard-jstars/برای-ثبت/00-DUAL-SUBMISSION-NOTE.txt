@@ -1,0 +1,6 @@
+AquiferGuard journal-change note (2026-12-13 Asia/Tehran)
+ASOC-D-26-22354 rejected (scope/soft-computing fit) + Elsevier transfer recommendation.
+Target: IEEE JSTARS special issue (files from فایل مقالات اصلاح شده/JSTARS-*).
+Separate active EAAI MS (Nov 2026): "Six-Month Groundwater-Head Forecasts with Conformal Intervals..." — different title; do not merge portals.
+Decline ASOC transfer list in Elsevier Transfer Service.
+Agent does not Submit/Withdraw/Delete in any portal.

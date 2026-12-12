@@ -1,0 +1,7 @@
+SUPERSEDED — 2026-12-12 23:55 Asia/Tehran
+This pack’s planned journal is replaced by the Scimago-Q1 fee-free retarget.
+New pack: retargeted-q1/leakgraph-hydro/برای-ثبت
+Also mirrored: artifacts/retargeted-q1-dec13/leakgraph-hydro/
+New journal: ASCE Journal of Water Resources Planning and Management
+Portal: https://ascelibrary.org/journal/jwrmd5
+Do not submit from this superseded folder.

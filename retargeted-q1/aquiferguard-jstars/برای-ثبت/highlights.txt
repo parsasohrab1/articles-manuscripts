@@ -1,0 +1,4 @@
+• Site-held-out California DWR + TRE Altamira InSAR baseline for six-month head change.
+• Ridge MAE 1.518 m vs persistence 2.881 m on 7960 held-out origins; conformal coverage 0.858.
+• InSAR fusion ablation: modest MAE drop 1.744→1.712 m on co-located origins.
+• Negative result: head-decline alerts are not usable subsidence warnings on this network.

@@ -1,0 +1,10 @@
+slug: aquiferguard-jstars
+journal: Environmental Modelling & Software
+portal: https://www.editorialmanager.com/envsoft/
+oa: subscription / no APC (SUB-0)
+ms: AquiferGuard-EMS-manuscript.docx
+trl: TRL4 — public California DWR heads + TRE Altamira InSAR; site hold-out metrics in manuscript. Not a deployed water-agency system.
+status: pack_ready
+pack: retargeted-q1/aquiferguard-jstars/برای-ثبت
+agent: does NOT submit portals
+updated: 2026-12-12 23:55 Asia/Tehran

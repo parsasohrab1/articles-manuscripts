@@ -1,0 +1,4 @@
+• Six-stage multi-omics framework: preprocess → select → joint DR → stratify → biomarkers → survival.
+• Methods/design synthesis of MOFA+/DIABLO/iClusterPlus-style integrators — no new wet-lab results.
+• Operational QC (batch, missing modality) treated as first-class evaluable stages.
+• CBM hybrid subscription track (no APC); not BiB full OA.

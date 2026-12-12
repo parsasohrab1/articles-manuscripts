@@ -1,0 +1,4 @@
+• Split-conformal 0.90 intervals on 3,884 EGFR ChEMBL molecules; ten seeds; random + scaffold splits.
+• Marginal coverage held (~0.89–0.90); Mondrian terciles did not improve worst-stratum coverage.
+• Activity-conditional coverage weaker (worst group ~0.78–0.83); intervals ~2.8–3.3 pIC50 wide.
+• JCIM subscription track — do not select AuthorChoice OA; JMGM Sent Back needs user abandon/complete decision.
