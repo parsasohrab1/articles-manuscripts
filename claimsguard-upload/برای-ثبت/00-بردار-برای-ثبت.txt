@@ -1,6 +1,7 @@
-وضعیت 2026-12-12 12:28 Asia/Tehran
-claimsguard-jimh — برای ثبت
+claimsguard — برای ثبت
 مقصد: Journal of Medical Systems
 پورتال: https://www.editorialmanager.com/jmeds/
 پوشه: claimsguard-upload/برای-ثبت
-وابستگی: Parsa International Group, Istanbul, Turkey
+manuscript: ClaimsGuard-REALDATA-manuscript.docx
+وضعیت: ready_to_register (TRL4 synthetic)
+اجرا: AI agent — ثبت نهایی پورتال انجام نشود.

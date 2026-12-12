@@ -1,13 +1,6 @@
 {
-  "remediation": "JIMH unspecified: health affiliation + no invented field metrics",
+  "reject": "JIMH-97653",
   "host": "JMIR Medical Informatics",
-  "figs": [
-    "f1.png",
-    "f2.png",
-    "f3.png",
-    "f4.png",
-    "f5.png",
-    "f6.png"
-  ],
-  "ms": "SmartTriage-REALDATA-manuscript.docx"
+  "ms": "SmartTriage-REALDATA-manuscript.docx",
+  "executed_by": "AI agent"
 }

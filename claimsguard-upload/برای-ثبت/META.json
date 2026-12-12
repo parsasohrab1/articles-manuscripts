@@ -3,12 +3,15 @@
   "affiliation": "Parsa International Group, Istanbul, Turkey",
   "email": "oil.ms.sohrabi@gmail.com",
   "id": "claimsguard",
-  "reject": "JIMH Nov 30 2026 decision letters",
+  "reject": "JIMH-97649",
   "host": "Journal of Medical Systems",
   "portal": "https://www.editorialmanager.com/jmeds/",
   "ms": "ClaimsGuard-REALDATA-manuscript.docx",
-  "status": "needs_registration",
-  "pickup_queue": false,
-  "updated": "2026-12-12 12:28 Asia/Tehran",
-  "note_fa": "رد JIMH — به JIMH برنگردید. پک REALDATA برای میزبان جدید."
+  "status": "ready_to_register",
+  "trl": 4,
+  "trl_note": "Synthetic laboratory validation only; TRL 5 not claimed",
+  "product_repo": "https://github.com/parsasohrab1/inno-medical-claims-guard",
+  "executed_by": "AI agent",
+  "updated": "2026-12-12 Asia/Tehran",
+  "note_fa": "رد JIMH — به JIMH برنگردید. پک کامل با اعداد validation محصول."
 }

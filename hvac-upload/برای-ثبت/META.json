@@ -1,0 +1,15 @@
+{
+  "id": "hvac-opening-hours",
+  "reject": "ENB-D-26-10852",
+  "host": "Building Services Engineering Research & Technology",
+  "portal": "https://mc.manuscriptcentral.com/bsert",
+  "alt_host": "Journal of Building Engineering",
+  "ms": "HVAC-BSERT-manuscript.docx",
+  "status": "ready_to_register",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "executed_by": "AI agent",
+  "updated": "2026-12-12 Asia/Tehran",
+  "note_fa": "رد ENB — به ENB با framing قبلی برنگردید. پک BSERT با اعداد results.json."
+}

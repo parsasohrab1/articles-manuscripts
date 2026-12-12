@@ -1,5 +1,6 @@
 {
   "id": "leakgraph",
+  "reject": "ENVSOFT-D-26-04512; ESWA-D-26-47625",
   "host": "Journal of Hydroinformatics",
   "portal": "https://www.editorialmanager.com/hydro/",
   "alt_host": "Water Research",
@@ -7,8 +8,10 @@
   "affiliation": "Petro Pala Toos, Tehran, Iran",
   "email": "oil.ms.sohrabi@gmail.com",
   "ms": "LeakGraph-HYDRO-manuscript.docx",
+  "secondary_ms": "LeakGraph-WDN-REALDATA-manuscript.docx",
   "benchmark": "BattLeDIM L-Town simulation (not field)",
-  "status": "pack_ready_no_portal_submit",
-  "pickup_queue": false,
+  "status": "ready_to_register",
+  "executed_by": "AI agent",
+  "updated": "2026-12-12 Asia/Tehran",
   "note_fa": "شبیه‌سازی L-Town؛ ادعای شبکه میدانی نیست."
 }

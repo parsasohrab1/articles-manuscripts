@@ -1,13 +1,6 @@
 {
-  "remediation": "JIMH unspecified: synthetic honesty + health affiliation",
-  "host": "Journal of Biomedical Informatics",
-  "figs": [
-    "f1.png",
-    "f2.png",
-    "f3.png",
-    "f4.png",
-    "f5.png",
-    "f6.png"
-  ],
-  "ms": "PGx-Panel-REALDATA-manuscript.docx"
+  "reject": "JIMH-97692",
+  "host": "Journal of Medical Systems",
+  "ms": "PGx-Panel-REALDATA-manuscript.docx",
+  "executed_by": "AI agent"
 }

@@ -1,0 +1,9 @@
+{
+  "reject_ids": [
+    "ADWR-D-26-02170",
+    "hydrogate-streamflow-gating"
+  ],
+  "status": "superseded_by_HYDROL90703",
+  "ms": "HydroGate-JoH-REALDATA-manuscript.docx",
+  "executed_by": "AI agent"
+}
