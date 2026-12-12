@@ -1,0 +1,19 @@
+{
+  "slug": "controltune-jpc",
+  "journal_change": true,
+  "prior_id": "JGGC-D-26-01308 (+ ADVEI-D-26-14089 / ADVEI-D-26-14751)",
+  "prior_journal": "International Journal of Greenhouse Gas Control / Advanced Engineering Informatics",
+  "host": "Journal of Process Control",
+  "portal": "https://www.editorialmanager.com/jprocont/",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "status": "pack_ready_await_jggc_withdraw",
+  "trl": "TRL5 on public DaISy process identification records (product evidence)",
+  "reason_quote": "Registry flag: ثبت شده و باید ژورنال میزبان عوض شود — wrong host JGGC; AEI: not suitable / later originality-overlap on resubmit ADVEI-D-26-14751",
+  "justification": "JPC is the natural process-control host for uncertainty-aware PI tuning audits on public DaISy records. No APC on subscription track. User must Withdraw JGGC-D-26-01308 before JPC submit; do not re-open AEI.",
+  "dual": "Withdraw JGGC first; decline any open AEI transfer; do not dual-submit.",
+  "updated": "2026-12-13 Asia/Tehran",
+  "executed_by": "AI agent",
+  "folder": "journal-change/controltune-jpc/برای-ثبت"
+}

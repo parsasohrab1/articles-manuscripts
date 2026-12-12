@@ -1,0 +1,10 @@
+تغییر ژورنال — hqca-jmgm
+تاریخ: 2026-12-13 Asia/Tehran
+شناسه قبلی: CIBM transfer → JMGM-D-26-03651 Sent Back
+ژورنال قبلی: Computers in Biology and Medicine (transfer)
+مقصد: Journal of Molecular Graphics and Modelling
+پورتال: https://www.editorialmanager.com/jmgm/
+وضعیت: sent_back_pack_ready
+TRL: Hybrid QC simulator evidence in results.json — no wet-lab binding assay
+پوشه: journal-change/hqca-jmgm/برای-ثبت
+ایجنت Submit/Withdraw/Delete نمی‌کند — ثبت با کاربر.

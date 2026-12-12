@@ -1,0 +1,10 @@
+تغییر ژورنال — global-eor-jpept
+تاریخ: 2026-12-13 Asia/Tehran
+شناسه قبلی: GEOEN47559
+ژورنال قبلی: Geoenergy Science and Engineering (JPSE rebrand path)
+مقصد: Journal of Petroleum Exploration and Production Technology
+پورتال: https://www.editorialmanager.com/pept/
+وضعیت: pack_ready
+TRL: TRL3–4 design study — 12–15% recovery targets not field-measured
+پوشه: journal-change/global-eor-jpept/برای-ثبت
+ایجنت Submit/Withdraw/Delete نمی‌کند — ثبت با کاربر.

@@ -1,0 +1,10 @@
+تغییر ژورنال — ipind-ijp
+تاریخ: 2026-12-13 Asia/Tehran
+شناسه قبلی: JMADE-D-26-08860 / ADVEI-D-26-14005
+ژورنال قبلی: Materials & Design / Advanced Engineering Informatics
+مقصد: International Journal of Pharmaceutics (Subscription)
+پورتال: https://www.editorialmanager.com/ijpharm/
+وضعیت: pack_ready_after_jmade_cleanup
+TRL: Public transfection benchmark + conformal applicability; 100 ns MD gate unmet (honest)
+پوشه: journal-change/ipind-ijp/برای-ثبت
+ایجنت Submit/Withdraw/Delete نمی‌کند — ثبت با کاربر.

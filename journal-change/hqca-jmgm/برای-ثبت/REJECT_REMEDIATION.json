@@ -1,0 +1,5 @@
+{
+  "prior": "CIBM-D-26-07889 transfer → JMGM Sent Back",
+  "remediation": "Built JMGM completion pack from hqca-egfr-conformal + product results.json",
+  "ms": "HQCA-JMGM-manuscript.docx"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "leakgraph-hydro",
+  "journal_change": true,
+  "prior_id": "ENVSOFT-D-26-04512 / WRENG-8084 Sent Back",
+  "prior_journal": "Environmental Modelling & Software / ASCE JWRPM",
+  "host": "Journal of Hydroinformatics",
+  "portal": "https://www.editorialmanager.com/hydro/",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "status": "pack_ready_choose_one_path",
+  "trl": "Simulation-only BattLeDIM (not field)",
+  "reason_quote": "ENVSOFT declined further review (volume/fit); Elsevier transfer reminders for BattLeDIM pressure-residual alarms; ASCE JWRPM Sent Back is a separate path.",
+  "justification": "Hydroinformatics fits graph-localiser leak alarms on BattLeDIM. New Hydroinformatics submit must not conflict with completing ASCE WRENG-8084 Sent Back — pick one primary path.",
+  "dual": "Either complete ASCE Sent Back OR new Hydroinformatics — not both for same study.",
+  "updated": "2026-12-13 Asia/Tehran",
+  "executed_by": "AI agent",
+  "folder": "journal-change/leakgraph-hydro/برای-ثبت"
+}

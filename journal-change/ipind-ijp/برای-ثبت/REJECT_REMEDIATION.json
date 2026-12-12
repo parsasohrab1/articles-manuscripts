@@ -1,0 +1,13 @@
+{
+  "reject_journal": "Materials & Design",
+  "reject_id": "JMADE-D-26-08860",
+  "prior": "ADVEI-D-26-14005",
+  "verbatim_theme": "originality/attribution; weak materials design rationale",
+  "host": "International Journal of Pharmaceutics (subscription)",
+  "remediations": [
+    "Rebuilt IJP MS from product public_benchmark.json + md_validation.json + fuller applicability body",
+    "Explicit attributions and A/B/C design rationale",
+    "Honest unmet MD gate"
+  ],
+  "ms": "IPIND-IJPHARM-manuscript.docx"
+}

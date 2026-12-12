@@ -1,0 +1,20 @@
+{
+  "slug": "aquiferguard-jstars",
+  "journal_change": true,
+  "prior_id": "ASOC-D-26-22354",
+  "prior_journal": "Applied Soft Computing",
+  "host": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (JSTARS)",
+  "portal": "https://mc.manuscriptcentral.com/jstars",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "status": "pack_ready_asoc_rejected_jstars_target",
+  "trl": "TRL4 — public California DWR heads + TRE Altamira InSAR; site hold-out metrics in manuscript",
+  "reason_quote": "fit with the mission and scope of ASOC and its standards… significance, novelty, and impact on the advance of applied soft computing methodology…",
+  "justification": "JSTARS special issue on foundation models and multi-source remote sensing for water resources matches InSAR+in-situ groundwater fusion. IEEE hybrid OA optional (no forced Gold APC). Distinct from active EAAI title on six-month conformal groundwater forecasts — decline Elsevier ASOC transfer list; do not dual-submit this InSAR fusion MS while registering JSTARS.",
+  "dual": "Decline ASOC Elsevier transfer; keep EAAI Six-Month Groundwater MS separate (different title/framing).",
+  "updated": "2026-12-12 23:07 Asia/Tehran",
+  "executed_by": "AI agent",
+  "folder": "journal-change/aquiferguard-jstars/برای-ثبت",
+  "note": "ASOC-D-26-22354 rejected 2026-12-12 (scope/soft-computing fit) + transfer offer. Same title was also user-claimed at JSTARS without Gmail ScholarOne confirmation as of 2026-12-07. If JSTARS not actually live, register this pack; if live, do not dual. Decline ASOC transfers."
+}

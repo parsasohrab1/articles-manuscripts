@@ -1,0 +1,19 @@
+{
+  "slug": "ipind-ijp",
+  "journal_change": true,
+  "prior_id": "JMADE-D-26-08860 / ADVEI-D-26-14005",
+  "prior_journal": "Materials & Design / Advanced Engineering Informatics",
+  "host": "International Journal of Pharmaceutics (Subscription)",
+  "portal": "https://www.editorialmanager.com/ijpharm/",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Parsa International Group, Istanbul, Turkey",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "status": "pack_ready_after_jmade_cleanup",
+  "trl": "Public transfection benchmark + conformal applicability; 100 ns MD gate unmet (honest)",
+  "reason_quote": "Materials & Design: will not send for external peer review — prioritises experimental studies that yield actionable design insights; AEI transfer path existed.",
+  "justification": "IJP Subscription fits nanocarrier design/benchmark methods without Materials & Design experimental-materials bar. Prefer subscription track to avoid Gold OA APC unless intended. Delete JMADE Incomplete first.",
+  "dual": "Delete JMADE Incomplete; decline AEI transfer; no dual.",
+  "updated": "2026-12-13 Asia/Tehran",
+  "executed_by": "AI agent",
+  "folder": "journal-change/ipind-ijp/برای-ثبت"
+}

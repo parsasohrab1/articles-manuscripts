@@ -1,0 +1,10 @@
+تغییر ژورنال — omicsguard-bib
+تاریخ: 2026-12-13 Asia/Tehran
+شناسه قبلی: pr-2026-011017
+ژورنال قبلی: Journal of Proteome Research
+مقصد: Briefings in Bioinformatics
+پورتال: https://mc.manuscriptcentral.com/bib
+وضعیت: pack_ready
+TRL: Methods/software — TRL per pack TRL.md / results.json; no new wet-lab proteomics
+پوشه: journal-change/omicsguard-bib/برای-ثبت
+ایجنت Submit/Withdraw/Delete نمی‌کند — ثبت با کاربر.

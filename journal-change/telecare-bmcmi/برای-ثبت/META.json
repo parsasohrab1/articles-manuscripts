@@ -1,0 +1,19 @@
+{
+  "slug": "telecare-bmcmi",
+  "journal_change": true,
+  "prior_id": "AIIM-D-26-07903",
+  "prior_journal": "Artificial Intelligence In Medicine",
+  "host": "BMC Medical Informatics and Decision Making",
+  "portal": "https://bmcmedinformdecismak.biomedcentral.com/",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Parsa International Group, Istanbul, Turkey",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "status": "pack_ready",
+  "trl": "TRL4 synthetic validation only — no multi-site clinical TRL5 claim",
+  "reason_quote": "I regret to inform you that your manuscript is not suitable for publication in the journal, and I must therefore reject it. For alternative journals… Journal Finder",
+  "justification": "BMC MIDM fits clinical informatics decision-support frameworks without requiring novel AI theory. APC applies (BMC OA). Alt: Journal of Medical Systems. Avoid dual if a JMS revision path is still open.",
+  "dual": "If JMS amendment still open, register only one host.",
+  "updated": "2026-12-13 Asia/Tehran",
+  "executed_by": "AI agent",
+  "folder": "journal-change/telecare-bmcmi/برای-ثبت"
+}

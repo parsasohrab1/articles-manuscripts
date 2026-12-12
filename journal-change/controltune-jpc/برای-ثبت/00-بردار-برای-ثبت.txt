@@ -1,0 +1,10 @@
+تغییر ژورنال — controltune-jpc
+تاریخ: 2026-12-13 Asia/Tehran
+شناسه قبلی: JGGC-D-26-01308 (+ ADVEI-D-26-14089 / ADVEI-D-26-14751)
+ژورنال قبلی: International Journal of Greenhouse Gas Control / Advanced Engineering Informatics
+مقصد: Journal of Process Control
+پورتال: https://www.editorialmanager.com/jprocont/
+وضعیت: pack_ready_await_jggc_withdraw
+TRL: TRL5 on public DaISy process identification records (product evidence)
+پوشه: journal-change/controltune-jpc/برای-ثبت
+ایجنت Submit/Withdraw/Delete نمی‌کند — ثبت با کاربر.

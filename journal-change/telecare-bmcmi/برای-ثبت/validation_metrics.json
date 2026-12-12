@@ -1,0 +1,9 @@
+{
+  "source": "inno-medical-telecare/docs/validation_report.json",
+  "trl": 4,
+  "mean_critical_recall": 1.0,
+  "mean_deterioration_recall": 0.9881000000000001,
+  "mean_trend_false_alerts_per_patient_month": 0.18866666666666665,
+  "all_pass": true,
+  "executed_by": "AI agent"
+}

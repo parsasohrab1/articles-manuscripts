@@ -1,0 +1,10 @@
+تغییر ژورنال — damops-jwrpm
+تاریخ: 2026-12-13 Asia/Tehran
+شناسه قبلی: HYDROL90741
+ژورنال قبلی: Journal of Hydrology
+مقصد: Journal of Water Resources Planning and Management (ASCE)
+پورتال: https://www.editorialmanager.com/JRNWRENG/
+وضعیت: pack_ready
+TRL: TRL4 retrospective ResOpsUS simulation
+پوشه: journal-change/damops-jwrpm/برای-ثبت
+ایجنت Submit/Withdraw/Delete نمی‌کند — ثبت با کاربر.

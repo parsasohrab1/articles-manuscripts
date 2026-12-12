@@ -1,0 +1,12 @@
+{
+  "reject_journal": "Nuclear Engineering and Technology",
+  "reject_id": "NETJOURNAL-D-26-02604",
+  "verbatim_theme": "insufficient novelty vs prior NPPAD usage",
+  "host": "Annals of Nuclear Energy",
+  "remediations": [
+    "Promoted full certified-diagnosis manuscript with energy-only affiliation",
+    "Added explicit novelty statement (timing + open-set audit)",
+    "Title page separate; cover letter never as MS"
+  ],
+  "ms": "NPP-HMI-ANUCENE-manuscript.docx"
+}

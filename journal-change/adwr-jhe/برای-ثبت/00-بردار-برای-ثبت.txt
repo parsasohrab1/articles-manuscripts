@@ -1,0 +1,10 @@
+تغییر ژورنال — adwr-jhe
+تاریخ: 2026-12-13 Asia/Tehran
+شناسه قبلی: ADWR-D-26-02170
+ژورنال قبلی: Advances in Water Resources
+مقصد: Journal of Hydrologic Engineering (ASCE)
+پورتال: https://ascelibrary.org/journal/jhyeff
+وضعیت: pack_ready
+TRL: TRL4 — USGS 120-gauge conformal coverage (prior ADWR empirical numbers retained)
+پوشه: journal-change/adwr-jhe/برای-ثبت
+ایجنت Submit/Withdraw/Delete نمی‌کند — ثبت با کاربر.
