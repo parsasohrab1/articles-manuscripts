@@ -1,14 +1,15 @@
-برداشت برای ثبت — diagtriage → PCI Health (recommendation) → Peer Community Journal
+برداشت برای ثبت — diagtriage → International Journal of Medical Informatics
 عنوان: Diagnostic Triage Ranking with Conformal Abstention: Real UCI Acute Inflammations and External Heart Disease Replay
-فایل اصلی: DiagTriage-PCI-Health-manuscript.docx
-پورتال: https://health.peercommunityin.org/
-انتخاب یک‌خطی: PCI Health fits diagnostic triage/decision-support methods on real clinical tables.
-فالبک یک‌خطی: If PCI Health declines scope: eLife then Heliyon.
+فایل اصلی: DiagTriage-IJMI-manuscript.docx
+پورتال: https://www.editorialmanager.com/ijmi/
+مسیر انتشار: اشتراکی/غیر OA — بدون APC
+انتخاب: IJMI Scimago Q1 Health Informatics SUB-0; triage ranking/abstention fits informatics evaluation emphasis. Chosen over AIIM to avoid simultaneous AIIM load with inescape + riskstrat.
+فالبک: CBM or AIIM if IJMI scope too care-evaluation focused.
+دوگانه: Not clincal (triage≠calibration). Not riskstrat (acute triage≠diabetes acuity strata).
 نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
 وابستگی: Parsa International Group, Istanbul, Turkey ؛ Petro Pala Toos, Tehran, Iran
 TRL5: integrated diagnostic-triage prototype validated on real UCI Acute Inflammations with external real UCI Heart Disease ranking/replay (public data; not ED deployment)
-پیش‌نیاز: Deposit medRxiv preprint first. | Submit recommendation request at https://health.peercommunityin.org/. | Do not claim ED deployment. | If eLife/Heliyon fallback: follow APC/waiver steps in JOURNAL.md.
-APC/waiver: جزئیات در JOURNAL.md — ادعای معافیت کامل بدون تأیید پورتال نکنید
-کد: untouched-products/diagtriage/
-ایجنت پورتال ثبت / Submit نمی‌کند.
-به‌روز: 2026-12-12 23:39 Asia/Tehran
+پیش‌نیاز: EM https://www.editorialmanager.com/ijmi/ | Subscription/non-OA only — no Gold OA. | Personal-capacity sanctions declaration. | Discard superseded PCI/Heliyon pack files.
+فایل‌های PCI/Heliyon قبلی در DO-NOT-UPLOAD-superseded-PCI-Heliyon — آپلود نکنید
+ایجنت Submit نمی‌کند.
+به‌روز: 2026-12-12 23:52 Asia/Tehran

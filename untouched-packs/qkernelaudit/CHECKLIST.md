@@ -1,12 +1,11 @@
-# Author checklist — Heliyon (primary) — optional PCI AI scope probe; not eLife
+# Author checklist — Quantum
 
-- [ ] Preprint deposited and public (DOI/arXiv id recorded) when using PCI path
-- [ ] PCI recommendation request OR Heliyon/eLife EM forms ready (per JOURNAL.md)
-- [ ] Title / abstract / keywords match venue norms
-- [ ] Cover letter addressed to this venue
-- [ ] Title page with both affiliations + ORCID placeholder
-- [ ] Declarations uploaded
-- [ ] Figures + results.json numbers match manuscript
-- [ ] APC/waiver step reviewed (JOURNAL.md) — no unverified waiver asserted
-- [ ] No dual submission with sibling packs
-- [ ] Agent does **not** Submit — user registers at https://www.editorialmanager.com/heliyon/
+- [ ] Correct journal EM/portal only: https://quantum-journal.org/
+- [ ] **No** upload from DO-NOT-UPLOAD-superseded-PCI-Heliyon/
+- [ ] Quantum full-waiver selected at acceptance
+- [ ] Title page + affiliations + ORCID placeholder
+- [ ] Highlights / abstract / keywords
+- [ ] Declarations + cover letter mention dual-submit differentiation
+- [ ] Figures/results match manuscript numbers
+- [ ] Sanctions / personal-capacity statement ready
+- [ ] Agent does **not** Submit — user registers

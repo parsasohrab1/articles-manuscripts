@@ -1,12 +1,11 @@
-# Author checklist — PCI Health (recommendation) → Peer Community Journal
+# Author checklist — International Journal of Medical Informatics
 
-- [ ] Preprint deposited and public (DOI/arXiv id recorded) when using PCI path
-- [ ] PCI recommendation request OR Heliyon/eLife EM forms ready (per JOURNAL.md)
-- [ ] Title / abstract / keywords match venue norms
-- [ ] Cover letter addressed to this venue
-- [ ] Title page with both affiliations + ORCID placeholder
-- [ ] Declarations uploaded
-- [ ] Figures + results.json numbers match manuscript
-- [ ] APC/waiver step reviewed (JOURNAL.md) — no unverified waiver asserted
-- [ ] No dual submission with sibling packs
-- [ ] Agent does **not** Submit — user registers at https://health.peercommunityin.org/
+- [ ] Correct journal EM/portal only: https://www.editorialmanager.com/ijmi/
+- [ ] **No** upload from DO-NOT-UPLOAD-superseded-PCI-Heliyon/
+- [ ] Subscription/non-OA selected (no Gold OA)
+- [ ] Title page + affiliations + ORCID placeholder
+- [ ] Highlights / abstract / keywords
+- [ ] Declarations + cover letter mention dual-submit differentiation
+- [ ] Figures/results match manuscript numbers
+- [ ] Sanctions / personal-capacity statement ready
+- [ ] Agent does **not** Submit — user registers
