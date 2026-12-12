@@ -1,0 +1,9 @@
+برداشت برای ثبت — declinecal-offshore → Heliyon
+فایل اصلی: declinecal-offshore-manuscript.docx
+پورتال: https://www.editorialmanager.com/heliyon/
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Petro Pala Toos, Tehran, Iran ؛ Parsa International Group, Istanbul, Türkiye
+TRL5: conformal decline forecasting validated on full public SODIR/NOD monthly field production with leave-one-field-out generalization and independent Equinor Volve daily well production; operational monthly rolling replay reports latency, drift, and conformal coverage failures. Live NPD/SODIR API streaming was not used beyond reproducible CSV download.
+Fallback: PCI Statistics and Machine Learning only if heavily reframed as a pure conformal-prediction methods note (would drop petroleum engineering contribution).
+ایجنت پورتال ثبت / Submit نمی‌کند.
+به‌روز: 2026-12-12 23:38 Asia/Tehran

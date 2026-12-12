@@ -1,12 +1,9 @@
-SUBMISSION-FORM-NOTES — flightdelay
-Portal: https://statml.peercommunityin.org/
-Manuscript file: flightdelay-manuscript.docx
-Article type: Research Article (or PCI research preprint).
-Suggested preprint: arXiv (stat.ML / stat.AP) or Zenodo
-ORCID: not available — do not invent.
-Affiliations: Petro Pala Toos, Tehran, Iran; Parsa International Group, Istanbul, Türkiye.
-Suggest reviewers: leave blank unless user supplies.
-Funding: none.
-Data availability: point to GitHub product repo + pack results.json.
-Dual-submission: confirm no overlapping active submission of the same study.
-Agent does not Submit / Withdraw / Delete.
+SUBMISSION-FORM-NOTES — flightdelay → Safety Science
+Portal: https://www.editorialmanager.com/safsci/
+Article type: Research Article
+Manuscript: flightdelay-manuscript.docx
+ORCID: leave blank / do not invent.
+Fee: SUB-0 — see JOURNAL.md selection step.
+Dual: Do not dual with AvGuard Safety Science pack (NTSB claims). Do not open a second EAAI track while xai-clinical EAAI-26-40341 is registered. Fallback EAAI only as a different title after Safety Science decision.
+Agent does not Submit.
+Updated: 2026-12-12 23:52 Asia/Tehran

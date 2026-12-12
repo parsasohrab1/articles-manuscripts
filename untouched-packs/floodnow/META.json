@@ -1,18 +1,21 @@
 {
   "id": "floodnow",
-  "title": "Urban High-Flow Early Warning with Conformal Alerts: An Integrated Prototype on Multi-Basin USGS NWIS Discharge",
-  "host": "Peer Community In Ecology (PCI Ecology) → optional Peer Community Journal",
-  "choice": "PCI Ecology",
-  "justification": "Freshwater/urban hydrologic extremes and early-warning evaluation fit PCI Ecology better than engineering-only venues; diamond OA after recommendation.",
-  "fallback": "Heliyon (Earth Science section) if no Ecology recommender takes the preprint.",
-  "portal": "https://ecology.peercommunityin.org/",
+  "title": "Urban High-Flow Early Warning with Conformal Alerts: Multi-Basin USGS NWIS Operational Replay",
+  "host": "Journal of Hydrology",
+  "portal": "https://www.editorialmanager.com/hydrol/",
+  "scimago": "Scimago Q1 Water Science and Technology (SJR ~2.05)",
+  "apc_status": "SUB-0",
+  "fallback": "Environmental Modelling & Software (SUB-0 Q1)",
+  "justification": "Scimago Q1 water journal; hybrid subscription at USD 0. Distinct urban high-flow early-warning / conformal-alert framing vs HydroGate JoH gating sibling (HYDROL90703) — do not dual-submit that manuscript here.",
+  "dual": "Do not dual with HydroGate Journal of Hydrology HYDROL90703, ADWR-JHE/JoH streamflow packs, or DamOps prior JoH path. This pack is multi-basin urban high-flow alerts.",
   "ms": "floodnow-manuscript.docx",
-  "status": "pack_ready",
+  "status": "pack_ready_q1_free",
   "trl": "TRL5 — integrated prototype validated on real USGS NWIS daily discharge (8 urban train-pool gauges + 3 independent external gauges) in a relevant operational-replay environment (rolling monthly walk-forward with latency, drift, and failure reporting).",
   "product_repo": "https://github.com/parsasohrab1/articles-FloodNow",
-  "kind": "pci",
-  "updated": "2026-12-12 23:38 Asia/Tehran",
-  "executed_by": "AI agent",
-  "shard": "B",
-  "apc_note": "Fees: PCI evaluation is free. Peer Community Journal is diamond OA (no APC for authors or readers) after PCI recommendation."
+  "supersedes": [
+    "PCI/PCJ",
+    "Heliyon"
+  ],
+  "updated": "2026-12-12 23:52 Asia/Tehran",
+  "shard": "B"
 }

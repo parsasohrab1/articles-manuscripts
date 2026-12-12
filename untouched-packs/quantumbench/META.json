@@ -1,18 +1,21 @@
 {
   "id": "quantumbench",
   "title": "Reproducible Quantum Device Benchmarking from Real IBM Calibration Snapshots in Aer Noise-Model Operational Replay",
-  "host": "Heliyon (Cell Press) — Physics / Computer Science section as assigned at EM",
-  "choice": "Heliyon",
-  "justification": "No quantum-computing PCI exists; live-QPU-free calibration-snapshot benchmarking is applied physics/CS methods. Heliyon fits; eLife N/A (not biomedical).",
-  "fallback": "PCI Statistics and Machine Learning only as a narrow reproducibility/benchmarking methods note (secondary).",
-  "portal": "https://www.editorialmanager.com/heliyon/",
+  "host": "Quantum",
+  "portal": "https://quantum-journal.org/instructions/authors/",
+  "scimago": "Scimago Q1 Physics and Astronomy (misc.) / Atomic & Molecular; SJR ~2.07",
+  "apc_status": "WAIV-100",
+  "fallback": "JAIR (DIA-0) only if reframed as general AI benchmarking methods",
+  "justification": "Scimago Q1 quantum-science journal; published policy allows complete APC waiver with no conditions for authors without publishing funding (default fee €600 from 2025). Heliyon dropped (APC).",
+  "dual": "Do not dual with other quantum packs (qkernelaudit/qsysprofile) at Quantum simultaneously without distinct titles.",
   "ms": "quantumbench-manuscript.docx",
-  "status": "pack_ready",
+  "status": "pack_ready_q1_free",
   "trl": "TRL5 (scoped): calibration-conditioned benchmark and operational replay validated on real IBM device calibration property snapshots embedded in qiskit_ibm_runtime fake_provider (FakeSherbrooke, FakeKyoto) executed in Qiskit Aer noisy simulation. Live exclusive IBM Quantum QPU jobs were NOT executed in this repository run.",
   "product_repo": "https://github.com/parsasohrab1/articles-QuantumBench",
-  "kind": "heliyon",
-  "updated": "2026-12-12 23:38 Asia/Tehran",
-  "executed_by": "AI agent",
-  "shard": "B",
-  "apc_note": "APC (published): USD $2,270 excluding taxes (Cell Press Open Access / Heliyon open-access page)."
+  "supersedes": [
+    "PCI/PCJ",
+    "Heliyon"
+  ],
+  "updated": "2026-12-12 23:52 Asia/Tehran",
+  "shard": "B"
 }

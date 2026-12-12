@@ -1,0 +1,18 @@
+{
+  "id": "floodnow",
+  "title": "Urban High-Flow Early Warning with Conformal Alerts: An Integrated Prototype on Multi-Basin USGS NWIS Discharge",
+  "host": "Peer Community In Ecology (PCI Ecology) → optional Peer Community Journal",
+  "choice": "PCI Ecology",
+  "justification": "Freshwater/urban hydrologic extremes and early-warning evaluation fit PCI Ecology better than engineering-only venues; diamond OA after recommendation.",
+  "fallback": "Heliyon (Earth Science section) if no Ecology recommender takes the preprint.",
+  "portal": "https://ecology.peercommunityin.org/",
+  "ms": "floodnow-manuscript.docx",
+  "status": "pack_ready",
+  "trl": "TRL5 — integrated prototype validated on real USGS NWIS daily discharge (8 urban train-pool gauges + 3 independent external gauges) in a relevant operational-replay environment (rolling monthly walk-forward with latency, drift, and failure reporting).",
+  "product_repo": "https://github.com/parsasohrab1/articles-FloodNow",
+  "kind": "pci",
+  "updated": "2026-12-12 23:38 Asia/Tehran",
+  "executed_by": "AI agent",
+  "shard": "B",
+  "apc_note": "Fees: PCI evaluation is free. Peer Community Journal is diamond OA (no APC for authors or readers) after PCI recommendation."
+}

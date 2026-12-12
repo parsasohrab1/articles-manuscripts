@@ -1,9 +1,9 @@
-برداشت برای ثبت — sensorqc → PCI Ecotoxicology and Environmental Chemistry
-فایل اصلی: sensorqc-manuscript.docx
-پورتال: https://ecotoxenvchem.peercommunityin.org/
-نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
-وابستگی: Petro Pala Toos, Tehran, Iran ؛ Parsa International Group, Istanbul, Türkiye
-TRL5 — Relevant environment (USGS NWIS operational DV records, 2019–2024, four sites): multivariate QC/drift detector trained on primary sites, validated with temporal hold-out, leave-one-site-out, and independent external site 09380000; rolling replay reports latency and alert emissions. Evaluation uses weak labels (extreme multivariate residuals); USGS daily qualifiers were mostly approved-only in this extract — not ground-truth fault labels.
-Fallback: Heliyon (Environment / Earth Science) if out of recommender interest.
-ایجنت پورتال ثبت / Submit نمی‌کند.
-به‌روز: 2026-12-12 23:38 Asia/Tehran
+برداشت برای ثبت — sensorqc → Environmental Modelling & Software
+پورتال: https://www.editorialmanager.com/envsoft/
+مسیر هزینه: SUB-0 (بدون Open Choice / بدون APC طلایی)
+Scimago: Scimago Q1 Modeling and Simulation / Environmental Engineering
+TRL5 — Relevant environment (USGS NWIS operational DV records, 2019–2024, four sites): multivariate QC/drift detector trained on primary sites, validated with temporal hold-out, leave-one-site-out, and independent external site 09380000; ro
+Fallback: Journal of Hydrology (SUB-0 Q1)
+PCI/Heliyon منسوخ — فایل‌های superseded را آپلود نکنید.
+ایجنت Submit نمی‌کند.
+به‌روز: 2026-12-12 23:52 Asia/Tehran

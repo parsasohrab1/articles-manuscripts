@@ -1,12 +1,9 @@
-SUBMISSION-FORM-NOTES — declinecal-offshore
-Portal: https://www.editorialmanager.com/heliyon/
-Manuscript file: declinecal-offshore-manuscript.docx
-Article type: Research Article (or PCI research preprint).
-Suggested preprint: Optional arXiv (physics.geo-ph / cs.LG) or Zenodo
-ORCID: not available — do not invent.
-Affiliations: Petro Pala Toos, Tehran, Iran; Parsa International Group, Istanbul, Türkiye.
-Suggest reviewers: leave blank unless user supplies.
-Funding: none.
-Data availability: point to GitHub product repo + pack results.json.
-Dual-submission: confirm no overlapping active submission of the same study.
-Agent does not Submit / Withdraw / Delete.
+SUBMISSION-FORM-NOTES — declinecal-offshore → Geoenergy Science and Engineering
+Portal: https://www.editorialmanager.com/geoen/
+Article type: Research Paper
+Manuscript: declinecal-offshore-manuscript.docx
+ORCID: leave blank / do not invent.
+Fee: SUB-0 — see JOURNAL.md selection step.
+Dual: Do not dual with registered/rejected GEOEN siblings (iLift GEOEN47720 / GEOEN47914, global-EOR GEOEN47559). New decline-curve conformal study only.
+Agent does not Submit.
+Updated: 2026-12-12 23:52 Asia/Tehran

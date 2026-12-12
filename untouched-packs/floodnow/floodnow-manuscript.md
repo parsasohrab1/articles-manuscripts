@@ -1,24 +1,23 @@
-# Urban High-Flow Early Warning with Conformal Alerts: An Integrated Prototype on Multi-Basin USGS NWIS Discharge
+# Urban High-Flow Early Warning with Conformal Alerts: Multi-Basin USGS NWIS Operational Replay
 
 Mohammad Parsa Sohrabi
 Petro Pala Toos, Tehran, Iran
 Parsa International Group, Istanbul, Türkiye
 oil.ms.sohrabi@gmail.com
-ORCID: not available in author records (placeholder — do not invent an ORCID iD).
+ORCID: not available in author records (do not invent).
 
 ## Abstract
-We present an integrated software prototype for floodnow and evaluate it on full public datasets with temporal and/or leave-one-unit-out splits, at least one independent external real dataset or site, and a rolling operational replay that reports latency, drift, and failure cases. TRL5 — integrated prototype validated on real USGS NWIS daily discharge (8 urban train-pool gauges + 3 independent external gauges) in a relevant operational-replay environment (rolling monthly walk-forward with latency, drift, and failure reporting). All numeric claims are taken from the reproducible run in the product repository (https://github.com/parsasohrab1/articles-FloodNow); nothing was fabricated for this pack.
+We report an integrated software prototype (floodnow) validated on full public datasets with held-out temporal and/or leave-one-unit-out splits, external independent real data, and rolling operational replay (latency, drift, failure reporting). TRL5 — integrated prototype validated on real USGS NWIS daily discharge (8 urban train-pool gauges + 3 independent external gauges) in a relevant operational-replay environment (rolling monthly walk-forward with latency, drift, and failure reporting). Numeric claims are from the reproducible product run (https://github.com/parsasohrab1/articles-FloodNow); nothing was fabricated.
 
 ## 1. Introduction
-Operational decision support requires more than a single offline accuracy number: ingest, training, inference, alerts, and replay under shifting conditions must be demonstrated on real public data. This manuscript documents that integrated path.
-Target venue for this pack: Peer Community In Ecology (PCI Ecology) → optional Peer Community Journal. Choice: PCI Ecology. Justification: Freshwater/urban hydrologic extremes and early-warning evaluation fit PCI Ecology better than engineering-only venues; diamond OA after recommendation. Fallback: Heliyon (Earth Science section) if no Ecology recommender takes the preprint.
+This manuscript is prepared for Journal of Hydrology on the subscription / fee-free path (SUB-0). Scimago Q1 water journal; hybrid subscription at USD 0. Distinct urban high-flow early-warning / conformal-alert framing vs HydroGate JoH gating sibling (HYDROL90703) — do not dual-submit that manuscript here.
+Dual-submission note: Do not dual with HydroGate Journal of Hydrology HYDROL90703, ADWR-JHE/JoH streamflow packs, or DamOps prior JoH path. This pack is multi-basin urban high-flow alerts.
 
 ## 2. Methods
-Data download scripts pull full public releases (not synthetic samples). Preprocessing, model training, inference, evaluation, and alert/decision outputs are implemented in the product repository. Validation uses held-out temporal splits and/or leave-one-unit-out plus external independent data. Operational replay walks forward in time with latency, drift, and failure logging.
-Author contributions: sole author conceptualization, software, validation, writing.
+Public-data download, preprocessing, model training/inference, evaluation, alert/decision outputs, and operational walk-forward replay are implemented in the product repository. Validation protocol and honesty limits are documented in results.json and the README evidence table.
 
 ## 3. Results
-Measured artifacts are stored in results/results.json and figures/ of the product repo and copied into this pack. Key excerpt (truncated JSON):
+Measured metrics and figures accompany this pack (results.json, figures/). Key JSON excerpt (truncated):
 {
   "product": "FloodNow",
   "trl_statement": "TRL5 — integrated prototype validated on real USGS NWIS daily discharge (8 urban train-pool gauges + 3 independent external gauges) in a relevant operational-replay environment (rolling monthly walk-forward with latency, drift, and failure reporting).",
@@ -130,32 +129,18 @@ Measured artifacts are stored in results/results.json and figures/ of the produc
     {
       "held_out_site": "01651800",
       "n": 1461,
-      "pos_rate": 0.06228610540725531,
-      "accuracy": 0.9377138945927447,
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0,
-      "roc_auc": 0.9161666800352932,
-      "pr_auc": 0.6139693210406862,
-      "brier": 0.05320893599800925
-    },
-    {
-      "held_out_site": "05454500",
-      "n": 1461,
-      "pos
+      "pos_rate": 0.06
 
 ## 4. Discussion and limitations
 TRL5 — integrated prototype validated on real USGS NWIS daily discharge (8 urban train-pool gauges + 3 independent external gauges) in a relevant operational-replay environment (rolling monthly walk-forward with latency, drift, and failure reporting).
-Limitations are stated in the product README evidence table. Do not extrapolate to operator SCADA, airline OCC, live QPU queues, or municipal flood desks without new evidence.
+Do not extrapolate beyond the scoped relevant environment stated above.
 
 ## 5. Data and code availability
-Code: https://github.com/parsasohrab1/articles-FloodNow. Public data sources are cited in the repository download scripts. Pack includes results.json and figures from the measured run.
+Code and download scripts: https://github.com/parsasohrab1/articles-FloodNow. Public dataset URLs are in the repository.
 
 ## Declarations
-Conflicts of interest: None declared. The author is founder/CEO of Petro Pala Toos; Parsa International Group affiliation is disclosed. No patent claims are evaluated here.
+Author contributions: sole author — Mohammad Parsa Sohrabi.
 Funding: None.
-AI use: generative AI assisted manuscript/pack formatting; all numeric results come from executed product pipelines on public data.
-Ethics: public datasets only; no human subjects / no clinical intervention.
-
-## References
-See product README and download scripts for dataset DOIs/URLs.
+Conflicts of interest: None declared. Founder/CEO Petro Pala Toos; Parsa International Group disclosed.
+AI use: generative AI assisted pack formatting; all numbers from executed pipelines.
+Ethics: public datasets only.
