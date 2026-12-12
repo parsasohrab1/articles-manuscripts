@@ -1,4 +1,8 @@
-وضعیت 2026-12-12 12:34 Asia/Tehran
-ward-census-upload — STUB
+وضعیت 2026-12-12 12:57 Asia/Tehran
+Ward census — برای ثبت
+رد: ADVEI-D-26-13653 (خارج از scope)
 مقصد: BMC Health Services Research
-دست‌نوشته Word کامل نیست. ثبت نکنید تا MS آماده شود.
+پوشه: ward-census-upload/برای-ثبت
+manuscript: WardCensus-BMCHSR-manuscript.docx
+یادداشت: TRL4 مصنوعی؛ بدون HIS واقعی. Decline انتقال AEI.
+اجرا: AI agent

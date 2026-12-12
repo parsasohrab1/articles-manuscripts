@@ -1,8 +1,11 @@
-gridguard — برای ثبت
-مقصد: IEEE Access
+وضعیت 2026-12-12 Asia/Tehran
+GridGuard — برای ثبت IEEE Access
+رد: ADVEI + EPSR-D-26-12747
+مقصد: IEEE Access (alt: EPCS / IJEPES)
 پورتال: https://mc.manuscriptcentral.com/ieee-access
 پوشه: gridguard-upload/برای-ثبت
 manuscript: GridGuard-IEEEAccess-manuscript.docx
 وضعیت: ready_to_register
+یادداشت: Decline انتقال AEI؛ به EPSR/AEI برنگردید. results.json از trl5-mature همگام شد.
 ممنوع: AEI / EPSR با framing قبلی
 اجرا: AI agent
