@@ -1,0 +1,256 @@
+{
+  "datasets": {
+    "sodir_rows": 24581,
+    "sodir_fields_modeled": 121,
+    "volve_rows": 8008,
+    "volve_wells_modeled": 6
+  },
+  "lofo_sodir": {
+    "n_fields": 121,
+    "mean_coverage": 0.9331933444313224,
+    "mean_mae": 0.05335133001785236,
+    "per_field": [
+      {
+        "field": "16/1-12 Troldhaugen",
+        "coverage": 1.0,
+        "mae": 0.002759934900797272,
+        "decline_d": 0.04807462096615668
+      },
+      {
+        "field": "33/9-6 DELTA",
+        "coverage": 1.0,
+        "mae": 0.0004965855429196151,
+        "decline_d": 0.023929457562905855
+      },
+      {
+        "field": "ALBUSKJELL",
+        "coverage": 1.0,
+        "mae": 0.0005788882680137959,
+        "decline_d": 0.016251526886524818
+      },
+      {
+        "field": "ALVE",
+        "coverage": 1.0,
+        "mae": 0.0022117570005385583,
+        "decline_d": 0.008384549299529339
+      },
+      {
+        "field": "ALVHEIM",
+        "coverage": 1.0,
+        "mae": 0.045786233862459724,
+        "decline_d": 0.003259851062590393
+      },
+      {
+        "field": "ATLA",
+        "coverage": 1.0,
+        "mae": 0.000904984084328246,
+        "decline_d": 0.04504942347261369
+      },
+      {
+        "field": "BALDER",
+        "coverage": 0.9538461538461539,
+        "mae": 0.10854653002247214,
+        "decline_d": 0.002508432147351934
+      },
+      {
+        "field": "BAUGE",
+        "coverage": 1.0,
+        "mae": 0.005472710813030458,
+        "decline_d": 0.02458008178347715
+      },
+      {
+        "field": "BLANE",
+        "coverage": 1.0,
+        "mae": 0.0003410804606303634,
+        "decline_d": 0.01626484851134555
+      },
+      {
+        "field": "BRAGE",
+        "coverage": 1.0,
+        "mae": 0.028110515825169494,
+        "decline_d": 0.009023034814028604
+      },
+      {
+        "field": "BREIDABLIKK",
+        "coverage": 0.8333333333333334,
+        "mae": 0.07189182152794446,
+        "decline_d": 1.0000000013714026e-06
+      },
+      {
+        "field": "BRYNHILD",
+        "coverage": 1.0,
+        "mae": 0.006320998895308824,
+        "decline_d": 0.019576506338801106
+      },
+      {
+        "field": "BYRDING",
+        "coverage": 1.0,
+        "mae": 0.002386947840416726,
+        "decline_d": 0.023768954040439653
+      },
+      {
+        "field": "B\u00d8YLA",
+        "coverage": 1.0,
+        "mae": 0.015466681299957907,
+        "decline_d": 0.016828646640307872
+      },
+      {
+        "field": "COD",
+        "coverage": 1.0,
+        "mae": 0.0015992266699046392,
+        "decline_d": 0.008392105957443972
+      },
+      {
+        "field": "DRAUGEN",
+        "coverage": 0.9873417721518988,
+        "mae": 0.16420866054839056,
+        "decline_d": 0.0036506754598302736
+      },
+      {
+        "field": "DUVA",
+        "coverage": 1.0,
+        "mae": 0.02104455719703867,
+        "decline_d": 0.018081317909672094
+      },
+      {
+        "field": "DVALIN",
+        "coverage": 1.0,
+        "mae": 0.0016888194759042024,
+        "decline_d": 1.0000002092488424e-06
+      },
+      {
+        "field": "EDDA",
+        "coverage": 1.0,
+        "mae": 0.01021213239223597,
+        "decline_d": 0.03339826716234156
+      },
+      {
+        "field": "EDVARD GRIEG",
+        "coverage": 0.0,
+        "mae": 0.290196807594509,
+        "decline_d": 1.0000000000004053e-06
+      }
+    ]
+  },
+  "external_volve": {
+    "n_wells": 6,
+    "mean_coverage": 0.6792082656554453,
+    "mean_mae": 260.1073800453649,
+    "per_well": [
+      {
+        "well": "NO 15/9-F-1 C",
+        "coverage": 0.7180232558139535,
+        "mae": 143.30653776157848,
+        "decline_d": 0.0040105731309045935
+      },
+      {
+        "well": "NO 15/9-F-11 H",
+        "coverage": 0.8921023359288098,
+        "mae": 240.73725692251506,
+        "decline_d": 1.0000000000004726e-06
+      },
+      {
+        "well": "NO 15/9-F-12 H",
+        "coverage": 0.0744821507271926,
+        "mae": 753.2956398828284,
+        "decline_d": 0.0010249395333146324
+      },
+      {
+        "well": "NO 15/9-F-14 H",
+        "coverage": 0.5952271684258834,
+        "mae": 360.8900300658606,
+        "decline_d": 0.000986039333475908
+      },
+      {
+        "well": "NO 15/9-F-15 D",
+        "coverage": 0.8338762214983714,
+        "mae": 41.87767361097194,
+        "decline_d": 0.0009409614744223338
+      },
+      {
+        "well": "NO 15/9-F-5 AH",
+        "coverage": 0.9615384615384616,
+        "mae": 20.53714202843476,
+        "decline_d": 1.0000000000000002e-06
+      }
+    ]
+  },
+  "operational_monthly_replay": {
+    "replay_steps": 22372,
+    "mean_latency_ms": 1.8334068364909641,
+    "p95_latency_ms": 2.578658150002866,
+    "fit_failures": 0,
+    "coverage_alert_count": 4483,
+    "decline_acceleration_alerts": 356,
+    "rolling_coverage": 0.7996155909172179
+  },
+  "alerts": {
+    "count": 25,
+    "by_kind": {
+      "coverage_breach": 25
+    },
+    "samples": [
+      {
+        "unit": "16/1-12 Troldhaugen",
+        "kind": "coverage_breach",
+        "message": "empirical coverage 0.833 below target 0.85",
+        "severity": "high"
+      },
+      {
+        "unit": "33/9-6 DELTA",
+        "kind": "coverage_breach",
+        "message": "empirical coverage 0.673 below target 0.85",
+        "severity": "high"
+      },
+      {
+        "unit": "ALBUSKJELL",
+        "kind": "coverage_breach",
+        "message": "empirical coverage 0.299 below target 0.85",
+        "severity": "high"
+      },
+      {
+        "unit": "ALVE",
+        "kind": "coverage_breach",
+        "message": "empirical coverage 0.830 below target 0.85",
+        "severity": "high"
+      },
+      {
+        "unit": "ALVHEIM",
+        "kind": "coverage_breach",
+        "message": "empirical coverage 0.818 below target 0.85",
+        "severity": "high"
+      },
+      {
+        "unit": "ATLA",
+        "kind": "coverage_breach",
+        "message": "empirical coverage 0.635 below target 0.85",
+        "severity": "high"
+      },
+      {
+        "unit": "BAUGE",
+        "kind": "coverage_breach",
+        "message": "empirical coverage 0.650 below target 0.85",
+        "severity": "high"
+      },
+      {
+        "unit": "BLANE",
+        "kind": "coverage_breach",
+        "message": "empirical coverage 0.540 below target 0.85",
+        "severity": "high"
+      },
+      {
+        "unit": "BRAGE",
+        "kind": "coverage_breach",
+        "message": "empirical coverage 0.793 below target 0.85",
+        "severity": "high"
+      },
+      {
+        "unit": "BRYNHILD",
+        "kind": "coverage_breach",
+        "message": "empirical coverage 0.667 below target 0.85",
+        "severity": "high"
+      }
+    ]
+  },
+  "trl_scope": "TRL5: conformal decline forecasting validated on full public SODIR/NOD monthly field production with leave-one-field-out generalization and independent Equinor Volve daily well production; operational monthly rolling replay reports latency, drift, and conformal coverage failures. Live NPD/SODIR API streaming was not used beyond reproducible CSV download."
+}

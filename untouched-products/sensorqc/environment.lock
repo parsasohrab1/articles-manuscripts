@@ -1,0 +1,8 @@
+# Pinned for reproducible TRL5 runs (python3 -m pip install -r environment.lock)
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.5.2
+matplotlib==3.9.2
+requests==2.32.3
+joblib==1.4.2
+pytest==8.3.3
