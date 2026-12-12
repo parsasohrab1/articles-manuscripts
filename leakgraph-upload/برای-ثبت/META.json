@@ -3,21 +3,44 @@
   "also_covers": [
     "ESWA-D-26-47625"
   ],
+  "slice": [
+    "B",
+    "C",
+    "D"
+  ],
   "reject": [
     "ESWA-D-26-47625",
     "ENVSOFT-D-26-04512"
   ],
+  "regs": [
+    "WRENG-8084"
+  ],
   "host": "Journal of Hydroinformatics",
   "portal": "https://www.editorialmanager.com/hydro/",
+  "alt_host": "Water Research",
+  "host_sent_back": "Journal of Water Resources Planning and Management (ASCE)",
+  "portal_sent_back": "https://www.editorialmanager.com/jrnwreng/",
   "ms": "LeakGraph-HYDRO-manuscript.docx",
-  "secondary_ms": "LeakGraph-WDN-REALDATA-manuscript.docx",
+  "ms_sent_back": "LeakGraph-JWRPM-SentBack-manuscript.docx",
   "benchmark": "BattLeDIM L-Town simulation (not field)",
   "status": "ready_to_register",
   "affiliation": "Petro Pala Toos, Tehran, Iran",
   "author": "Mohammad Parsa Sohrabi",
   "email": "oil.ms.sohrabi@gmail.com",
-  "note_fa": "شبیه‌سازی L-Town؛ ادعای شبکه میدانی نیست.",
+  "do_not": [
+    "Touch WRENG-8084 portal state without user confirm",
+    "Claim field TRL5"
+  ],
+  "figures": [
+    "fig1.png",
+    "fig2.png",
+    "fig3.png",
+    "fig4.png",
+    "fig5.png",
+    "fig6.png"
+  ],
+  "note_fa": "شبیه‌سازی L-Town؛ ادعای شبکه میدانی نیست. HYDRO MS از slice D (تازه‌تر). WRENG-8084 دست نخورده.",
   "pickup_queue": false,
-  "updated": "2026-12-12 13:05 Asia/Tehran",
+  "updated": "2026-12-12 13:10 Asia/Tehran",
   "executed_by": "AI agent"
 }

@@ -3,7 +3,11 @@
   "also_covers": [
     "hqca-cibm",
     "CIBM-D-26-07889",
-    "hqca-jmgm"
+    "JMGM-HQCA"
+  ],
+  "slice": [
+    "C",
+    "D"
   ],
   "reject": "CIBM-D-26-07889",
   "host": "Journal of Molecular Graphics and Modelling",
@@ -15,8 +19,17 @@
   "email": "oil.ms.sohrabi@gmail.com",
   "trl_claimed": 4,
   "architecture_disclosure": false,
-  "note_fa": "پک Sent Back آماده؛ تکمیل پورتال با تأیید کاربر.",
+  "figures": [
+    "fig1.png",
+    "fig2.png",
+    "fig3.png",
+    "fig4.png",
+    "fig5.png",
+    "fig6.png",
+    "fig7.png"
+  ],
+  "note_fa": "پک Sent Back آماده؛ تکمیل پورتال با تأیید کاربر. MS از slice C (EGFR conformal کامل‌تر).",
   "pickup_queue": false,
-  "updated": "2026-12-12 12:58 Asia/Tehran",
+  "updated": "2026-12-12 13:10 Asia/Tehran",
   "executed_by": "AI agent"
 }

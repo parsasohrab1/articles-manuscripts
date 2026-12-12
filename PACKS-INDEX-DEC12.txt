@@ -256,6 +256,11 @@ portal-actions/00-اقدامات-پورتال-بدون-پک-علمی.txt
 - See PR #5 for GridGuard/telecare/ilift and related B packs; overlapping JIMH/LeakGraph kept from fuller Slice C manuscripts after merge.
 
 ════════════════════════════════════
+ط) Slice D corrections — merged via main (PR #6)
+════════════════════════════════════
+- Overlaps with C resolved: LeakGraph HYDRO MS from D; HQCA/IPIND/NPP primary packs from C (PNE for NPP); WRENG-8084 untouched.
+
+════════════════════════════════════
 ح) Slice C corrections — 2026-12-12 12:58 Asia/Tehran
 شاخه: cursor/corrections-c-8ab7
 ایجنت پورتال ثبت نمی‌کند.

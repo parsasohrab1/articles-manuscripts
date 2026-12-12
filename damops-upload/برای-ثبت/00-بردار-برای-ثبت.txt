@@ -1,9 +1,10 @@
-وضعیت 2026-12-12 12:57 Asia/Tehran
-DamOps — برای ثبت JWRPM (ASCE)
+وضعیت 2026-12-12 13:00 Asia/Tehran
+DamOps — Slice D — برای ثبت JWRPM (ASCE)
 رد: HYDROL90741 (insufficient impact); prior ADVEI-D-26-13719
 مقصد: Journal of Water Resources Planning and Management
 پورتال: https://www.editorialmanager.com/JRNWRENG/
 پوشه: damops-upload/برای-ثبت
 manuscript: DamOps-JWRPM-manuscript.docx
-یادداشت: فایل‌های JoH-* فقط آرشیو.
+یادداشت: فایل‌های JoH-* فقط آرشیو؛ برای ثبت از DamOps-JWRPM-* استفاده کنید.
+نویسنده: Mohammad Parsa Sohrabi | Petro Pala Toos, Tehran, Iran | oil.ms.sohrabi@gmail.com
 اجرا: AI agent

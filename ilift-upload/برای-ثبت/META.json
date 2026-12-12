@@ -1,14 +1,29 @@
 {
+  "id": "ilift-3w-geoen",
+  "slice": "D",
+  "reject": "GEOEN47720",
+  "host": "Journal of Petroleum Science and Engineering",
+  "portal": "https://www.editorialmanager.com/petrol/",
+  "alt_hosts": [
+    "SPE Journal",
+    "Computers & Geosciences"
+  ],
   "author": "Mohammad Parsa Sohrabi",
   "affiliation": "Petro Pala Toos, Tehran, Iran",
   "email": "oil.ms.sohrabi@gmail.com",
-  "id": "ilift-3w",
-  "reject": "GEOEN47720 out of scope/rebranding",
-  "host": "Journal of Petroleum Science and Engineering",
-  "portal": "https://www.editorialmanager.com/petrol/",
   "ms": "iLift-JPSE-manuscript.docx",
-  "status": "needs_registration",
-  "pickup_queue": false,
-  "updated": "2026-12-12 12:28 Asia/Tehran",
-  "note_fa": "GEOEN خارج از حوزه. مقصد JPSE / SPE / C&G petroleum ML."
+  "status": "ready_to_register",
+  "journal_change": true,
+  "product_results": "results.json",
+  "figures": [
+    "fig1.png",
+    "fig2.png",
+    "fig3.png",
+    "fig4.png",
+    "fig5.png",
+    "fig6.png",
+    "fig7.png"
+  ],
+  "updated": "2026-12-12 Asia/Tehran",
+  "executed_by": "AI agent"
 }

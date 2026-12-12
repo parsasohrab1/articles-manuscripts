@@ -5,14 +5,24 @@
     "ANUCENE-D-26-01912",
     "NETJOURNAL-D-26-02660"
   ],
+  "slice": [
+    "A",
+    "C",
+    "D"
+  ],
   "reject": [
     "ANUCENE-D-26-01912",
     "NETJOURNAL-D-26-02604"
   ],
+  "manuscript_id": "ADVEI-D-26-14006",
+  "portal_id_declined": "NETJOURNAL-D-26-02604",
+  "portal_id_withdraw": "NETJOURNAL-D-26-02660",
+  "wrong_portal_draft": "https://www.editorialmanager.com/ned/",
   "host": "Progress in Nuclear Energy",
   "alt_host": "Annals of Nuclear Energy (only after major novelty upgrade; prior desk reject)",
   "portal": "https://www.editorialmanager.com/pnucene/",
   "ms": "NPP-HMI-PNE-manuscript.docx",
+  "secondary_ms": "NPP-HMI-ANUCENE-manuscript.docx",
   "status": "pack_ready_awaiting_portal_cleanup",
   "affiliation": "Petro Pala Toos, Tehran, Iran",
   "author": "Mohammad Parsa Sohrabi",
@@ -24,10 +34,12 @@
     "Unsubmit NED draft",
     "Withdraw NETJOURNAL-D-26-02660 (agent must not touch)"
   ],
-  "note_fa": "ANUCENE قبلی رد شده؛ مقصد PNE. پورتال NED/02660 دست نخورده (slice A+C).",
+  "do_not_touch_in_this_pass": [
+    "NETJOURNAL-D-26-02660",
+    "NED drafts"
+  ],
+  "note_fa": "ANUCENE قبلی رد شده؛ مقصد PNE (slice C). پورتال NED/02660 دست نخورده.",
   "pickup_queue": false,
-  "updated": "2026-12-12 13:00 Asia/Tehran",
-  "slice_a": "portal_state_untouched_per_brief",
-  "slice_c": "retarget_pne_full_ms",
+  "updated": "2026-12-12 13:10 Asia/Tehran",
   "executed_by": "AI agent"
 }

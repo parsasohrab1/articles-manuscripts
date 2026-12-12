@@ -1,0 +1,17 @@
+{
+  "id": "APEN-D-26-30105",
+  "also": [
+    "APEN-D-26-30617",
+    "IJEPES-LoadRecal"
+  ],
+  "slice": "D",
+  "status": "registered_elsewhere_do_not_resubmit",
+  "active_reg": "ENB-D-26-10856",
+  "active_journal": "Energy & Buildings",
+  "ijepes": "Sent Back — abandon recommended (avoid dual)",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "ms": "LoadRecal-ENB-archive-manuscript.docx",
+  "updated": "2026-12-12 Asia/Tehran",
+  "executed_by": "AI agent"
+}

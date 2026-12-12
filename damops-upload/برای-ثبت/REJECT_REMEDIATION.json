@@ -1,9 +1,9 @@
 {
   "reject": "HYDROL90741 insufficient impact/scientific significance",
   "remediations_applied": [
-    "Retarget from JoH to JWRPM ASCE with planning/decision framing",
-    "Table 1 and discussion use ResOpsUS research/results.json metrics only",
-    "REJECT_REMEDIATION quantifies cost/reliability deltas per dam"
+    "Expanded JWRPM manuscript from JoH body + ResOpsUS decision-impact table",
+    "Retarget planning/decision framing; JoH files kept as archive only",
+    "TRL 4 honest; coverage/closure screens retained"
   ],
   "decision_impact_from_resops": {
     "summary_sentence": "On the inferred cost, the forecast release is lower than the historical release on 4 of 4 reservoirs, and lower than the climatological SDP on 1 of 4. Where the test mass balance closes within 0.25 of mean inflow and historical releases are clipped in at most 0.05 of months (1 of 4), the forecast release is lower than historical on 1 of 1 and lower than the climatological SDP on 0 of 1.",
@@ -58,5 +58,6 @@
     "fig6_coverage_closure.png",
     "fig7_clipped_months.png"
   ],
-  "evidence": "resops_results.json"
+  "evidence": "resops_results.json",
+  "updated": "2026-12-12 Asia/Tehran"
 }
