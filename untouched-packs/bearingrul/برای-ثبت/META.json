@@ -1,0 +1,26 @@
+{
+  "id": "bearingrul",
+  "host": "Peer Community in Statistics and Machine Learning (PCI StatML)",
+  "portal": "https://statml.peercommunityin.org/",
+  "fallback_host": "Heliyon (Cell Press / Elsevier)",
+  "fallback_portal": "https://www.editorialmanager.com/heliyon/",
+  "ms": "bearingrul-PCI-StatML-manuscript.docx",
+  "status": "pack_ready",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "orcid": "[ORCID placeholder — add before submit]",
+  "affiliations": [
+    "Petro Pala Toos, Tehran, Iran",
+    "Parsa International Group, Istanbul, Turkey"
+  ],
+  "trl_note": "TRL5 — integrated prototype validated on real NASA IMS bearing run-to-failure features in a relevant operational-replay environment (streaming snapshot scoring with latency/drift/failure-case reporting), with external validation on XJTU-SY and FEMTO/PRONOSTIA feature tables. Not plant fleet deployment.",
+  "pci_justify": "PCI StatML fits conformal prediction / ML evaluation methodology on public run-to-failure features; not a plant-deployment case study.",
+  "heliyon_justify": "Heliyon Engineering section accepts reproducible applied-ML studies if PCI recommender capacity or scope fit is insufficient.",
+  "apc_pci": "PCI evaluation: free. Peer Community Journal: diamond OA, no APC.",
+  "apc_heliyon": "USD 2,270 (excl. taxes) — published Heliyon OA page (verify at submit).",
+  "product_code_path": "untouched-products/bearingrul/",
+  "product_repo_push": "403 — code kept in articles-manuscripts",
+  "built_for": "untouched-shard-A-dec13",
+  "updated": "2026-12-12 23:38 Asia/Tehran",
+  "executed_by": "AI agent"
+}

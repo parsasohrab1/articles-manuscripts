@@ -1,0 +1,26 @@
+{
+  "id": "piperisk",
+  "host": "Peer Community in Statistics and Machine Learning (PCI StatML)",
+  "portal": "https://statml.peercommunityin.org/",
+  "fallback_host": "Heliyon (Cell Press / Elsevier)",
+  "fallback_portal": "https://www.editorialmanager.com/heliyon/",
+  "ms": "piperisk-PCI-StatML-manuscript.docx",
+  "status": "pack_ready",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "orcid": "[ORCID placeholder — add before submit]",
+  "affiliations": [
+    "Petro Pala Toos, Tehran, Iran",
+    "Parsa International Group, Istanbul, Turkey"
+  ],
+  "trl_note": "TRL5 — integrated prototype validated on real PHMSA pipeline incident records (n=7588) in a relevant operational-replay environment (year-ordered streaming risk scoring with latency/drift/failure-case reporting), with leave-one-system-type-out and external validation transferring a Gas Transmission–trained model to Hazardous Liquids and Gas Distribution incidents. Predictors deliberately exclude cost/release/casualty fields that define SIGNIFICANT. Not operator integrity-management deployment.",
+  "pci_justify": "PCI StatML fits leakage-aware classifier evaluation and domain-shift (GT→HL/GD) external validation on public tabular incidents.",
+  "heliyon_justify": "Heliyon Engineering/Environment fallback for applied safety-analytics packaging.",
+  "apc_pci": "PCI evaluation: free. Peer Community Journal: diamond OA, no APC.",
+  "apc_heliyon": "USD 2,270 (excl. taxes) — published Heliyon OA page (verify at submit).",
+  "product_code_path": "untouched-products/piperisk/",
+  "product_repo_push": "403 — code kept in articles-manuscripts",
+  "built_for": "untouched-shard-A-dec13",
+  "updated": "2026-12-12 23:38 Asia/Tehran",
+  "executed_by": "AI agent"
+}

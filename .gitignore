@@ -30,3 +30,23 @@ Desktop.ini
 **/node_modules/
 **/.venv/
 **/venv/
+
+# Untouched shard A: do not commit bulky raw dumps (download scripts re-fetch)
+untouched-products/**/data/sensor.csv
+untouched-products/**/data/pump_sensor/**
+untouched-products/**/data/**/FS1.txt
+untouched-products/**/data/**/FS2.txt
+untouched-products/**/data/**/PS*.txt
+untouched-products/**/data/**/EPS1.txt
+untouched-products/**/data/household_60min.csv
+untouched-products/**/data/de_at_nl_load_60min.csv
+untouched-products/**/data/incidents/**
+untouched-products/**/data/all_inc.csv
+untouched-products/**/data/ims/**
+untouched-products/**/data/test*_features.csv
+untouched-products/**/data/xjtu_features.csv
+untouched-products/**/data/femto_features.csv
+untouched-products/**/data/bearing3_features.csv
+untouched-products/**/data/centrifugal/**
+untouched-products/**/data/cycles.csv
+untouched-products/**/environment.lock
