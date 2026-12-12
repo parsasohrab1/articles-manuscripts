@@ -1,0 +1,25 @@
+Submission-form notes — eign-methanol → Chemical Engineering Research and Design
+Portal: https://www.editorialmanager.com/cherd/
+Updated: 2026-12-12 17:30 Asia/Tehran
+
+Suggested EM upload mapping:
+- Manuscript: EIGN-Methanol-creep-catalyst-manuscript.docx (contains Novelty Statement section after Keywords)
+- Highlights: highlights.docx (3–5 bullets, each ≤85 characters)
+- Novelty / significance statement: NOVELTY-STATEMENT.docx (also NOVELTY-STATEMENT.txt)
+- Cover letter: cover-letter.docx (quotes the Novelty Statement and ChERD pack notes)
+- Abstract (if requested separately): abstract.docx
+- Declarations: declaration.docx
+- Markdown twin (archive only): EIGN-Methanol-creep-catalyst-manuscript.md
+- TRL honesty: TRL-HONEST.txt
+
+Form fields / checklist reminders (ChERD Guide for Authors):
+- Article type: Full-length paper (methods/design); Short Communication only if severely shortened.
+- Corresponding author: Mohammad Parsa Sohrabi <oil.ms.sohrabi@gmail.com>; affiliation Petro Pala Toos, Tehran, Iran.
+- Abstract: concise, ≤200 words; emphasize novel/important aspects (design integration, not plant-validated MAPE).
+- Keywords: 1–6; use established terms (methanol, reformer, creep, catalyst, digital twin).
+- Highlights: mandatory; 3–5 bullets ≤85 characters; separate editable file.
+- Novelty/significance: provided as NOVELTY-STATEMENT.docx; paste into any “novelty/significance” free-text box if EM asks.
+- AI use: declare generative-AI assistance in manuscript preparation (already in declaration.docx).
+- Data: no proprietary Apadana data; TRL3 design/methods only.
+- Pre-submit: VERIFY EIGN-2027 conference dual-publication clearance before Submit.
+- Agent does not perform portal Submit/Withdraw/Delete.

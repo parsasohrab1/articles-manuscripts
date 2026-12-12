@@ -8,8 +8,6 @@ Petro Pala Toos, Tehran, Iran
 
 Corresponding author: oil.ms.sohrabi@gmail.com
 
-Corresponding author: oil.ms.sohrabi@gmail.com
-
 Abstract
 
 Natural gas to methanol plants face reformer tube creep risk (catastrophic rupture) and methanol catalyst sintering (activity loss). Existing methods rely on periodic inspection; real-time prediction rare. This paper presents design of digital twin system predicting remaining creep life and catalyst degradation from continuous DCS data (tube skin temperature, stress, reactor conditions). Methods described generically suitable for any single-train methanol plant. Design targets: creep life prediction accuracy MAPE below 15% (design specification), catalyst trend correlation above 0.90 (design target), early warnings 48-72h before critical thresholds. System at TRL 3; assessment on simulated plant data with no real validation. Work documents predictive monitoring methodology without disclosing client-specific information.
@@ -17,6 +15,10 @@ Natural gas to methanol plants face reformer tube creep risk (catastrophic ruptu
 Keywords
 
 methanol synthesis, reformer tube, creep life, catalyst degradation, digital twin, TRL 3
+
+Novelty Statement
+
+This paper presents a TRL 3 design for an integrated digital-twin monitoring architecture that jointly predicts reformer-tube remaining creep life and methanol-synthesis catalyst remaining activity from continuous distributed control system (DCS) signals in a generic single-train natural-gas-to-methanol plant. Relative to common practice—periodic ultrasonic thickness surveys during turnarounds and rule-based catalyst life estimates from operating hours—the proposed design couples (i) heat-transfer-based tube-metal temperature estimation, Barlow hoop stress, and Larson–Miller cumulative damage for tubes with (ii) composition-derived activity tracking and Arrhenius-type sintering/poisoning kinetics for Cu/ZnO/Al2O3 catalyst, feeding shared early-warning logic (order of 48–72 h for creep thresholds; months-scale horizon for catalyst turnaround planning). The concrete contribution is methodological and architectural: a client-agnostic methods package and validation roadmap for high-consequence single-train methanol operations. It does not introduce a new constitutive creep law or catalyst mechanism, does not report plant-measured accuracy, and does not claim deployment; stated MAPE, correlation, and warning lead times are design targets pending operating-plant validation, and no proprietary Apadana plant data are disclosed.
 
 1. Introduction
 
