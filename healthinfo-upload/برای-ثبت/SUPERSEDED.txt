@@ -1,0 +1,7 @@
+SUPERSEDED — 2026-12-12 23:55 Asia/Tehran
+This pack’s planned journal is replaced by the Scimago-Q1 fee-free retarget.
+New pack: retargeted-q1/healthinfo/برای-ثبت
+Also mirrored: artifacts/retargeted-q1-dec13/healthinfo/
+New journal: International Journal of Medical Informatics
+Portal: https://www.editorialmanager.com/ijmi/
+Do not submit from this superseded folder.

@@ -1,0 +1,4 @@
+• Task-shifting telecare architecture: critical rules → physician; trends/adherence → behvarz.
+• Patient-specific EWMA trend detector with guideline critical-value thresholds.
+• Synthetic 200-patient / 90-day evaluation across three seeds — TRL4 only.
+• JMS subscription track: decline Open Choice (no APC).

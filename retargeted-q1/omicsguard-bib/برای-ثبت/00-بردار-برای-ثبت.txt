@@ -1,0 +1,10 @@
+slug: omicsguard-bib
+journal: Computers in Biology and Medicine
+portal: https://www.editorialmanager.com/cbm/
+oa: subscription / no APC (SUB-0)
+ms: OmicsGuard-CBM-manuscript.docx
+trl: Methods/software framework — no new wet-lab proteomics; TRL per pack TRL.md / results.json.
+status: pack_ready
+pack: retargeted-q1/omicsguard-bib/برای-ثبت
+agent: does NOT submit portals
+updated: 2026-12-12 23:55 Asia/Tehran

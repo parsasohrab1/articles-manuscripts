@@ -1,0 +1,10 @@
+slug: healthinfo
+journal: International Journal of Medical Informatics
+portal: https://www.editorialmanager.com/ijmi/
+oa: subscription / no APC (SUB-0)
+ms: HealthInfo-IJMI-manuscript.docx
+trl: TRL 4 software/methods: architecture + unit tests (test_metrics 2 passed). No clinical outcome claims.
+status: pack_ready
+pack: retargeted-q1/healthinfo/برای-ثبت
+agent: does NOT submit portals
+updated: 2026-12-12 23:55 Asia/Tehran

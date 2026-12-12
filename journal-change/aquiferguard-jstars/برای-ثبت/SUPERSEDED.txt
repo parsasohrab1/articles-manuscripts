@@ -1,0 +1,7 @@
+SUPERSEDED — 2026-12-12 23:55 Asia/Tehran
+This pack’s planned journal is replaced by the Scimago-Q1 fee-free retarget.
+New pack: retargeted-q1/aquiferguard-jstars/برای-ثبت
+Also mirrored: artifacts/retargeted-q1-dec13/aquiferguard-jstars/
+New journal: Environmental Modelling & Software
+Portal: https://www.editorialmanager.com/envsoft/
+Do not submit from this superseded folder.

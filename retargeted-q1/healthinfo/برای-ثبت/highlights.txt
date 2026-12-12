@@ -1,0 +1,4 @@
+• Open health-data integration stack (PostgreSQL, MinIO, Kafka, FastAPI, Spark, Streamlit).
+• Software-level evidence only: metrics unit tests 2/2 passed in rebuild environment.
+• No clinical performance, AUROC, or TRL-5 claims; genomics/wearables out of current release.
+• Methods / software article for Scimago-Q1 IJMI on subscription (no APC) track.

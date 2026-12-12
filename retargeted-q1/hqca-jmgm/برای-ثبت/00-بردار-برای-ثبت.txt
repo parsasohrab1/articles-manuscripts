@@ -1,0 +1,10 @@
+slug: hqca-jmgm
+journal: Journal of Chemical Information and Modeling
+portal: https://pubs.acs.org/journal/jcisd8
+oa: subscription / no APC (SUB-0)
+ms: HQCA-JCIM-manuscript.docx
+trl: Hybrid QC / RF stand-in conformal evidence in results.json — no wet-lab binding assay.
+status: pack_ready_pending_jmgm_user_decision
+pack: retargeted-q1/hqca-jmgm/برای-ثبت
+agent: does NOT submit portals
+updated: 2026-12-12 23:55 Asia/Tehran

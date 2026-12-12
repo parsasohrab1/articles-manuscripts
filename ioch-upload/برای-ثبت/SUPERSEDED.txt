@@ -1,0 +1,7 @@
+SUPERSEDED — 2026-12-12 23:55 Asia/Tehran
+This pack’s planned journal is replaced by the Scimago-Q1 fee-free retarget.
+New pack: retargeted-q1/ioch/برای-ثبت
+Also mirrored: artifacts/retargeted-q1-dec13/ioch/
+New journal: Computer Methods and Programs in Biomedicine
+Portal: https://www.editorialmanager.com/cmpb/
+Do not submit from this superseded folder.

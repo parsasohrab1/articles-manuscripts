@@ -1,0 +1,10 @@
+slug: leakgraph-hydro
+journal: ASCE Journal of Water Resources Planning and Management
+portal: https://ascelibrary.org/journal/jwrmd5
+oa: subscription / no APC (SUB-0)
+ms: LeakGraph-JWRPM-manuscript.docx
+trl: Simulation-only BattLeDIM L-Town (EPANET) — not field network TRL.
+status: pack_ready_one_path_asce_jwrpm
+pack: retargeted-q1/leakgraph-hydro/برای-ثبت
+agent: does NOT submit portals
+updated: 2026-12-12 23:55 Asia/Tehran

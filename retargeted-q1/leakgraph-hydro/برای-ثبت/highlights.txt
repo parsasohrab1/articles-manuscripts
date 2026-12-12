@@ -1,0 +1,4 @@
+• BattLeDIM L-Town is EPANET simulation — results are not field performance.
+• Conformal 0.90 threshold FAR 0.100 on 2018 calibration but 0.258 on 2019 — guarantee fails year transfer.
+• Simple score>3: precision 0.800 / recall 0.793 / FAR 0.642; conformal stricter but not clearly informative.
+• ONE path: ASCE JWRPM (WRENG-8084) subscription/no OA — not Hydroinformatics.
