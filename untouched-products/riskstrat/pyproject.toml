@@ -1,0 +1,13 @@
+[project]
+name = "riskstrat"
+version = "0.1.0"
+description = "Clinical risk stratification with conformal abstention on Diabetes 130"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scikit-learn", "matplotlib"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+addopts = "--cov=riskstrat --cov-report=term-missing --cov-fail-under=70"
+
+[tool.setuptools.packages.find]
+where = ["src"]

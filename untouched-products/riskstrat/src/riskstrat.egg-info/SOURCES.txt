@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/riskstrat/__init__.py
+src/riskstrat/data.py
+src/riskstrat/eval_utils.py
+src/riskstrat/ops_replay.py
+src/riskstrat/run.py
+src/riskstrat.egg-info/PKG-INFO
+src/riskstrat.egg-info/SOURCES.txt
+src/riskstrat.egg-info/dependency_links.txt
+src/riskstrat.egg-info/requires.txt
+src/riskstrat.egg-info/top_level.txt
+tests/test_all.py

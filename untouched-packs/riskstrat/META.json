@@ -1,0 +1,43 @@
+{
+  "id": "riskstrat",
+  "title": "Conformal Risk Stratification with Abstention on UCI Diabetes 130: Temporal and Unit Hold-Out Plus Heart External Replay",
+  "host": "PCI Health (recommendation) → Peer Community Journal",
+  "portal": "https://health.peercommunityin.org/",
+  "pcj_portal": "https://peercommunityjournal.org/",
+  "fallback_host": "eLife",
+  "fallback_portal": "https://elifesciences.org/submit-your-research",
+  "fallback2_host": "Heliyon",
+  "fallback2_portal": "https://www.editorialmanager.com/heliyon/",
+  "choice_oneline": "PCI Health fits clinical risk-stratification methods on real hospital-extract tables with temporal/unit validation.",
+  "fallback_oneline": "If PCI Health unfit: eLife then Heliyon. Disclose difference from readmitcal.",
+  "ms": "RiskStrat-PCI-Health-manuscript.docx",
+  "status": "pack_ready",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "affiliations": [
+    "Parsa International Group, Istanbul, Turkey",
+    "Petro Pala Toos, Tehran, Iran"
+  ],
+  "orcid": "ORCID: not available in author records (do not invent)",
+  "trl_note": "TRL5: integrated risk-stratification prototype with conformal abstention validated on real UCI Diabetes 130 (temporal + unit held-out) with external real UCI Heart and operational-replay streaming (public EHR-extract tables; not hospital CDSS deployment)",
+  "field": "health",
+  "venue_type": "pci",
+  "apc_primary": {
+    "apc_amount": "USD 0 — PCI recommendation review is free; PCJ publishes PCI-recommended articles free of charge (PCJ About page).",
+    "waiver_policy_published": "Not applicable (no APC). PCJ publishes unconditionally free of charge articles recommended by a PCI.",
+    "waiver_request_step": "None for PCI/PCJ fees. Author posts a preprint then submits a PCI recommendation request on the thematic PCI site.",
+    "iran_sanctions_or_eligibility_note": "No APC/country-eligibility gate found for PCI/PCJ fees. Preprint servers may have their own account rules — verify separately. Do not claim a fee waiver: there is no fee."
+  },
+  "pre_steps": [
+    "Post medRxiv preprint before PCI request.",
+    "Submit to https://health.peercommunityin.org/.",
+    "Emphasise outcome is NOT 30-day readmission (distinct from readmitcal).",
+    "If Heliyon fallback: complete Research4Life/geographic APC step in EM."
+  ],
+  "novelty": "Acuity/extended-stay conformal strata with temporal+unit hold-out — not readmitcal readmission.",
+  "product_path": "untouched-products/riskstrat/",
+  "product_repo_push": "denied_to_cursor_bot — code under untouched-products",
+  "built_for": "untouched-shard-C-dec13-pci",
+  "updated": "2026-12-12 23:39 Asia/Tehran",
+  "executed_by": "AI agent (shard C bc-ae603fb3)"
+}

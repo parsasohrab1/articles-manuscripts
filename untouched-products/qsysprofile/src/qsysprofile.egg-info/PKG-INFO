@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: qsysprofile
+Version: 0.1.0
+Summary: IBM device calibration profiling using real fake-backend property snapshots
+Requires-Python: >=3.10
+Requires-Dist: numpy
+Requires-Dist: pandas
+Requires-Dist: scikit-learn
+Requires-Dist: matplotlib
+Requires-Dist: qiskit>=1.0
+Requires-Dist: qiskit-ibm-runtime

@@ -1,0 +1,14 @@
+برداشت برای ثبت — diagtriage → PCI Health (recommendation) → Peer Community Journal
+عنوان: Diagnostic Triage Ranking with Conformal Abstention: Real UCI Acute Inflammations and External Heart Disease Replay
+فایل اصلی: DiagTriage-PCI-Health-manuscript.docx
+پورتال: https://health.peercommunityin.org/
+انتخاب یک‌خطی: PCI Health fits diagnostic triage/decision-support methods on real clinical tables.
+فالبک یک‌خطی: If PCI Health declines scope: eLife then Heliyon.
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Parsa International Group, Istanbul, Turkey ؛ Petro Pala Toos, Tehran, Iran
+TRL5: integrated diagnostic-triage prototype validated on real UCI Acute Inflammations with external real UCI Heart Disease ranking/replay (public data; not ED deployment)
+پیش‌نیاز: Deposit medRxiv preprint first. | Submit recommendation request at https://health.peercommunityin.org/. | Do not claim ED deployment. | If eLife/Heliyon fallback: follow APC/waiver steps in JOURNAL.md.
+APC/waiver: جزئیات در JOURNAL.md — ادعای معافیت کامل بدون تأیید پورتال نکنید
+کد: untouched-products/diagtriage/
+ایجنت پورتال ثبت / Submit نمی‌کند.
+به‌روز: 2026-12-12 23:39 Asia/Tehran

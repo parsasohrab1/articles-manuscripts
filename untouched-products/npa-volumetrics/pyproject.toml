@@ -1,0 +1,16 @@
+[project]
+name = "npavol"
+version = "0.2.0"
+description = "MRI-derived volumetrics (OASIS-1 train, OASIS-2 external) for dementia screening: baselines, calibration and conformal subgroup coverage"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scikit-learn", "matplotlib"]
+
+[project.scripts]
+npavol-run = "npavol.run:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+addopts = "--cov=npavol --cov-report=term-missing --cov-fail-under=85"
+
+[tool.setuptools.packages.find]
+where = ["src"]

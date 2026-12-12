@@ -1,0 +1,6 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+qiskit>=1.0
+qiskit-ibm-runtime

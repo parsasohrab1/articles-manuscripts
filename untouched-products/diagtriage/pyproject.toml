@@ -1,0 +1,13 @@
+[project]
+name = "diagtriage"
+version = "0.1.0"
+description = "Diagnostic triage / differential ranking on real UCI diagnosis tables"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scikit-learn", "matplotlib"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+addopts = "--cov=diagtriage --cov-report=term-missing --cov-fail-under=70"
+
+[tool.setuptools.packages.find]
+where = ["src"]

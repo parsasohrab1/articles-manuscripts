@@ -1,0 +1,80 @@
+{
+  "primary_dataset": {
+    "name": "UCI Heart Disease Cleveland (full processed)",
+    "n": 297,
+    "n_pos": 137
+  },
+  "external_dataset": {
+    "dataset": "UCI WDBC (full)",
+    "n": 569,
+    "heldout_raw": {
+      "auc": 0.9897600000000001,
+      "ece": 0.02443985860477392
+    },
+    "heldout_isotonic": {
+      "auc": 0.9847466666666667,
+      "ece": 0.02951042980522202
+    },
+    "ece_reduction": -0.0050705712004480985
+  },
+  "models": {
+    "heart|logit|raw": {
+      "auc": 0.8901459854014598,
+      "ci": [
+        0.851870430174166,
+        0.9238176454063376
+      ],
+      "ece": 0.06388982768829791,
+      "brier": 0.1283545365976463
+    },
+    "heart|rf|raw": {
+      "auc": 0.9048813868613139,
+      "ci": [
+        0.8691744184003745,
+        0.9357230112612888
+      ],
+      "ece": 0.05831247884502372,
+      "brier": 0.12602547940283076
+    },
+    "heart|heldout|raw": {
+      "auc": 0.9029017857142857,
+      "ece": 0.09623051293618984
+    },
+    "heart|heldout|isotonic": {
+      "auc": 0.906063988095238,
+      "ece": 0.10822389244253326
+    }
+  },
+  "ops_replay_wdbc": {
+    "n_stream": 206,
+    "mean_latency_ms": 1.0606831548159754,
+    "p95_latency_ms": 2.4884214440016867,
+    "wall_s": 0.17260239699999147,
+    "empirical_coverage": 0.9466019417475728,
+    "decision_counts": {
+      "clear": 17,
+      "abstain": 7,
+      "alert_positive": 182
+    },
+    "failure_cases_n": 0,
+    "failure_cases_sample": [],
+    "ece_stream": 0.048243779226488204
+  },
+  "ops_replay_heart_age_ordered": {
+    "n_stream": 104,
+    "mean_latency_ms": 1.3120279499995984,
+    "p95_latency_ms": 3.1728005875010012,
+    "wall_s": 0.09434057400005713,
+    "empirical_coverage": 0.9903846153846154,
+    "decision_counts": {
+      "abstain": 75,
+      "alert_positive": 18,
+      "clear": 11
+    },
+    "failure_cases_n": 0,
+    "failure_cases_sample": [],
+    "ece_stream": 0.12332013738804692
+  },
+  "trl_claim": "TRL5: integrated calibration/conformal prototype validated on real UCI Heart Disease with second independent real dataset UCI WDBC and operational-replay streams (public tabular clinical data; not bedside deployment)",
+  "differentiation": "Not readmitcal (no diabetes readmission); not neuropredict/npa (no imaging)."
+}

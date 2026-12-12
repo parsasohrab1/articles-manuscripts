@@ -1,0 +1,14 @@
+برداشت برای ثبت — qsysprofile → Heliyon (primary) — optional PCI AI probe; not eLife
+عنوان: Multi-Site IBM Calibration Snapshot Profiling with Conformal Qubit-Health Alerts and Operational Replay
+فایل اصلی: QSysProfile-Heliyon-manuscript.docx
+پورتال: https://www.editorialmanager.com/heliyon/
+انتخاب یک‌خطی: IBM calibration profiling is quantum/engineering software — outside eLife and biology PCIs; Heliyon is the honest OA home.
+فالبک یک‌خطی: eLife excluded. PCI/PCJ only if PCI AI accepts device-calibration software audits.
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Parsa International Group, Istanbul, Turkey ؛ Petro Pala Toos, Tehran, Iran
+TRL5: integrated device-calibration profiling prototype validated on real IBM property snapshots (FakeSherbrooke) with external real site FakeTorino (+FakeKyiv) and operational-replay qubit-health alerts. Snapshots are published device calibrations — not a live exclusive QPU contract.
+پیش‌نیاز: Post arXiv quant-ph preprint. | Optional: probe PCI AI scope. | Submit Heliyon EM; complete APC geographic/discount step (Iran: published Elsevier share 45% of APC unless EM shows otherwise). | Differentiate from cisesi-caldrift.
+APC/waiver: جزئیات در JOURNAL.md — ادعای معافیت کامل بدون تأیید پورتال نکنید
+کد: untouched-products/qsysprofile/
+ایجنت پورتال ثبت / Submit نمی‌کند.
+به‌روز: 2026-12-12 23:39 Asia/Tehran
