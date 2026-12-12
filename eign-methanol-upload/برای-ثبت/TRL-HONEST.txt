@@ -1,0 +1,1 @@
+TRL3 design/methods only. No plant-measured MAPE. Client Apadana data excluded.

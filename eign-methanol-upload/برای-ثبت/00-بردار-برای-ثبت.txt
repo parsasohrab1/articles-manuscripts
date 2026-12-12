@@ -1,0 +1,10 @@
+برداشت برای ثبت — eign-methanol → Chemical Engineering Research and Design
+فایل اصلی: EIGN-Methanol-creep-catalyst-manuscript.docx
+پورتال: https://www.editorialmanager.com/cherd/
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Petro Pala Toos, Tehran, Iran
+TRL3 — design/methods paper on simulated single-train data only; all MAPE/warning numbers are design targets from requirements, not plant-measured results. No client-confidential Apadana data disclosed.
+پیش‌نیاز کاربر: VERIFY EIGN-2027 conference manuscript/abstract status before journal full-paper submit; if conference paper is under review, wait for dual-publication clearance.
+شکاف باقی: Needs ≥2 years plant history with UT tube inspections and catalyst activity trends before TRL4/5 claims.
+ایجنت پورتال ثبت نمی‌کند.
+به‌روز: 2026-12-12 15:28 Asia/Tehran

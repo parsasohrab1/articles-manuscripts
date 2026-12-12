@@ -1,0 +1,10 @@
+برداشت برای ثبت — spe-routing → Journal of Petroleum Exploration and Production Technology
+فایل اصلی: SPE-Routing-og-telecom-design-manuscript.docx
+پورتال: https://link.springer.com/journal/13202
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Petro Pala Toos, Tehran, Iran
+TRL3 — architecture/design paper. SPE OE 2027 abstract text contained simulated uptime/cost figures; those are NOT treated as measured evidence here (articles-adaptive-data-routing-og-telecom has README only). All performance numbers marked as design targets.
+پیش‌نیاز کاربر: VERIFY SPE Offshore Europe 2027 abstract status (registry: ثبت خلاصه). Prefer journal full paper after conference decision or with SPE dual-publication clearance. Do not claim field-measured 99.97% uptime / 40% cost cut without runnable evidence.
+شکاف باقی: Runnable simulator + public/synthetic link traces with CIs required for TRL4.
+ایجنت پورتال ثبت نمی‌کند.
+به‌روز: 2026-12-12 15:28 Asia/Tehran

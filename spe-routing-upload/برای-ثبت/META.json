@@ -1,0 +1,21 @@
+{
+  "id": "spe-routing",
+  "host": "Journal of Petroleum Exploration and Production Technology",
+  "portal": "https://link.springer.com/journal/13202",
+  "ms": "SPE-Routing-og-telecom-design-manuscript.docx",
+  "status": "pack_ready",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "trl_note": "TRL3 — architecture/design paper. SPE OE 2027 abstract text contained simulated uptime/cost figures; those are NOT treated as measured evidence here (articles-adaptive-data-routing-og-telecom has README only). All performance numbers marked as design targets.",
+  "justify": "JPEPT accepts petroleum digitalisation design studies. Keeps SPE Journal path open after OE 2027; avoids JPSE (user-registered iLift).",
+  "pre_steps": "VERIFY SPE Offshore Europe 2027 abstract status (registry: ثبت خلاصه). Prefer journal full paper after conference decision or with SPE dual-publication clearance. Do not claim field-measured 99.97% uptime / 40% cost cut without runnable evidence.",
+  "gaps": "Runnable simulator + public/synthetic link traces with CIs required for TRL4.",
+  "built_for": "remaining-packs-dec12-shard-A",
+  "shard": "A",
+  "updated": "2026-12-12 15:28 Asia/Tehran",
+  "executed_by": "AI agent",
+  "product_repo": "https://github.com/parsasohrab1/articles-adaptive-data-routing-og-telecom",
+  "article_type": "methods_design",
+  "spe_oe_2027": "abstract_registered_verify"
+}
