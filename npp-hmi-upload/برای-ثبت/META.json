@@ -1,22 +1,26 @@
 {
   "id": "npp-hmi",
   "manuscript_id": "ADVEI-D-26-14006",
-  "action": "registered_net_abandon_ned_draft",
-  "host": "Nuclear Engineering and Technology",
-  "portal": "https://www.editorialmanager.com/netjournal/",
+  "portal_id_declined": "NETJOURNAL-D-26-02604",
+  "portal_id_withdraw": "NETJOURNAL-D-26-02660",
+  "wrong_portal_draft": "https://www.editorialmanager.com/ned/",
+  "action": "new_submission_anucene",
+  "host": "Annals of Nuclear Energy",
+  "portal": "https://www.editorialmanager.com/anucene/",
   "author": "Mohammad Parsa Sohrabi",
   "affiliation": "Petro Pala Toos, Tehran, Iran",
   "email": "oil.ms.sohrabi@gmail.com",
-  "ms": "NPP-HMI-NET-manuscript.docx",
+  "ms": "NPP-HMI-ANUCENE-manuscript.docx",
   "title_page": "title-page.docx",
-  "pack_dir": "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\articles-products-dev\\npp-hmi-upload\\برای-ثبت",
   "n_runs": 316,
   "operator_study": false,
   "plant_data": false,
   "trl_claimed": 4,
-  "portal_id": "NETJOURNAL-D-26-02604",
-  "wrong_portal_draft": "https://www.editorialmanager.com/ned/",
-  "status": "registered",
+  "withdraw_before_submit": [
+    "Unsubmit NED draft",
+    "Withdraw NETJOURNAL-D-26-02660"
+  ],
+  "status": "pack_ready_no_portal_submit",
   "pickup_queue": false,
-  "note_fa": "ثبت شد ۸ دسامبر — NETJOURNAL-D-26-02604. پیش‌نویس NED با title-page را Approve نکنید؛ حذف/Unsubmit کنید."
+  "note_fa": "اول NED را Unsubmit کنید و ۰۲۶۶۰ را Withdraw کنید؛ نامه را به‌جای MS آپلود نکنید."
 }

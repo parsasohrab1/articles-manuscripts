@@ -1,0 +1,33 @@
+{
+  "reject_journal": "Materials & Design",
+  "reject_id": "JMADE-D-26-08860",
+  "prior_reject": {
+    "journal": "Advanced Engineering Informatics",
+    "id": "ADVEI-D-26-14005",
+    "theme": "abstract/body mismatch"
+  },
+  "verbatim_theme": "originality/attribution; weak materials design rationale",
+  "host": "International Journal of Pharmaceutics (subscription)",
+  "portal": "https://www.editorialmanager.com/ijpharm/",
+  "do_not": [
+    "Pay Gold OA APC on JMADE",
+    "Target Materials & Design Gold OA"
+  ],
+  "withdraw_first": "JMADE-D-26-08860",
+  "remediations": [
+    "Original wording with explicit AGILE/LANTERN, fingerprint, conformal, OpenMM attributions",
+    "Deliberate design rationale: A/B/C component hold-outs vs transfection intervals",
+    "Seven figures from recorded conformal/benchmark evidence",
+    "Affiliation Parsa International Group; nanocarrier-only body"
+  ],
+  "manuscript": "IPIND-IJPHARM-manuscript.docx",
+  "figures": [
+    "fig1.png",
+    "fig2.png",
+    "fig3.png",
+    "fig4.png",
+    "fig5.png",
+    "fig6.png",
+    "fig7.png"
+  ]
+}

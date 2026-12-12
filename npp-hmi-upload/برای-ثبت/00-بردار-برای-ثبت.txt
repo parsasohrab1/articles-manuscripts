@@ -1,25 +1,13 @@
-وضعیت: در دست ثبت توسط کاربر — خارج از صف آماده‌برداشت خودکار
-
-NPP-HMI — Nuclear Engineering and Technology
-شماره مبدأ: ADVEI-D-26-14006
-شناسه پورتال: NETJOURNAL-D-26-02604
-پورتال: https://www.editorialmanager.com/netjournal/
-اگر پوشه Waiting for Approval / Sent Back هنوز باز است: Replace → Build PDF → Approve.
-اگر Submissions Being Processed است: فقط آرشیو مرجع؛ Approve روی PDF کهنه نکن.
-ارسال موازی به RESS نساز؛ پک ثبت دوباره در صف خودکار نگذار.
-
-محدودیت‌های صریح در متن:
-- ۳۱۶ اجرای شبیه‌سازی NPPAD (نه دادهٔ واقعی نیروگاه)
-- بدون آزمون اپراتور
-- نمایشگر safety-class نیست
-- نتیجهٔ open-set منفی است (singleton غلط ≈ ۰٫۶۸)
+NPP-HMI — Annals of Nuclear Energy
+رد NET: NETJOURNAL-D-26-02604 (نوآوری)
+حذف اشتباه: NETJOURNAL-D-26-02660 (نامه به‌جای MS)
+پیش‌نویس NED: Unsubmit قبل از ثبت
+پورتال: https://www.editorialmanager.com/anucene/
 
 فایل‌ها:
 title-page.docx
-NPP-HMI-NET-manuscript.docx
+NPP-HMI-ANUCENE-manuscript.docx
 cover-letter.docx abstract.docx highlights.docx keywords.docx declaration.docx
-figures/
+figures/ (۷ شکل)
 
-نویسنده: Mohammad Parsa Sohrabi
-وابستگی: Petro Pala Toos, Tehran, Iran
-ایمیل: oil.ms.sohrabi@gmail.com
+نویسنده: Mohammad Parsa Sohrabi — Petro Pala Toos, Tehran, Iran

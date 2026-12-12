@@ -1,17 +1,20 @@
 {
   "id": "ipind",
   "manuscript_id": "ADVEI-D-26-14005",
-  "action": "registered_do_not_pay_oa_optional_ijpharm",
-  "host": "Materials & Design",
-  "portal": "https://www.editorialmanager.com/JMADE",
+  "portal_id_withdraw": "JMADE-D-26-08860",
+  "action": "new_submission_ijpharm_subscription",
+  "host": "International Journal of Pharmaceutics",
+  "portal": "https://www.editorialmanager.com/ijpharm/",
+  "alt_host": "Progress in Nuclear Energy",
   "author": "Mohammad Parsa Sohrabi",
   "affiliation": "Parsa International Group, Istanbul, Turkey",
   "email": "oil.ms.sohrabi@gmail.com",
-  "ms": "IPIND-JMADE-manuscript.docx",
+  "ms": "IPIND-IJPHARM-manuscript.docx",
   "consistency_fix": "nanocarrier-only; no clinical calibration body",
-  "portal_id": "JMADE-D-26-08860",
-  "status": "registered",
+  "withdraw_before_submit": [
+    "JMADE-D-26-08860 — do not pay APC"
+  ],
+  "status": "pack_ready_no_portal_submit",
   "pickup_queue": false,
-  "next_task_fa": "پرداخت Gold OA / APC نکنید. اگر IJP Subscription می‌خواهید قبل از پرداخت از JMADE Withdraw کنید.",
-  "note_fa": "ثبت شد ۹ دسامبر ۲۰۲۶ — JMADE-D-26-08860. Materials & Design فقط Gold OA است (~۳۷۵۰ دلار). ارسال دوم نسازید."
+  "note_fa": "قبل از ثبت IJP از JMADE Withdraw کنید؛ APC Gold OA نپردازید."
 }

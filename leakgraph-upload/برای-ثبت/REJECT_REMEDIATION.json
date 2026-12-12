@@ -1,0 +1,25 @@
+{
+  "reject_journal": "Expert Systems with Applications",
+  "reject_id": "ESWA-D-26-47625",
+  "desk_decline": "Environmental Modelling & Software",
+  "verbatim_theme": "insufficient novelty; overstated leak-detection claims",
+  "host": "Journal of Hydroinformatics",
+  "portal": "https://www.editorialmanager.com/hydro/",
+  "alt_host": "Water Research",
+  "remediations": [
+    "Precision vs emergence base rate on BattLeDIM 2019 hours",
+    "2018 conformal FAR certificate vs 2019 evaluation FAR",
+    "Separate synthetic graph localisation; simulation caveat throughout",
+    "Seven figures from measured results.json"
+  ],
+  "manuscript": "LeakGraph-HYDRO-manuscript.docx",
+  "figures": [
+    "fig1_hour_rates.png",
+    "fig2_far_wilson.png",
+    "fig3_precision_gap.png",
+    "fig4_event_vs_hour.png",
+    "fig5_synthetic_top1.png",
+    "fig6_synthetic_shift.png",
+    "fig7_scope.png"
+  ]
+}
