@@ -4,7 +4,9 @@
 نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
 وابستگی: Petro Pala Toos, Tehran, Iran
 TRL3 — design/methods paper on simulated single-train data only; all MAPE/warning numbers are design targets from requirements, not plant-measured results. No client-confidential Apadana data disclosed.
+نوآوری: NOVELTY-STATEMENT.docx / NOVELTY-STATEMENT.txt — also in-manuscript “Novelty Statement” section; referenced in cover-letter and SUBMISSION-FORM-NOTES.txt.
+Highlights: ChERD-compliant 3–5 bullets ≤85 characters (highlights.docx).
 پیش‌نیاز کاربر: VERIFY EIGN-2027 conference manuscript/abstract status before journal full-paper submit; if conference paper is under review, wait for dual-publication clearance.
 شکاف باقی: Needs ≥2 years plant history with UT tube inspections and catalyst activity trends before TRL4/5 claims.
 ایجنت پورتال ثبت نمی‌کند.
-به‌روز: 2026-12-12 15:28 Asia/Tehran
+به‌روز: 2026-12-12 17:30 Asia/Tehran
