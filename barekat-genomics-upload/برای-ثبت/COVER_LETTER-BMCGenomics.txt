@@ -1,0 +1,8 @@
+Dear Editors of BMC Genomics,
+
+Prior reject: CR-METHODS-D-26-00833 (conceptual advance + quantitative benchmarking).
+This pack retargets BMC Genomics using existing validation evidence only. No invented metrics.
+
+Mohammad Parsa Sohrabi
+Parsa International Group, Istanbul, Turkey
+oil.ms.sohrabi@gmail.com

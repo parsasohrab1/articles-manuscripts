@@ -1,18 +1,9 @@
-وضعیت: ۱۲ دسامبر ۲۰۲۶ — DamOps آمادهٔ ثبت دستی در JWRPM (ایجنت پورتال ثبت نمی‌کند)
-
-رد: HYDROL90741 (Journal of Hydrology — کمبود impact)
-مقصد: Journal of Water Resources Planning and Management (ASCE)
+وضعیت 2026-12-12 12:34 Asia/Tehran
+DamOps — برای ثبت در Journal of Water Resources Planning and Management (ASCE)
+رد: HYDROL90741 (Journal of Hydrology)
 پورتال: https://www.editorialmanager.com/JRNWRENG/
-ممنوع: ارسال مجدد همان framing به JoH
-
-فایل اصلی: DamOps-JWRPM-manuscript.docx
-نامه: DamOps-JWRPM-cover-letter.docx (یا cover-letter.docx)
-شواهد عددی: resops_results.json و TRL.md
-اشکال: figures/ (۷ شکل)
-
-خلاصهٔ تصمیم (از results.json):
-• هزینهٔ استنتاج‌شدهٔ سیاست پیش‌بینی در ۴ از ۴ مخزن از تاریخچه کمتر است.
-• فقط ۱ از ۴ از SDP اقلیمی هم بهتر است — تغییر قاعدهٔ بهره‌برداری توجیه نمی‌شود.
-• TRL ۴ (بازپخش آفلاین ResOpsUS) — TRL ۵ عملیاتی ادعا نشود.
-
-نویسنده: Mohammad Parsa Sohrabi · Petro Pala Toos, Tehran, Iran · oil.ms.sohrabi@gmail.com
+manuscript: DamOps-JWRPM-manuscript.docx
+sidecars: DamOps-JWRPM-abstract/highlights/declaration/keywords/cover-letter
+فایل‌های DamOps-JoH-* فقط مرجع‌اند.
+TRL: ۴ retrospective — ادعای TRL5 عملیاتی نکنید.
+ایجنت پورتال ثبت نمی‌کند.

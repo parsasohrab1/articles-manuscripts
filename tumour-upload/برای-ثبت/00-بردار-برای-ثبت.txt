@@ -1,7 +1,4 @@
-وضعیت 2026-12-12 09:15 Asia/Tehran
-Tumour conformal — OmicsGuard-BIB-manuscript.docx در omicsguard-upload مرتبط است؛ بازنویسی خطاب AEI
-رد: ADVEI-D-26-14021
-مقصد پیشنهادی: Briefings in Bioinformatics
-پورتال: https://mc.manuscriptcentral.com/bib/
-پوشه: tumour-upload/برای-ثبت
-بلاکر: فایل‌های لازم — دست‌نوشته Word، نامه رویت، declaration، figures (در صورت نیاز میزبان)
+وضعیت 2026-12-12 12:34 Asia/Tehran
+tumour-upload — STUB
+مقصد: Briefings in Bioinformatics
+دست‌نوشته Word کامل نیست. ثبت نکنید تا MS آماده شود.

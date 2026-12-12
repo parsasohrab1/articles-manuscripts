@@ -7,9 +7,9 @@
   "host": "Briefings in Bioinformatics",
   "portal": "https://mc.manuscriptcentral.com/bib/",
   "ms": null,
-  "status": "stub_missing_word_manuscript",
+  "status": "blocker_pdf_only_stub",
   "pickup_queue": false,
-  "updated": "2026-12-12 09:15 Asia/Tehran",
+  "updated": "2026-12-12 12:34 Asia/Tehran",
   "blocker": "فقط PDF آرشیو — دست‌نوشته Word بازنویسی‌شده لازم است",
-  "note_fa": "Tumour conformal — OmicsGuard-BIB-manuscript.docx در omicsguard-upload مرتبط است؛ بازنویسی خطاب AEI"
+  "note_fa": "فقط PDF رد/META موجود است؛ دست‌نوشته Word بازنویسی‌شده نیست — قبل از ثبت باید MS کامل از ریپوی محصول ساخته شود."
 }

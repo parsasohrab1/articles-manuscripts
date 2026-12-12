@@ -7,9 +7,9 @@
   "host": "Journal of Controlled Release",
   "portal": "https://www.editorialmanager.com/jconrel/",
   "ms": null,
-  "status": "stub_missing_word_manuscript",
+  "status": "blocker_pdf_only_stub",
   "pickup_queue": false,
-  "updated": "2026-12-12 09:15 Asia/Tehran",
+  "updated": "2026-12-12 12:34 Asia/Tehran",
   "blocker": "فقط PDF آرشیو — دست‌نوشته Word بازنویسی‌شده لازم است",
-  "note_fa": "mRNA delivery — فقط PDF ADVEI"
+  "note_fa": "فقط PDF رد/META موجود است؛ دست‌نوشته Word بازنویسی‌شده نیست — قبل از ثبت باید MS کامل از ریپوی محصول ساخته شود."
 }

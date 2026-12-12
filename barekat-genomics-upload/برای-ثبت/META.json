@@ -5,11 +5,15 @@
   "id": "barekat-genomics",
   "reject": "CR-METHODS-D-26-00833",
   "host": "BMC Genomics",
-  "alt_hosts": ["NAR Genomics and Bioinformatics", "GigaScience"],
+  "alt_hosts": [
+    "NAR Genomics and Bioinformatics",
+    "GigaScience"
+  ],
   "portal": "https://www.editorialmanager.com/bmcgeno/",
   "ms": "barekat-Genomics-BMCGenomics-manuscript.docx",
   "status": "needs_registration_after_methods_upgrade",
   "pickup_queue": false,
   "updated": "2026-12-12 09:15 Asia/Tehran",
-  "note_fa": "رد CRMETH — conceptual advance و بنچمارک کمی. فقط شواهد موجود در manuscript/manuscript-cell-reports-methods؛ نامه هنوز خطاب CRMETH است و باید به BMC Genomics بازنویسی شود."
+  "note_fa": "نامه خطاب به BMC Genomics است؛ منبع CRMETH فقط آرشیو.",
+  "cover": "cover-letter.docx"
 }
