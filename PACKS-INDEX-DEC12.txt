@@ -1,0 +1,164 @@
+آدرس پک‌های ثبت — به‌روز 2026-12-12 12:29 Asia/Tehran
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+ریپو: parsasohrab1/articles-manuscripts · شاخه cursor/rejected-packs-remediate-76a1
+ایجنت پورتال ثبت نمی‌کند.
+
+════════════════════════════════════
+الف) ثبت‌شده — پک آرشیو؛ ارسال مجدد نکنید
+════════════════════════════════════
+- co2store
+  پوشه: co2-storage-upload/برای-ثبت
+  وضعیت: registered_do_not_resubmit
+  مقصد: International Journal of Greenhouse Gas Control
+  پورتال: https://www.editorialmanager.com/jggc/
+  شناسه: JGGC-D-26-01307
+  یادداشت: ثبت شده — ارسال مجدد نکنید
+  manuscript: CO2StoP-IJGGC-manuscript.docx
+- gas-offtake
+  پوشه: gas-apen-upload/برای-ثبت
+  وضعیت: registered_do_not_resubmit
+  مقصد: Gas Science and Engineering
+  پورتال: https://www.editorialmanager.com/jngse/
+  شناسه: JGSE-D-26-02603
+  یادداشت: ثبت شده — Decline all انتقال APEN
+  manuscript: GasOfftake-GSE-manuscript.docx
+- uavguard
+  پوشه: uavguard-upload/برای-ثبت
+  وضعیت: registered_ok_do_not_resubmit
+  مقصد: Measurement
+  پورتال: https://www.editorialmanager.com/meas/
+  شناسه: MEAS-D-26-26938
+  یادداشت: ثبت شده MEAS-D-26-26938 — ارسال مجدد نکنید. با HydroGuard MEAS-D-26-26460 قاطی نشود.
+  manuscript: UAVGuard-REALDATA-manuscript.docx
+
+════════════════════════════════════
+ب) آماده ثبت / پس از پیش‌نیاز پورتال
+════════════════════════════════════
+- barekat-crmethods
+  پوشه: barekat-genomics-upload/برای-ثبت
+  وضعیت: needs_registration
+  مقصد: BMC Genomics
+  پورتال: https://bmcgenomics.biomedcentral.com/
+- claimsguard
+  پوشه: claimsguard-upload/برای-ثبت
+  وضعیت: needs_registration
+  مقصد: Journal of Medical Systems
+  پورتال: https://www.editorialmanager.com/jmeds/
+  یادداشت: رد JIMH — به JIMH برنگردید. پک REALDATA برای میزبان جدید.
+  manuscript: ClaimsGuard-REALDATA-manuscript.docx
+- controltune
+  پوشه: controltune-upload/برای-ثبت
+  وضعیت: withdraw_jggc_then_register_jpc
+  مقصد: Journal of Process Control
+  پورتال: https://www.editorialmanager.com/jprocont/
+  شناسه: JGGC-D-26-01308
+  یادداشت: JGGC-D-26-01308 ژورنال اشتباه — ابتدا Withdraw در jggc سپس ثبت در jprocont. اصلاح علمی در پک است. ایجنت پورتال ثبت نمی‌کند.
+  manuscript: ControlTune-JPC-manuscript.docx
+- damops
+  پوشه: damops-upload/برای-ثبت
+  وضعیت: needs_registration
+  مقصد: Journal of Water Resources Planning and Management (ASCE)
+  پورتال: https://www.editorialmanager.com/JRNWRENG/
+  یادداشت: JoH به‌خاطر impact رد شد. مقصد JWRPM. دوباره JoH با همان framing نفرستید.
+  manuscript: DamOps-JWRPM-manuscript.docx
+- gridguard
+  پوشه: gridguard-upload/برای-ثبت
+  وضعیت: needs_registration_after_framing_upgrade
+  مقصد: IEEE Access (power/AI)
+  پورتال: https://mc.manuscriptcentral.com/ieee-access
+  یادداشت: EPSR و AEI با همین framing ممنوع. مقصد IEEE Access / EPCS / IJEPES بعد از قاب تصمیم‌یار. داده: UCI شبیه‌سازی چهارگره — بدون PMU.
+  manuscript: GridGuard-IEEEAccess-manuscript.docx
+- hai-sentinel
+  پوشه: hai-sentinel-upload/برای-ثبت
+  وضعیت: needs_registration
+  مقصد: BMC Medical Informatics and Decision Making
+  پورتال: https://bmcmedinformdecismak.biomedcentral.com/
+  یادداشت: رد JIMH — به JIMH برنگردید. پک REALDATA برای میزبان جدید.
+  manuscript: HAI-Sentinel-REALDATA-manuscript.docx
+- ilift-3w
+  پوشه: ilift-upload/برای-ثبت
+  وضعیت: needs_registration
+  مقصد: Journal of Petroleum Science and Engineering
+  پورتال: https://www.editorialmanager.com/petrol/
+  یادداشت: GEOEN خارج از حوزه. مقصد JPSE / SPE / C&G petroleum ML.
+  manuscript: iLift-JPSE-manuscript.docx
+- ipind
+  پوشه: ipind-upload/برای-ثبت
+  وضعیت: withdraw_jmade_optional_then_ijp_subscription
+  مقصد: International Journal of Pharmaceutics (Subscription track)
+  پورتال: https://www.editorialmanager.com/ijpharm/
+  یادداشت: JMADE رد شد. APC نپردازید. قبل از مسیر IJP در صورت نیاز Withdraw از JMADE. نامه را خطاب به IJP کنید.
+  manuscript: IPIND-IJP-manuscript.docx
+- leakgraph
+  پوشه: leakgraph-upload/برای-ثبت
+  وضعیت: needs_registration
+  مقصد: Journal of Hydroinformatics
+  پورتال: https://www.editorialmanager.com/hydro/
+  یادداشت: Desk decline ENVSOFT. مقصد Hydroinformatics / Water Research. به ENVSOFT برنگردید.
+  manuscript: LeakGraph-Hydroinformatics-manuscript.docx
+- npp-hmi
+  پوشه: npp-hmi-upload/برای-ثبت
+  وضعیت: cleanup_portal_then_register_ane
+  مقصد: Annals of Nuclear Energy
+  پورتال: https://www.editorialmanager.com/anucene/
+  یادداشت: قبل از ثبت ANE: NED را Approve نکنید/حذف کنید؛ 02660 را Withdraw کنید. کاورلتر را به‌عنوان MS نفرستید.
+  manuscript: NPP-HMI-ANE-manuscript.docx
+- persian-discharge
+  پوشه: persian-discharge-upload/برای-ثبت
+  وضعیت: needs_registration
+  مقصد: Journal of Biomedical Semantics
+  پورتال: https://jbiomedsem.biomedcentral.com/
+  یادداشت: پک از منابع موجود
+- pgx-jimh
+  پوشه: pgx-jimh-upload/برای-ثبت
+  وضعیت: needs_registration
+  مقصد: Journal of Medical Systems
+  پورتال: https://www.editorialmanager.com/jmeds/
+  یادداشت: رد JIMH — به JIMH برنگردید. پک REALDATA برای میزبان جدید.
+  manuscript: PGx-Panel-REALDATA-manuscript.docx
+- smart-triage
+  پوشه: smart-triage-upload/برای-ثبت
+  وضعیت: needs_registration
+  مقصد: JMIR Medical Informatics
+  پورتال: https://medinform.jmir.org/
+  یادداشت: رد JIMH — به JIMH برنگردید. پک REALDATA برای میزبان جدید.
+  manuscript: SmartTriage-REALDATA-manuscript.docx
+- telecare
+  پوشه: telecare-upload/برای-ثبت
+  وضعیت: needs_registration
+  مقصد: Journal of Medical Systems
+  پورتال: https://www.editorialmanager.com/jmeds/
+  یادداشت: پک از منابع موجود
+
+════════════════════════════════════
+ج) بلاکر — manuscript کامل نیست
+════════════════════════════════════
+- mrna-delivery
+  پوشه: mrna-delivery-upload/برای-ثبت
+  وضعیت: blocker_missing_full_pack
+  مقصد: Journal of Controlled Release
+  پورتال: https://www.editorialmanager.com/jcr/
+  یادداشت: منبع manuscript کامل یافت نشد — بلاکر تا کلون ریپوی محصول
+- omicsguard
+  پوشه: omicsguard-upload/برای-ثبت
+  وضعیت: blocker_missing_manuscript
+  مقصد: Briefings in Bioinformatics (methods/software article)
+  پورتال: https://academic.oup.com/bib
+  یادداشت: به JPR به‌عنوان review برنگردید. قالب methods/software.
+- tumour-conformal
+  پوشه: tumour-conformal-upload/برای-ثبت
+  وضعیت: blocker_missing_full_pack
+  مقصد: Briefings in Bioinformatics
+  پورتال: https://academic.oup.com/bib
+  یادداشت: منبع manuscript کامل یافت نشد — بلاکر تا کلون ریپوی محصول
+- ward-census
+  پوشه: ward-census-upload/برای-ثبت
+  وضعیت: blocker_missing_full_pack
+  مقصد: Health Care Management Science
+  پورتال: https://link.springer.com/journal/10729
+  یادداشت: منبع manuscript کامل یافت نشد — بلاکر تا کلون ریپوی محصول
+
+════════════════════════════════════
+د) اقدامات پورتال (بدون پک علمی جدید)
+════════════════════════════════════
+جزئیات: portal-actions/00-اقدامات-پورتال-بدون-پک-علمی.txt

@@ -1,0 +1,4 @@
+HQCA — Journal of Molecular Graphics and Modelling (Sent Back)
+پورتال: https://www.editorialmanager.com/JMGM/
+اقدام: Edit submission در Submissions Sent Back to Author → تکمیل → Build PDF → Approve
+ایجنت mutate بدون تأیید شما انجام نمی‌دهد.

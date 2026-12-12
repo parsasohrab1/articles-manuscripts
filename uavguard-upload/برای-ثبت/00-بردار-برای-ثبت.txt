@@ -1,24 +1,4 @@
-وضعیت ۹ دسامبر ۲۰۲۶: هنوز Confirming Measurement نیست — باید ثبت شود (با MEAS-D-26-26460 قاطی نشود)
-
-UAVGuard — برای ثبت
-رد قبلی: ADVEI-D-26-14095 (Advanced Engineering Informatics، ۱ دسامبر ۲۰۲۶)
-دلیل رد: نوآوری کافی برای آن ژورنال نداشت.
-کار انجام‌شده: دست‌نوشته از pipeline و outputs/results.json ریپوی articles-UAVGuard نوشته شد.
-عددها: تشخیص ۰٫۹۳۲ (پنجره تصادفی) در برابر ۰٫۷۵۸ (ضبط دیده‌نشده)؛ یکی از سه شدت دقیقاً ۰؛
-نوع عیب ۰٫۹۲۹ به ۰٫۴۰۴؛ آستانهٔ فقط-سالم نرخ هشدار غلط را نگه نمی‌دارد (۱٫۰ در برابر هدف ۰٫۱).
-
-ژورنال مقصد: Measurement
-پورتال: https://www.editorialmanager.com/meas/
-نوع مقاله: Research paper
-توجه: مقالهٔ HydroGuard با شناسه MEAS-D-26-26460 همین ژورنال است و موضوع دیگری است. این فایل را به آن پرونده وصل نکن.
-
-قبل از Approve: ADVEI-D-26-14095 باید در پورتال بسته باشد و پیش‌نویس انتقال باز نماند.
-
-فایل‌ها:
-UAVGuard-Measurement-manuscript.docx
-cover-letter.docx  abstract.docx  highlights.docx  keywords.docx  declaration.docx
-figures/
-
-نویسنده: Mohammad Parsa Sohrabi
-وابستگی: Petro Pala Toos, Tehran, Iran
-ایمیل: oil.ms.sohrabi@gmail.com
+وضعیت 2026-12-12 12:28 Asia/Tehran
+UAVGuard — ثبت شده؛ ارسال مجدد نکنید
+شناسه: MEAS-D-26-26938 · Measurement
+این پوشه فقط آرشیو پک است.

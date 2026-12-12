@@ -1,0 +1,4 @@
+LeakGraph / WRENG-8084 — Sent Back
+پورتال: https://www.editorialmanager.com/JRNWRENG/
+اقدام: اصلاحات درخواستی → Build PDF → Approve
+پک علمی: leakgraph-upload/برای-ثبت (مسیر ژورنال جدا)

@@ -1,0 +1,15 @@
+به‌روز 2026-12-12 12:28 Asia/Tehran
+این موارد پک علمی جدید نمی‌خواهند — فقط اقدام پورتال (ایجنت ثبت/mutate بدون تأیید شما نمی‌کند):
+
+1) ControlTune JGGC-D-26-01308 → Withdraw در jggc سپس ثبت JPC با پک controltune-upload
+2) NPP NED Waiting Approval → Approve نکنید؛ Unsubmit/حذف
+3) NPP NETJOURNAL-D-26-02660 (عنوان Cover letter) → Withdraw
+4) Gas APEN-D-26-31176 → Decline all انتقال (JGSE ثبت شده)
+5) GridGuard یادآور AEI → Decline all
+6) Fuel Incomplete تکراری → حذف (اصل JFUE-D-26-16198 بماند)
+7) IJEPES LoadRecal Sent Back → فقط اگر انتقال عمدی؛ وگرنه رها (ENB-D-26-10856 ثبت است)
+8) JMGM HQCA Sent Back → Edit → Build PDF → Approve
+9) WRENG-8084 Sent Back → تکمیل اصلاحات
+10) EGYR Incomplete → حذف اگر تکراری 05440/41/42
+
+UAVGuard MEAS-D-26-26938 و CO2/Gas ثبت‌شده‌اند — ارسال مجدد نکنید.

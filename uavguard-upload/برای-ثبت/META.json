@@ -1,13 +1,15 @@
 {
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "email": "oil.ms.sohrabi@gmail.com",
   "id": "uavguard",
   "reject": "ADVEI-D-26-14095",
   "host": "Measurement",
   "portal": "https://www.editorialmanager.com/meas/",
-  "author": "Mohammad Parsa Sohrabi",
-  "affiliation": "Petro Pala Toos, Tehran, Iran",
-  "email": "oil.ms.sohrabi@gmail.com",
+  "portal_id": "MEAS-D-26-26938",
   "ms": "UAVGuard-Measurement-manuscript.docx",
-  "status": "needs_registration",
+  "status": "registered_ok_do_not_resubmit",
   "pickup_queue": false,
-  "note_fa": "تا ۹ دسامبر Confirming Measurement برای UAVGuard نیست (MEAS-D-26-26460 = HydroGuard). باید در Measurement ثبت شود. ایجنت پورتال ثبت نمی‌کند."
+  "updated": "2026-12-12 09:15 Asia/Tehran",
+  "note_fa": "ثبت شده MEAS-D-26-26938 — ارسال مجدد نکنید. با HydroGuard MEAS-D-26-26460 قاطی نشود."
 }

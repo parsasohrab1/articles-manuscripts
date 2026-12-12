@@ -1,132 +1,166 @@
-آدرس فایل‌های ثبت — به‌روز از Gmail تا ۹ دسامبر ۲۰۲۶، حدود ۱۷:۱۵ Asia/Tehran
+آدرس پک‌های ثبت — به‌روز 2026-12-12 12:29 Asia/Tehran
 نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
-ریشه: C:\Users\asus\Documents\companies\petro pala toos\AI\products\clones\articles-products-dev
-ایجنت ثبت پورتال نمی‌کند.
+ریپو: parsasohrab1/articles-manuscripts · شاخه cursor/rejected-packs-remediate-76a1
+ایجنت پورتال ثبت نمی‌کند.
 
 ════════════════════════════════════
-الف) ثبت‌شده — ارسال دوباره نکنید
+الف) ثبت‌شده — پک آرشیو؛ ارسال مجدد نکنید
 ════════════════════════════════════
-
-1) CO2StoP → International Journal of Greenhouse Gas Control
-   شناسه: JGGC-D-26-01307
-   تأیید: ۹ دسامبر ۲۰۲۶ (Confirming submission)
-   پوشه: co2-storage-upload\برای-ثبت
-   پورتال: https://www.editorialmanager.com/jggc/
-
-2) Gas offtake → Gas Science and Engineering
-   شناسه: JGSE-D-26-02603
-   تأیید: ۹ دسامبر ۲۰۲۶ ~۱۵:۱۸ Asia/Tehran
-   مبدأ رد: APEN-D-26-31176
-   پوشه: gas-apen-upload\برای-ثبت
-   پورتال: https://www.editorialmanager.com/jngse/  (Gas Science and Engineering EM)
-   اقدام باقی‌مانده: پیشنهاد انتقال APEN را Decline all کنید (یادآور ۸ دسامبر هنوز در Inbox است).
-
-3) IPIND → Materials & Design
-   شناسه: JMADE-D-26-08860
-   تأیید: ۹ دسامبر ۲۰۲۶ ~۱۵:۲۸ Asia/Tehran (Confirming + manuscript number assigned)
-   مبدأ: ADVEI-D-26-14005
-   پوشه مرجع: ipind-upload\برای-ثبت
-   پورتال: https://www.editorialmanager.com/JMADE/
-   هشدار هزینه: Materials & Design فقط Gold OA است (APC حدود ۳۷۵۰ دلار). پرداخت نکنید مگر صریحاً بخواهید.
-   اگر مسیر بدون APC می‌خواهید: قبل از پرداخت، JMADE را Withdraw کنید و در International Journal of Pharmaceutics فقط Subscription ثبت کنید (نامهٔ پوشه هنوز خطاب به JMADE است و برای IJP باید عوض شود).
-
-4) NPP-HMI → Nuclear Engineering and Technology
-   شناسه: NETJOURNAL-D-26-02604
-   تأیید: ۸ دسامبر ۲۰۲۶ (Confirming submission)
-   پوشه: npp-hmi-upload\برای-ثبت
-   Title page جدا: title-page.docx
-   پورتال درست: https://www.editorialmanager.com/netjournal/
-   هشدار: امروز ۹ دسامبر PDF در Nuclear Engineering and Design (ned) با عنوان/متن title-page (شامل NETJOURNAL-D-26-02604) Waiting for Approval است — ژورنال اشتباه/تکراری. Approve نکنید؛ Incomplete/پیش‌نویس NED را حذف یا Unsubmit کنید.
-
-ثبت‌شدهٔ قدیمی / تکراری نکن:
-- HVAC خارج ساعات کار → ENB-D-26-10852
-- بازکالیبراسیون بار (نسخه Energy & Buildings) → ENB-D-26-10856
-- HydroGuard هیدرولیک → MEAS-D-26-26460 (با UAVGuard قاطی نشود)
-- سه مقاله امیرطاها → EGYR-D-26-05440 / 05441 / 05442
+- co2store
+  پوشه: co2-storage-upload/برای-ثبت
+  وضعیت: registered_do_not_resubmit
+  مقصد: International Journal of Greenhouse Gas Control
+  پورتال: https://www.editorialmanager.com/jggc/
+  شناسه: JGGC-D-26-01307
+  یادداشت: ثبت شده — ارسال مجدد نکنید
+  manuscript: CO2StoP-IJGGC-manuscript.docx
+- gas-offtake
+  پوشه: gas-apen-upload/برای-ثبت
+  وضعیت: registered_do_not_resubmit
+  مقصد: Gas Science and Engineering
+  پورتال: https://www.editorialmanager.com/jngse/
+  شناسه: JGSE-D-26-02603
+  یادداشت: ثبت شده — Decline all انتقال APEN
+  manuscript: GasOfftake-GSE-manuscript.docx
+- uavguard
+  پوشه: uavguard-upload/برای-ثبت
+  وضعیت: registered_ok_do_not_resubmit
+  مقصد: Measurement
+  پورتال: https://www.editorialmanager.com/meas/
+  شناسه: MEAS-D-26-26938
+  یادداشت: ثبت شده MEAS-D-26-26938 — ارسال مجدد نکنید. با HydroGuard MEAS-D-26-26460 قاطی نشود.
+  manuscript: UAVGuard-Measurement-manuscript.docx
 
 ════════════════════════════════════
-ب) باید ثبت شوند (هنوز Confirming مقصد درست نیست / مسیر ناقص یا اشتباه)
+ب) آماده ثبت / پس از پیش‌نیاز پورتال
 ════════════════════════════════════
-
-1) UAVGuard — عیب پروانه پهپاد
-   مبدأ رد: ADVEI-D-26-14095
-   مقصد درست: Measurement — https://www.editorialmanager.com/meas/
-   وضعیت Gmail: هیچ Confirming برای عنوان Propeller-Fault/UAVGuard یافت نشد (فقط HydroGuard = MEAS-D-26-26460).
-   اقدام: ثبت تازه در Measurement با پک uavguard-upload\برای-ثبت
-   مهلت: فوری (صف کاربر)
-
-2) GridGuard — پایداری شبکه
-   مبدأ رد: ADVEI-D-26-13970 / ADVEI-D-26-14101 (همان عنوان)
-   مقصد درست: Electric Power Systems Research — https://www.editorialmanager.com/epsr/
-   وضعیت Gmail: Confirming برای EPSR نیست؛ Decision AEI + یادآور انتقال هنوز باز است.
-   اقدام: به AEI برنگردید؛ ثبت در EPSR با پک gridguard-upload\برای-ثبت
-   مهلت: فوری (صف کاربر)
-   یادداشت رد AEI: در حوزه عمومی مجله است ولی نوآوری کافی برای مخاطب Informatics ندارد.
-
-3) ControlTune — تنظیم PI
-   مبدأ رد: ADVEI-D-26-14089
-   مقصد درست: Journal of Process Control — https://www.editorialmanager.com/jprocont/
-   وضعیت Gmail: به‌اشتباه Confirming در IJGGC با شناسه JGGC-D-26-01308 (۹ دسامبر ~۱۵:۰۵ Asia/Tehran)
-   اقدام: ۱) Withdraw / Unsubmit شناسه JGGC-D-26-01308 در jggc  ۲) ثبت تازه در jprocont با پک controltune-upload\برای-ثبت (اصلاح علمی ۹ دسامبر در دست‌نوشته اعمال شده)
-   مهلت: فوری — قبل از شروع داوری IJGGC روی مقالهٔ نامرتبط
+- barekat-crmethods
+  پوشه: barekat-genomics-upload/برای-ثبت
+  وضعیت: needs_registration
+  مقصد: BMC Genomics
+  پورتال: https://bmcgenomics.biomedcentral.com/
+- claimsguard
+  پوشه: claimsguard-upload/برای-ثبت
+  وضعیت: needs_registration
+  مقصد: Journal of Medical Systems
+  پورتال: https://www.editorialmanager.com/jmeds/
+  یادداشت: رد JIMH — به JIMH برنگردید. پک REALDATA برای میزبان جدید.
+  manuscript: ClaimsGuard-REALDATA-manuscript.docx
+- controltune
+  پوشه: controltune-upload/برای-ثبت
+  وضعیت: withdraw_jggc_then_register_jpc
+  مقصد: Journal of Process Control
+  پورتال: https://www.editorialmanager.com/jprocont/
+  شناسه: JGGC-D-26-01308
+  یادداشت: JGGC-D-26-01308 ژورنال اشتباه — ابتدا Withdraw در jggc سپس ثبت در jprocont. اصلاح علمی در پک است. ایجنت پورتال ثبت نمی‌کند.
+  manuscript: ControlTune-JPC-manuscript.docx
+- damops
+  پوشه: damops-upload/برای-ثبت
+  وضعیت: needs_registration
+  مقصد: Journal of Water Resources Planning and Management (ASCE)
+  پورتال: https://www.editorialmanager.com/JRNWRENG/
+  یادداشت: JoH به‌خاطر impact رد شد. مقصد JWRPM. دوباره JoH با همان framing نفرستید.
+  manuscript: DamOps-JWRPM-manuscript.docx
+- gridguard
+  پوشه: gridguard-upload/برای-ثبت
+  وضعیت: needs_registration_after_framing_upgrade
+  مقصد: IEEE Access (power/AI)
+  پورتال: https://mc.manuscriptcentral.com/ieee-access
+  یادداشت: EPSR و AEI با همین framing ممنوع. مقصد IEEE Access / EPCS / IJEPES بعد از قاب تصمیم‌یار. داده: UCI شبیه‌سازی چهارگره — بدون PMU.
+  manuscript: GridGuard-IEEEAccess-manuscript.docx
+- hai-sentinel
+  پوشه: hai-sentinel-upload/برای-ثبت
+  وضعیت: needs_registration
+  مقصد: BMC Medical Informatics and Decision Making
+  پورتال: https://bmcmedinformdecismak.biomedcentral.com/
+  یادداشت: رد JIMH — به JIMH برنگردید. پک REALDATA برای میزبان جدید.
+  manuscript: HAI-Sentinel-REALDATA-manuscript.docx
+- ilift-3w
+  پوشه: ilift-upload/برای-ثبت
+  وضعیت: needs_registration
+  مقصد: Journal of Petroleum Science and Engineering
+  پورتال: https://www.editorialmanager.com/petrol/
+  یادداشت: GEOEN خارج از حوزه. مقصد JPSE / SPE / C&G petroleum ML.
+  manuscript: iLift-JPSE-manuscript.docx
+- ipind
+  پوشه: ipind-upload/برای-ثبت
+  وضعیت: withdraw_jmade_optional_then_ijp_subscription
+  مقصد: International Journal of Pharmaceutics (Subscription track)
+  پورتال: https://www.editorialmanager.com/ijpharm/
+  یادداشت: JMADE رد شد. APC نپردازید. قبل از مسیر IJP در صورت نیاز Withdraw از JMADE. نامه را خطاب به IJP کنید.
+  manuscript: IPIND-IJP-manuscript.docx
+- omicsguard
+  پوشه: omicsguard-upload/برای-ثبت
+  وضعیت: needs_registration
+  مقصد: Briefings in Bioinformatics (methods/software)
+  پورتال: https://mc.manuscriptcentral.com/bib
+  manuscript: OmicsGuard-BIB-manuscript.docx
+  یادداشت: JPR رد — review نفرستید؛ نامه/چکیده الگو
+- leakgraph
+  پوشه: leakgraph-upload/برای-ثبت
+  وضعیت: needs_registration
+  مقصد: Journal of Hydroinformatics
+  پورتال: https://www.editorialmanager.com/hydro/
+  یادداشت: Desk decline ENVSOFT. مقصد Hydroinformatics / Water Research. به ENVSOFT برنگردید.
+  manuscript: LeakGraph-Hydroinformatics-manuscript.docx
+- npp-hmi
+  پوشه: npp-hmi-upload/برای-ثبت
+  وضعیت: cleanup_portal_then_register_ane
+  مقصد: Annals of Nuclear Energy
+  پورتال: https://www.editorialmanager.com/anucene/
+  یادداشت: قبل از ثبت ANE: NED را Approve نکنید/حذف کنید؛ 02660 را Withdraw کنید. کاورلتر را به‌عنوان MS نفرستید.
+  manuscript: NPP-HMI-ANE-manuscript.docx
+- persian-discharge
+  پوشه: persian-discharge-upload/برای-ثبت
+  وضعیت: needs_registration
+  مقصد: Journal of Biomedical Semantics
+  پورتال: https://jbiomedsem.biomedcentral.com/
+  یادداشت: پک از منابع موجود
+- pgx-jimh
+  پوشه: pgx-jimh-upload/برای-ثبت
+  وضعیت: needs_registration
+  مقصد: Journal of Medical Systems
+  پورتال: https://www.editorialmanager.com/jmeds/
+  یادداشت: رد JIMH — به JIMH برنگردید. پک REALDATA برای میزبان جدید.
+  manuscript: PGx-Panel-REALDATA-manuscript.docx
+- smart-triage
+  پوشه: smart-triage-upload/برای-ثبت
+  وضعیت: needs_registration
+  مقصد: JMIR Medical Informatics
+  پورتال: https://medinform.jmir.org/
+  یادداشت: رد JIMH — به JIMH برنگردید. پک REALDATA برای میزبان جدید.
+  manuscript: SmartTriage-REALDATA-manuscript.docx
+- telecare
+  پوشه: telecare-upload/برای-ثبت
+  وضعیت: needs_registration
+  مقصد: Journal of Medical Systems
+  پورتال: https://www.editorialmanager.com/jmeds/
+  یادداشت: پک از منابع موجود
 
 ════════════════════════════════════
-ج) باید اصلاح / تکمیل شوند (Sent Back، Incomplete، Approve، Decline، ژورنال اشتباه)
+ج) بلاکر — manuscript کامل نیست
 ════════════════════════════════════
-
-1) ControlTune — JGGC-D-26-01308 ژورنال اشتباه
-   اقدام: Withdraw در https://www.editorialmanager.com/jggc/ سپس ثبت در jprocont
-   مهلت: فوری
-
-2) NPP — پیش‌نویس اشتباه در Nuclear Engineering and Design
-   ایمیل: Your PDF has been built and requires approval (۹ دسامبر ~۱۶:۵۵ Asia/Tehran)
-   پورتال اشتباه: https://www.editorialmanager.com/ned/
-   محتوا: title-page مربوط به NET (شماره NETJOURNAL-D-26-02604 داخل PDF)
-   اقدام: Approve نکنید؛ از پوشه Waiting for Author's Approval در NED حذف/Unsubmit کنید. مسیر اصلی همان NETJOURNAL-D-26-02604 است.
-   مهلت: فوری (قبل از Approve اتفاقی)
-
-3) بازکالیبراسیون بار — International Journal of Electrical Power & Energy Systems
-   عنوان: Which Recalibration Keeps Day-Ahead Load Prediction Intervals Reliable? …
-   ایمیل: Submission … requires action (۹ دسامبر ~۱۶:۴۶ Asia/Tehran)
-   پوشه: Submissions Sent Back to Author در https://www.editorialmanager.com/IJEPES/
-   اقدام: Edit submission → تکمیل انتقال/نظرات فنی → Build PDF → Approve
-   توجه: ENB-D-26-10856 قبلاً ثبت شده؛ این مسیر انتقال/تکمیل جداست — فقط اگر انتقال عمدی است ادامه دهید.
-   مهلت: فوری (Sent Back بدون مهلت ثابت؛ تأخیر = حذف از صف)
-
-4) HQCA — Journal of Molecular Graphics and Modelling
-   عنوان: HQCA: A Hybrid Quantum-Classical Simulator …
-   ایمیل: Submission … requires action (۹ دسامبر ~۱۶:۵۰ Asia/Tehran)
-   پوشه: Submissions Sent Back to Author در https://www.editorialmanager.com/JMGM/
-   اقدام: Edit submission → تکمیل → Build PDF → Approve
-   مهلت: فوری
-
-5) Fuel — Incomplete (پروپان آمریکا)
-   عنوان: Short-term forecasting of United States propane supply to market…
-   ایمیل Incomplete + Reminder: ۹ دسامبر ۲۰۲۶
-   پوشه: Incomplete Submissions در https://www.editorialmanager.com/JFUE/
-   اقدام: تکمیل ثبت یا حذف پیش‌نویس تکراری
-   مهلت: حذف خودکار ۹۰ روز پس از شروع Incomplete (متن ایمیل Fuel)
-
-6) APEN — پیشنهاد انتقال گاز
-   عنوان Gas offtake؛ یادآور انتقال ۸ دسامبر
-   اقدام: چون JGSE-D-26-02603 ثبت شد → Decline all روی پیشنهاد APEN
-   مهلت: تا انقضای لینک انتقال (یادآورها فعال‌اند)
-
-7) IPIND — پرداخت OA
-   شناسه JMADE-D-26-08860 ثبت شده است.
-   اقدام: پرداخت APC نکنید؛ اگر IJP Subscription می‌خواهید قبل از پرداخت Withdraw از JMADE
-   مهلت: قبل از هر Approve/پرداخت هزینه‌دار
+- mrna-delivery
+  پوشه: mrna-upload/برای-ثبت
+  وضعیت: stub_missing_word_manuscript
+  مقصد: Journal of Controlled Release
+  پورتال: https://www.editorialmanager.com/jconrel/
+  یادداشت: فقط ADVEI-D-26-13657.pdf — Word بازنویسی‌شده لازم
+- tumour-conformal
+  پوشه: tumour-upload/برای-ثبت
+  وضعیت: stub_missing_word_manuscript
+  مقصد: Briefings in Bioinformatics
+  پورتال: https://mc.manuscriptcentral.com/bib
+  یادداشت: ADVEI-D-26-14021.pdf؛ نسخه Word: omicsguard-upload مرتبط — بازنویسی خطاب AEI
+- ward-census
+  پوشه: ward-census-upload/برای-ثبت
+  وضعیت: stub_missing_word_manuscript
+  مقصد: BMC Health Services Research
+  پورتال: https://www.editorialmanager.com/bmchess/
+  یادداشت: ADVEI-D-26-13653.pdf؛ Decline انتقال AEI ترجیح دهید
 
 ════════════════════════════════════
-د) وضعیت هفت پک remap (برای ایجنت — صف خودکار)
+د) اقدامات پورتال (بدون پک علمی جدید)
 ════════════════════════════════════
-هفت پک زیر را دوباره در صف «آماده‌سازی پک ثبت» نگذارید مگر کاربر صریحاً بخواهد.
-ثبت پورتال توسط ایجنت ممنوع است.
-
-1. ControlTune — مقصد JPC؛ JGGC-D-26-01308 اشتباه است → Withdraw + ثبت JPC | پوشه: controltune-upload\برای-ثبت
-2. UAVGuard — هنوز Confirming Measurement نیست → باید ثبت شود | پوشه: uavguard-upload\برای-ثبت
-3. GridGuard — هنوز Confirming EPSR نیست → باید ثبت شود | پوشه: gridguard-upload\برای-ثبت
-4. CO2StoP — ثبت شد JGGC-D-26-01307 | پوشه: co2-storage-upload\برای-ثبت
-5. IPIND — ثبت شد JMADE-D-26-08860؛ پرداخت OA نکنید / گزینه IJP Subscription | پوشه: ipind-upload\برای-ثبت
-6. Gas — ثبت شد JGSE-D-26-02603؛ Decline انتقال APEN | پوشه: gas-apen-upload\برای-ثبت
-7. NPP-HMI — ثبت شد NETJOURNAL-D-26-02604؛ پیش‌نویس NED را Approve نکنید | پوشه: npp-hmi-upload\برای-ثبت
+جزئیات: portal-actions/00-اقدامات-پورتال-بدون-پک-علمی.txt
+همچنین: portal-actions/hqca-jmgm.txt · loadrecal-ijepes.txt · fuel-incomplete.txt · wreng-8084.txt · egyr-incomplete.txt
