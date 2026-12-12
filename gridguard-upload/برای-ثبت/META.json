@@ -31,19 +31,22 @@
   "trl_note": "TRL 5 simulator-relevant environment on UCI four-node data; not field PMU/SCADA",
   "dataset": "UCI Electrical Grid Stability Simulated Data (DOI 10.24432/C5PG66)",
   "pickup_queue": false,
+  "product_repo": "https://github.com/parsasohrab1/articles-GridGuard/tree/trl5-mature",
+  "source_pack": "/agent/repos/_reject-mature-5/articles-GridGuard/pack",
+  "executed_by": "AI agent",
+  "updated": "2026-12-12 Asia/Tehran",
   "remediations_applied": [
     "Retarget primary host to IEEE Access (power/AI decision-support framing)",
     "Strengthen Introduction/Discussion engineering triage policy wording",
-    "Class-conditional metrics from mature outputs/results.json unchanged",
-    "Honest TRL limit documented per docs/TRL.md"
+    "Synced results.json from trl5-mature product branch (slice B)",
+    "IEEE Access cover emphasises triage policy + honest TRL limit",
+    "Honest TRL limit documented per docs/TRL.md",
+    "Decline AEI/EPSR same framing"
   ],
-  "source_pack": "/agent/repos/_reject-mature-5/articles-GridGuard/pack",
-  "updated": "2026-12-12 12:57 Asia/Tehran",
   "technical_upgrade_slice_a": [
     "Kept IEEE Access decision-support framing",
     "Reconfirmed honest TRL5-simulator / not field PMU claim",
     "Do not resubmit EPSR or AEI same framing; Decline AEI transfers"
   ],
-  "product_repo_note": "articles-GridGuard shallow clone empty of results; pack numbers from existing mature pack/results already in manuscript",
-  "executed_by": "AI agent"
+  "slice_b_note": "Synced outputs/results.json from articles-GridGuard@trl5-mature"
 }

@@ -2,21 +2,10 @@
   "reject_journal": "Advances in Water Resources",
   "reject_id": "ADWR-D-26-02170",
   "reason": "applied work does not fit fundamental journal scope",
-  "host": "Journal of Hydrologic Engineering (ASCE)",
-  "remediation": [
-    "Frame as hydrologic engineering reporting, not fundamental theory",
-    "Keep measured gauge/flow-state tables",
-    "Six figures from ADWR measured numbers",
-    "Affiliation Petro Pala Toos"
-  ],
-  "figs": [
-    "f1.png",
-    "f2.png",
-    "f3.png",
-    "f4.png",
-    "f5.png",
-    "f6.png"
-  ],
-  "ms": "20-adwr-jhe-REALDATA-manuscript.docx",
-  "fully_registered": false
+  "host": "Journal of Hydrology (registered HYDROL90703)",
+  "status": "registered_do_not_resubmit",
+  "ms": "HydroGate-JoH-REALDATA-manuscript.docx",
+  "pack": "hydrogate-upload/برای-ثبت",
+  "note": "20-adwr-jhe stub superseded; use JoH REALDATA MS",
+  "executed_by": "AI agent"
 }

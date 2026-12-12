@@ -1,0 +1,8 @@
+hvac — برای ثبت
+مقصد: BSERT
+پورتال: https://mc.manuscriptcentral.com/bsert
+پوشه: hvac-upload/برای-ثبت
+manuscript: HVAC-BSERT-manuscript.docx
+وضعیت: ready_to_register
+ممنوع: ENB با framing قبلی
+اجرا: AI agent
