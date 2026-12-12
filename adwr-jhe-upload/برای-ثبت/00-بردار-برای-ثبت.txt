@@ -1,0 +1,10 @@
+برداشت برای ثبت — adwr-jhe → Journal of Hydrologic Engineering (ASCE)
+فایل اصلی: ADWR-JHE-streamflow-coverage-manuscript.docx
+پورتال: https://ascelibrary.org/journal/jhyeff
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Petro Pala Toos, Tehran, Iran
+TRL4 — public USGS daily discharge (120 gauges); numbers from prior ADWR-D-26-02170 empirical run retained; rewritten for hydrologic engineering practice after ADWR out-of-scope reject. Sibling HydroGate gating paper is active at Journal of Hydrology (HYDROL90703) — different framing; do not dual-submit the same study.
+پیش‌نیاز کاربر: Do not resubmit ADWR. Do not dual-submit with HydroGate HYDROL90703. Register at JHE as applied hydrologic-engineering paper.
+شکاف باقی: Optional: add precipitation/snow forcing and LSTM baseline in a follow-up.
+ایجنت پورتال ثبت نمی‌کند.
+به‌روز: 2026-12-12 15:28 Asia/Tehran

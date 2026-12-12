@@ -1,0 +1,84 @@
+{
+  "updated": "2026-12-12 15:28 Asia/Tehran",
+  "shard": "A",
+  "built": [
+    {
+      "slug": "adwr-jhe",
+      "title": "Where Do Conformal Streamflow Forecast Intervals Fail? Gauge-Level and Flow-State Coverage on 120 USGS Gauges",
+      "host": "Journal of Hydrologic Engineering (ASCE)",
+      "portal": "https://ascelibrary.org/journal/jhyeff",
+      "pack": "adwr-jhe-upload/برای-ثبت",
+      "files": 8,
+      "trl_note": "TRL4 — public USGS daily discharge (120 gauges); numbers from prior ADWR-D-26-02170 empirical run retained; rewritten for hydrologic engineering practice after ADWR out-of-scope reject. Sibling HydroGate gating paper is active at Journal of Hydrology (HYDROL90703) — different framing; do not dual-submit the same study.",
+      "pre_steps": "Do not resubmit ADWR. Do not dual-submit with HydroGate HYDROL90703. Register at JHE as applied hydrologic-engineering paper.",
+      "gaps": "Optional: add precipitation/snow forcing and LSTM baseline in a follow-up.",
+      "justify": "ADWR declined the work as applied rather than fundamental. JHE is the practice-facing ASCE hydrology journal for gauge-level coverage diagnostics operators can use.",
+      "status": "pack_ready"
+    },
+    {
+      "slug": "avguard",
+      "title": "What Share of Field Values Stated by a Language Model Match the NTSB Record? A Sample of Public Occurrence Narratives",
+      "host": "Safety Science",
+      "portal": "https://www.editorialmanager.com/safsci/",
+      "pack": "avguard-upload/برای-ثبت",
+      "files": 17,
+      "trl_note": "TRL4 — public NTSB pre-2008 narratives (sample of 200) plus full-database verifier outputs in results.json from articles-avguard-grounding; no operational ATC claims.",
+      "pre_steps": "No active journal submission found in Gmail for this framing.",
+      "gaps": "Confirm repository visibility before submission; larger LLM comparison optional.",
+      "justify": "Safety Science publishes empirical aviation-safety methods. The work audits LLM-stated facts against NTSB structured fields — a safety assurance question, not a new aircraft model.",
+      "status": "pack_ready"
+    },
+    {
+      "slug": "eign-methanol",
+      "title": "Predictive Monitoring of Reformer Tube Creep and Methanol Catalyst Degradation: Generic Methods for Natural Gas to Methanol Plants",
+      "host": "Chemical Engineering Research and Design",
+      "portal": "https://www.editorialmanager.com/cherd/",
+      "pack": "eign-methanol-upload/برای-ثبت",
+      "files": 9,
+      "trl_note": "TRL3 — design/methods paper on simulated single-train data only; all MAPE/warning numbers are design targets from requirements, not plant-measured results. No client-confidential Apadana data disclosed.",
+      "pre_steps": "VERIFY EIGN-2027 conference manuscript/abstract status before journal full-paper submit; if conference paper is under review, wait for dual-publication clearance.",
+      "gaps": "Needs ≥2 years plant history with UT tube inspections and catalyst activity trends before TRL4/5 claims.",
+      "justify": "ChERD fits process monitoring design studies. Framed as methods/design with explicit TRL3 honesty rather than a field-validated performance paper.",
+      "status": "pack_ready"
+    },
+    {
+      "slug": "inescape",
+      "title": "INEsCape: An Open-Source AI Platform for Esophageal Cancer Risk Prediction and Clinical Decision Support, with a Pre-Registered Retrospective Validation of its Prognostic Module",
+      "host": "Artificial Intelligence in Medicine",
+      "portal": "https://www.editorialmanager.com/aiim/",
+      "pack": "inescape-upload/برای-ثبت",
+      "files": 17,
+      "trl_note": "TRL5 (software-adapted, retrospective) for the prognostic Cox module — leave-one-cohort-out on TCGA-ESCA / GSE53624 / ICGC-ESCC (n=391), all 8 pre-registered criteria passed (pooled C-index 0.616 [0.572–0.659]). Other platform modules remain lower TRL / synthetic.",
+      "pre_steps": "AIMed Global Forum 2027 abstract is under_review (Gmail successful submission 2026-10-13). Confirm AIMed dual-publication policy before journal full-paper submit; journal pack expands the validated prognostic study.",
+      "gaps": "Model not clearly better than AJCC stage alone (post-hoc ΔC +0.017, CI crosses 0). Prospective clinical validation not done.",
+      "justify": "AIIM fits clinical AI platforms with real multi-cohort validation. Distinct from blocked NPP/HMI nuclear work and from user-registered medical packs.",
+      "status": "pack_ready"
+    },
+    {
+      "slug": "lnp-stereo",
+      "title": "Stereochemistry-Aware Representations for Predicting Lipid-Nanoparticle Transfection: A Preliminary Study on Cis/Trans Lipids",
+      "host": "Journal of Chemical Information and Modeling",
+      "portal": "https://pubs.acs.org/journal/jcisd8",
+      "pack": "lnp-stereo-upload/برای-ثبت",
+      "files": 9,
+      "trl_note": "TRL3–4 preliminary — single-seed stereo-aware Morgan RF transfer from AGILE-style public lipids to a cis/trans library (author-reported RMSE 2.24→1.83; Spearman 0.50→0.58). Multi-seed CIs, GNN/ChemBERTa, and matched isomer pairs not yet measured in this environment. Distinct from blocked IPIND / JMADE transfection platform paper.",
+      "pre_steps": "AiMH 2027 abstract deadline 2027-02-28 (ثبت خلاصه). Journal full paper only after confirming no conflicting full-paper submission and attorney review of stereo featurisation vs patent claims.",
+      "gaps": "Repeat ≥10 seeds with CIs; matched cis/trans pairs; GNN baselines.",
+      "justify": "JCIM is the natural home for fingerprint/representation ablations on public chemistry data. Avoids IJP (IPIND target) and Materials & Design (IPIND reject).",
+      "status": "pack_ready"
+    },
+    {
+      "slug": "spe-routing",
+      "title": "Adaptive Multi-Criteria Data Routing for Heterogeneous Oil & Gas Field Telecom: A Design Study",
+      "host": "Journal of Petroleum Exploration and Production Technology",
+      "portal": "https://link.springer.com/journal/13202",
+      "pack": "spe-routing-upload/برای-ثبت",
+      "files": 9,
+      "trl_note": "TRL3 — architecture/design paper. SPE OE 2027 abstract text contained simulated uptime/cost figures; those are NOT treated as measured evidence here (articles-adaptive-data-routing-og-telecom has README only). All performance numbers marked as design targets.",
+      "pre_steps": "VERIFY SPE Offshore Europe 2027 abstract status (registry: ثبت خلاصه). Prefer journal full paper after conference decision or with SPE dual-publication clearance. Do not claim field-measured 99.97% uptime / 40% cost cut without runnable evidence.",
+      "gaps": "Runnable simulator + public/synthetic link traces with CIs required for TRL4.",
+      "justify": "JPEPT accepts petroleum digitalisation design studies. Keeps SPE Journal path open after OE 2027; avoids JPSE (user-registered iLift).",
+      "status": "pack_ready"
+    }
+  ]
+}

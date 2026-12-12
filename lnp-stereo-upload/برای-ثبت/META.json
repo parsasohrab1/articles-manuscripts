@@ -1,0 +1,20 @@
+{
+  "id": "lnp-stereo",
+  "host": "Journal of Chemical Information and Modeling",
+  "portal": "https://pubs.acs.org/journal/jcisd8",
+  "ms": "LNP-Stereo-transfection-manuscript.docx",
+  "status": "pack_ready",
+  "affiliation": "Parsa International Group, Istanbul, Türkiye",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "trl_note": "TRL3–4 preliminary — single-seed stereo-aware Morgan RF transfer from AGILE-style public lipids to a cis/trans library (author-reported RMSE 2.24→1.83; Spearman 0.50→0.58). Multi-seed CIs, GNN/ChemBERTa, and matched isomer pairs not yet measured in this environment. Distinct from blocked IPIND / JMADE transfection platform paper.",
+  "justify": "JCIM is the natural home for fingerprint/representation ablations on public chemistry data. Avoids IJP (IPIND target) and Materials & Design (IPIND reject).",
+  "pre_steps": "AiMH 2027 abstract deadline 2027-02-28 (ثبت خلاصه). Journal full paper only after confirming no conflicting full-paper submission and attorney review of stereo featurisation vs patent claims.",
+  "gaps": "Repeat ≥10 seeds with CIs; matched cis/trans pairs; GNN baselines.",
+  "built_for": "remaining-packs-dec12-shard-A",
+  "shard": "A",
+  "updated": "2026-12-12 15:28 Asia/Tehran",
+  "executed_by": "AI agent",
+  "product_repo": "https://github.com/parsasohrab1/barekat-gen-therapy",
+  "article_type": "preliminary_methods"
+}

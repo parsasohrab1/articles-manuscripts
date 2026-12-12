@@ -1,0 +1,21 @@
+{
+  "id": "inescape",
+  "host": "Artificial Intelligence in Medicine",
+  "portal": "https://www.editorialmanager.com/aiim/",
+  "ms": "INEsCape-prognostic-validation-manuscript.docx",
+  "status": "pack_ready",
+  "affiliation": "Parsa International Group, Istanbul, Türkiye · Petro Pala Toos",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "trl_note": "TRL5 (software-adapted, retrospective) for the prognostic Cox module — leave-one-cohort-out on TCGA-ESCA / GSE53624 / ICGC-ESCC (n=391), all 8 pre-registered criteria passed (pooled C-index 0.616 [0.572–0.659]). Other platform modules remain lower TRL / synthetic.",
+  "justify": "AIIM fits clinical AI platforms with real multi-cohort validation. Distinct from blocked NPP/HMI nuclear work and from user-registered medical packs.",
+  "pre_steps": "AIMed Global Forum 2027 abstract is under_review (Gmail successful submission 2026-10-13). Confirm AIMed dual-publication policy before journal full-paper submit; journal pack expands the validated prognostic study.",
+  "gaps": "Model not clearly better than AJCC stage alone (post-hoc ΔC +0.017, CI crosses 0). Prospective clinical validation not done.",
+  "built_for": "remaining-packs-dec12-shard-A",
+  "shard": "A",
+  "updated": "2026-12-12 15:28 Asia/Tehran",
+  "executed_by": "AI agent",
+  "source_manuscript": "inescape-prognostic-validation/inescape-prognostic-validation-manuscript.docx",
+  "product_repo": "https://github.com/parsasohrab1/Intelligent-software-for-diagnosing-and-treating-esophageal-cancer",
+  "aimed_status": "abstract_under_review_2026-10-13"
+}

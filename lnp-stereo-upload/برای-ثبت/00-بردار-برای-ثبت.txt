@@ -1,0 +1,10 @@
+برداشت برای ثبت — lnp-stereo → Journal of Chemical Information and Modeling
+فایل اصلی: LNP-Stereo-transfection-manuscript.docx
+پورتال: https://pubs.acs.org/journal/jcisd8
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Parsa International Group, Istanbul, Türkiye
+TRL3–4 preliminary — single-seed stereo-aware Morgan RF transfer from AGILE-style public lipids to a cis/trans library (author-reported RMSE 2.24→1.83; Spearman 0.50→0.58). Multi-seed CIs, GNN/ChemBERTa, and matched isomer pairs not yet measured in this environment. Distinct from blocked IPIND / JMADE transfection platform paper.
+پیش‌نیاز کاربر: AiMH 2027 abstract deadline 2027-02-28 (ثبت خلاصه). Journal full paper only after confirming no conflicting full-paper submission and attorney review of stereo featurisation vs patent claims.
+شکاف باقی: Repeat ≥10 seeds with CIs; matched cis/trans pairs; GNN baselines.
+ایجنت پورتال ثبت نمی‌کند.
+به‌روز: 2026-12-12 15:28 Asia/Tehran

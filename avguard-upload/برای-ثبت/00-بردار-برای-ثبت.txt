@@ -1,0 +1,10 @@
+برداشت برای ثبت — avguard → Safety Science
+فایل اصلی: AvGuard-NTSB-claims-manuscript.docx
+پورتال: https://www.editorialmanager.com/safsci/
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Parsa International Group, Istanbul, Türkiye · Petro Pala Toos
+TRL4 — public NTSB pre-2008 narratives (sample of 200) plus full-database verifier outputs in results.json from articles-avguard-grounding; no operational ATC claims.
+پیش‌نیاز کاربر: No active journal submission found in Gmail for this framing.
+شکاف باقی: Confirm repository visibility before submission; larger LLM comparison optional.
+ایجنت پورتال ثبت نمی‌کند.
+به‌روز: 2026-12-12 15:28 Asia/Tehran

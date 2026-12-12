@@ -1,0 +1,20 @@
+{
+  "id": "avguard",
+  "host": "Safety Science",
+  "portal": "https://www.editorialmanager.com/safsci/",
+  "ms": "AvGuard-NTSB-claims-manuscript.docx",
+  "status": "pack_ready",
+  "affiliation": "Parsa International Group, Istanbul, Türkiye · Petro Pala Toos",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "trl_note": "TRL4 — public NTSB pre-2008 narratives (sample of 200) plus full-database verifier outputs in results.json from articles-avguard-grounding; no operational ATC claims.",
+  "justify": "Safety Science publishes empirical aviation-safety methods. The work audits LLM-stated facts against NTSB structured fields — a safety assurance question, not a new aircraft model.",
+  "pre_steps": "No active journal submission found in Gmail for this framing.",
+  "gaps": "Confirm repository visibility before submission; larger LLM comparison optional.",
+  "built_for": "remaining-packs-dec12-shard-A",
+  "shard": "A",
+  "updated": "2026-12-12 15:28 Asia/Tehran",
+  "executed_by": "AI agent",
+  "source_manuscript": "avguard-ntsb-claims/avguard-ntsb-claims-manuscript.docx",
+  "product_repo": "https://github.com/parsasohrab1/articles-avguard-grounding"
+}

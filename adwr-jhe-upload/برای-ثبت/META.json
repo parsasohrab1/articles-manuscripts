@@ -1,0 +1,19 @@
+{
+  "id": "adwr-jhe",
+  "host": "Journal of Hydrologic Engineering (ASCE)",
+  "portal": "https://ascelibrary.org/journal/jhyeff",
+  "ms": "ADWR-JHE-streamflow-coverage-manuscript.docx",
+  "status": "pack_ready",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "trl_note": "TRL4 — public USGS daily discharge (120 gauges); numbers from prior ADWR-D-26-02170 empirical run retained; rewritten for hydrologic engineering practice after ADWR out-of-scope reject. Sibling HydroGate gating paper is active at Journal of Hydrology (HYDROL90703) — different framing; do not dual-submit the same study.",
+  "justify": "ADWR declined the work as applied rather than fundamental. JHE is the practice-facing ASCE hydrology journal for gauge-level coverage diagnostics operators can use.",
+  "pre_steps": "Do not resubmit ADWR. Do not dual-submit with HydroGate HYDROL90703. Register at JHE as applied hydrologic-engineering paper.",
+  "gaps": "Optional: add precipitation/snow forcing and LSTM baseline in a follow-up.",
+  "built_for": "remaining-packs-dec12-shard-A",
+  "shard": "A",
+  "updated": "2026-12-12 15:28 Asia/Tehran",
+  "executed_by": "AI agent",
+  "source": "ADWR-D-26-02170.pdf text retargeted to JHE"
+}

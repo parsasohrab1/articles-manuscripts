@@ -1,0 +1,10 @@
+برداشت برای ثبت — inescape → Artificial Intelligence in Medicine
+فایل اصلی: INEsCape-prognostic-validation-manuscript.docx
+پورتال: https://www.editorialmanager.com/aiim/
+نویسنده: Mohammad Parsa Sohrabi · oil.ms.sohrabi@gmail.com
+وابستگی: Parsa International Group, Istanbul, Türkiye · Petro Pala Toos
+TRL5 (software-adapted, retrospective) for the prognostic Cox module — leave-one-cohort-out on TCGA-ESCA / GSE53624 / ICGC-ESCC (n=391), all 8 pre-registered criteria passed (pooled C-index 0.616 [0.572–0.659]). Other platform modules remain lower TRL / synthetic.
+پیش‌نیاز کاربر: AIMed Global Forum 2027 abstract is under_review (Gmail successful submission 2026-10-13). Confirm AIMed dual-publication policy before journal full-paper submit; journal pack expands the validated prognostic study.
+شکاف باقی: Model not clearly better than AJCC stage alone (post-hoc ΔC +0.017, CI crosses 0). Prospective clinical validation not done.
+ایجنت پورتال ثبت نمی‌کند.
+به‌روز: 2026-12-12 15:28 Asia/Tehran
