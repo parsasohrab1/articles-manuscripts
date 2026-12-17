@@ -1,9 +1,39 @@
 {
-  "id": "GEOEN47559",
-  "reject": "GEOEN47559",
-  "status": "registered_do_not_resubmit",
-  "portal_id": "EGYR-D-26-05440",
-  "host": "Energy Reports",
-  "executed_by": "AI agent",
-  "updated": "2026-12-12 Asia/Tehran"
+  "record_key": "eorscreen-field-sets",
+  "manuscript_title": "Field-grouped sets for historical enhanced-oil-recovery families",
+  "original_submission": {
+    "journal": "Geoenergy Science and Engineering",
+    "manuscript_id": "GEOEN47559",
+    "submitted_to": "Journal of Petroleum Science and Engineering (subsequently rebranded)",
+    "decision_date": "2026-11-24",
+    "decision": "rejected_out_of_scope_due_to_journal_rebranding",
+    "editor_reason": "The journal's scope had recently changed after rebranding from Journal of Petroleum Science and Engineering to Geoenergy Science and Engineering; the editor stated the manuscript topic was outside the new scope.",
+    "gmail_decision_thread_id": "1a20ba32fd3465cd",
+    "transfer_recommendation_thread_id": "1a20ba2bb1c97cbf",
+    "transfer_recommendation_accepted": true,
+    "do_not_resubmit_to_this_track": true
+  },
+  "active_followup_submission": {
+    "journal": "Energy Reports",
+    "manuscript_id": "EGYR-D-26-05440",
+    "received_date": "2026-12-07",
+    "confirmation_thread_id": "1a2525384b991e00",
+    "current_status": "returned_to_author_for_administrative_and_formatting_corrections",
+    "status_date": "2026-12-16",
+    "decision_is_scientific_rejection": false,
+    "correction_email_thread_id": "1a28011fa5e617b8",
+    "requirements": [
+      "Provide a valid official institutional email for each author in Editorial Manager metadata and manuscript, matching the stated affiliation.",
+      "For unaffiliated authors, state Independent Researcher as the affiliation; a non-institutional email is then permitted.",
+      "If a student has no institutional email, disclose student status in the cover letter and select Student under Academic Degree(s) in Editorial Manager.",
+      "Keep all email addresses active; all coauthors must confirm authorship before the review stage ends.",
+      "Use the required single-column layout, line numbering, and embed tables and figures in the manuscript."
+    ],
+    "next_action": "Complete author/affiliation metadata and formatting corrections in EGYR-D-26-05440, then rebuild and resubmit through the same active Energy Reports record. Do not create a duplicate record."
+  },
+  "product_repo": {
+    "url": "https://github.com/Ai-ithub/iEOR",
+    "relationship": "related early EOR prototype; not yet traced as a reproducible implementation of the manuscript's field-grouped conformal method"
+  },
+  "updated": "2026-12-18"
 }
