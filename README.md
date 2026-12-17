@@ -43,3 +43,15 @@ Figures are drawn from the numbers in each manuscript; experiments were not re-r
 
 The folders `hvac-opening-hours` and `gas-distribution-forecast` also contain the downloaded public data, code and results, and were computed from that data. `qrng-audit-quantics` contains code and results computed from a public Zenodo archive; the archive itself is listed in its manifest, not stored. `venue-product-matching.md` lists proposals for venues without a product.
 
+
+
+## Persian manuscript drafts (18 Dec 2026)
+
+The following Persian working drafts were added after screening the i-petro article registry and targeted Gmail searches. They are **not submitted**. They are new product-based manuscripts, not translations or re-submissions of the three excluded records (EpiWatch/DMCE03, EduSim/AIMCNFE04, DrugTrace/MedLife2027).
+
+| File | Product / topic | Proposed single host | Evidence boundary | Status |
+|---|---|---|---|---|
+| [persian-drafts/harirsmart-ai-clean-energy-2027.md](persian-drafts/harirsmart-ai-clean-energy-2027.md) | HarirSmart AI: data-quality-gated advisory digital twin for tissue dewatering and drying | 10th Clean Energy / 2nd Smart Industry Conference, Kerman | Synthetic demonstrator only; no plant data or verified energy savings | Persian working draft; tests and official venue template must be checked |
+| [persian-drafts/endomind360-icmhs-2027.md](persian-drafts/endomind360-icmhs-2027.md) | EndoMind 360: provenance-aware multi-source endocrine research architecture | ICMHS 2027, Tehran | Public-data architecture; no clinical validation; no performance metrics inserted | Persian technical draft; ICMHS requires English submission and quantitative analysis remains pending |
+
+**Submission exclusion rule:** do not submit any manuscript that is already registered, under review, or awaiting withdrawal elsewhere. A previous rejection does not authorize simultaneous submission. Before any new registration, recheck the complete i-petro registry and Gmail, confirm the prior host's final status, and obtain author approval. Only one host is assigned to each draft above.
