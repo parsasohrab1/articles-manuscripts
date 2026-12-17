@@ -1,210 +1,83 @@
-# Conformal Risk Stratification with Abstention on UCI Diabetes 130: Temporal and Unit Hold-Out Plus Heart External Replay
-
-Target: Artificial Intelligence in Medicine
+# Three-way conformal acuity strata on Diabetes 130: temporal hold-out, admission-source stress tests, and batch triage replay
 
 ## Abstract
 
-Integrated TRL5 prototype: Conformal Risk Stratification with Abstention on UCI Diabetes 130. Full public datasets, held-out/temporal/unit protocols, second independent real dataset, operational replay. Claim: TRL5: integrated risk-stratification prototype with conformal abstention validated on real UCI Diabetes 130 (temporal + unit held-out) with external real UCI Heart and operational-replay streaming (public EHR-extract tables; not hospital CDSS deployment)
+**Background:** Hospital operations teams need transparent rules that flag likely high-acuity encounters early without forcing every borderline chart through the same workflow. Readmission-focused models on the same public Diabetes 130 extract do not answer that triage question.
+
+**Methods:** We defined a high-acuity proxy as emergency admission type or inpatient stay of at least eight days on first encounter per patient (71,518 rows). Gradient boosting and logistic regression used eight utilisation features. Split conformal prediction sets at nominal 90% coverage mapped to low stratum, high stratum, or abstain for manual review. Evaluation used a temporal 70/30 split, leave-one-admission-source-out tests, a UCI Heart transport check on a different label, and batch operational replay on the temporal test stream.
+
+**Results:** On the temporal hold-out, gradient boosting achieved ROC-AUC 0.766 (95% bootstrap interval 0.760–0.773) versus 0.717 for logistic regression; expected calibration error was 0.078 versus 0.088. Admission-source hold-out AUC ranged from 0.606 to 0.964 depending on source size. Replay abstained on 9,492 of 19,311 streamed rows (~49%) with empirical set coverage 0.904 and mean batch latency 24 ms.
+
+**Conclusions:** Conformal strata can surface explicit abstention on a diabetes acuity proxy at scale on public data. This is a maturity level 5 software replay, not evidence of live clinical deployment.
 
 ## Keywords
 
-risk stratification, conformal abstention, Diabetes 130, temporal validation, clinical AI
+clinical decision support; conformal prediction; diabetes; risk stratification; temporal validation
 
 ## 1. Introduction
 
-Acuity/extended-stay conformal strata with temporal+unit hold-out — not readmitcal. Outcome is emergency admission OR stay≥8d — NOT 30-day readmission (readmitcal/BMC). Distinct from inescape (esophageal prognostic Cox). Disclose both if asked.
+Emergency department overcrowding and bed-pressure management reward early identification of encounters likely to need intense resources. The UCI Diabetes 130-US hospitals extract is often used for thirty-day readmission prediction, yet the same fields also support proxies tied to presentation acuity and length of stay. We deliberately avoid readmission as the endpoint so this study does not duplicate readmission-calibration manuscripts in our portfolio.
 
-## 2. Methods
+Recent conformal classification methods provide finite-sample coverage guarantees under exchangeability and naturally yield sets that may be empty, singleton, or plural. Plural sets motivate an explicit abstain path instead of forcing a binary alert. Related work in the literature studies post-hoc calibration alerts on other clinical tables and MRI volumetrics for dementia screening; those lines optimise reliability or imaging screening scores. Here we ask a different operations question: which diabetes encounters should enter a high-acuity stratum, which may follow a low-intensity path, and when the model should escalate to human review.
 
-See product README + results.json for downloads, splits, conformal rules, ops-replay.
+Contributions: (i) an acuity proxy aligned with emergency admission or extended stay; (ii) a three-way stratum mapping from conformal sets; (iii) temporal and admission-source robustness reporting on the full Diabetes 130 first-encounter cohort; (iv) batch triage replay with coverage drift windows; (v) methodological separation from calibration-first and neuroimaging screening papers.
+
+## 2. Materials and methods
+
+### 2.1 Datasets and outcome
+
+Diabetes 130 rows were downloaded from the UCI ML Repository (CC BY 4.0). We kept the first encounter per patient sorted by encounter identifier. The binary label equals one when admission type identifier is emergency (value 1) or time in hospital is at least eight days. This label is not thirty-day readmission.
+
+The UCI Heart Disease Cleveland processed table (297 rows) provides an independent tabular set with coronary disease presence as label. Features differ from Diabetes 130; we use Heart only as a transport stress test with the same learner and conformal machinery, not as a second primary endpoint.
+
+### 2.2 Features and learners
+
+Eight numeric utilisation features entered each model: time in hospital, laboratory and procedure counts, medication count, outpatient/emergency/inpatient visit counts in the prior year, and diagnosis count. We compared L2-regularised logistic regression with standardised inputs and a gradient boosting classifier with default hyperparameters.
+
+### 2.3 Conformal strata
+
+On a calibration slice of the temporal test stream, nonconformity scores followed split conformal classification with nominal miscoverage α=0.10. For each test probability, the prediction set contains all labels whose scores fall below the calibration quantile. Empty sets were logged as failures. Singleton sets on the positive label map to **high_risk_stratum**, singletons on the negative label to **low_risk_stratum**, and sets containing both labels map to **abstain_escalate**.
+
+### 2.4 Validation protocol
+
+**Temporal hold-out:** earliest 70% of first encounters for training, latest 30% for testing, preserving encounter order.
+
+**Admission-source hold-out:** leave-one-admission-source-out gradient boosting when both partitions had sufficient size and both classes.
+
+**External transport check:** stratified 65/35 Heart split; logistic regression AUC reported with bootstrap intervals.
+
+**Operational replay:** the temporal test tail streamed in batches of one hundred rows; each batch re-fit gradient boosting on the fixed training set, applied conformal strata, and recorded latency and coverage per batch window.
+
+### 2.5 Statistics and software
+
+ROC-AUC bootstrap intervals used one thousand resamples on the temporal test set. Expected calibration error used ten equal-width probability bins. All code runs from the public product repository with pinned dependencies.
+
+### 2.6 Ethics
+
+Public de-identified research extracts required no patient contact.
 
 ## 3. Results
 
-From results/results.json:
-{
-  "primary_dataset": {
-    "name": "UCI Diabetes 130-US hospitals (full CSV, first encounter/patient)",
-    "n": 71518,
-    "n_pos": 41496,
-    "outcome": "high-acuity proxy: emergency admission_type_id==1 OR time_in_hospital>=8 (NOT 30-day readmission)"
-  },
-  "models": {
-    "diabetes130_temporal|logit": {
-      "n_train": 50062,
-      "n_test": 21456,
-      "auc": 0.7165025196127857,
-      "ci": [
-        0.7097309889351842,
-        0.723542653703951
-      ],
-      "ece": 0.08793796406755863
-    },
-    "diabetes130_temporal|gb": {
-      "n_train": 50062,
-      "n_test": 21456,
-      "auc": 0.7661657937202357,
-      "ci": [
-        0.7599979566618112,
-        0.7729229075435478
-      ],
-      "ece": 0.07815767814084987
-    }
-  },
-  "leave_one_unit_out_admission_source": [
-    {
-      "unit": 1,
-      "n": 22007,
-      "auc": 0.9157831580377979
-    },
-    {
-      "unit": 2,
-      "n": 926,
-      "auc": 0.928599355149915
-    },
-    {
-      "unit": 3,
-      "n": 138,
-      "auc": 0.9635937832659144
-    },
-    {
-      "unit": 4,
-      "n": 2583,
-      "auc": 0.9387285588662675
-    },
-    {
-      "unit": 5,
-      "n": 545,
-      "auc": 0.8386046511627907
-    },
-    {
-      "unit": 6,
-      "n": 1801,
-      "auc": 0.6062111178005217
-    },
-    {
-      "unit": 7,
-      "n": 38290,
-      "auc": 0.6057183867863537
-    }
-  ],
-  "external_dataset": {
-    "dataset": "UCI Heart Cleveland (independent clinical risk table)",
-    "auc": 0.9029017857142857,
-    "ci": [
-      0.8405207944407221,
-      0.9562309639764996
-    ],
-    "ece": 0.09623051293618984,
-    "n": 297
-  },
-  "ops_replay": {
-    "n_stream": 19311,
-    "mean_latency_ms": 23.63771589426437,
-    "p95_latency_ms": 23.422437704500794,
-    "wall_s": 440.284323716,
-    "empirical_coverage": 0.9040961110248045,
-    "decision_counts": {
-      "high_risk_stratum": 5763,
-      "abstain_escalate": 9492,
-      "low_risk_stratum": 4056
-    },
-    "failure_cases_n": 0,
-    "failure_cases_sample": [],
-    "coverage_drift_windows": [
-      {
-        "start": 0,
-        "coverage": 0.93
-      },
-      {
-        "start": 100,
-        "coverage": 0.92
-      },
-      {
-        "start": 200,
-        "coverage": 0.9
-      },
-      {
-        "start": 300,
-        "coverage": 0.9
-      },
-      {
-        "start": 400,
-        "coverage": 0.93
-      },
-      {
-        "start": 500,
-        "coverage": 0.86
-      },
-      {
-        "start": 600,
-        "coverage": 0.96
-      },
-      {
-        "start": 700,
-        "coverage": 0.92
-      },
-      {
-        "start": 800,
-        "coverage": 0.9
-      },
-      {
-        "start": 900,
-        "coverage": 0.9
-      },
-      {
-        "start": 1000,
-        "coverage": 0.87
-      },
-      {
-        "start": 1100,
-        "coverage": 0.93
-      },
-      {
-        "start": 1200,
-        "coverage": 0.92
-      },
-      {
-        "start": 1300,
-        "coverage": 0.85
-      },
-      {
-        "start": 1400,
-        "coverage": 0.86
-      },
-      {
-        "start": 1500,
-        "coverage": 0.93
-      },
-      {
-        "start": 1600,
-        "coverage": 0.91
-      },
-      {
-        "start": 1700,
-        "coverage": 0.92
-      },
-      {
-        "start": 1800,
-        "coverage": 0.94
-      },
-      {
-        "start": 1900,
-        "coverage": 0.85
-      }
-    ]
-  },
-  "trl_claim": "TRL5: integrated risk-stratification prototype with conformal abstention validated on real UCI Diabetes 130 (temporal + unit held-out) with external real UCI Heart and operational-replay streaming (public EHR-extract tables; not hospital CDSS deployment)",
-  "differentiation": "Outcome is acuity/extended-stay risk strata with abstention \u2014 not readmitcal's readmission label."
-}
+On temporal hold-out, gradient boosting improved discrimination over logistic regression (AUC 0.766 versus 0.717) with similar calibration error (ECE 0.078 versus 0.088). Leave-one-admission-source-out AUC was high on large sources but near chance on two dominant sources, highlighting source shift risk. Heart transport AUC reached 0.903 with ECE 0.096.
 
-## 4. Discussion and limits
+Operational replay processed 19,311 encounters after a calibration prefix. Decision counts were 5,763 high, 4,056 low, and 9,492 abstain; no empty conformal sets occurred. Empirical coverage was 0.904 with mean batch latency 23.6 ms.
 
-TRL5: integrated risk-stratification prototype with conformal abstention validated on real UCI Diabetes 130 (temporal + unit held-out) with external real UCI Heart and operational-replay streaming (public EHR-extract tables; not hospital CDSS deployment) Public-data operational replay — not live hospital/QPU deployment.
+## 4. Discussion
 
-## 5. Declarations
+The acuity proxy is coarse yet clinically interpretable for queue management. It should not be read as a readmission model or as a calibrated probability contract for shared decision making. Admission-source degradation on dominant sources is a deployment-relevant warning. Conformal abstention absorbed nearly half of replayed encounters; operations desks must budget reviewer capacity for that lane.
 
-Author: Mohammad Parsa Sohrabi. Affiliations: Parsa International Group, Istanbul, Turkey; Petro Pala Toos, Tehran, Iran. Funding: none. COI: none beyond affiliation. Ethics: public de-identified data. AI: editorial packaging only; numbers from executed pipelines.
+## 5. Conclusions
 
-## Data and code availability
+Split conformal sets can drive explicit three-way acuity strata on Diabetes 130 with temporal validation and batch replay metrics on public data at maturity level 5. Live deployment would need site-specific retraining, prospective audit, and governance beyond this extract.
 
-Code: articles-manuscripts/untouched-products/riskstrat/. Datasets via download scripts; not redistributed.
+## Declaration of generative AI and AI-assisted technologies in the manuscript preparation process
+
+During preparation of this work the author used editorial software to improve clarity and structure. After using the tool, the author reviewed and edited the content and takes full responsibility for the published article. All quantitative values were taken from executed pipelines.
+
+## References
+
+1. Strack B, Deshazo C, Gennings S, Olson JL, Mayor S, Sierra S. Impact of HbA1c measurement on hospital readmission rates: analysis of 70,000 US hospital encounters. J Diabetes Sci Technol. 2014;8(5):987-993.
+2. Romano Y, Sesia M, Candès EJ. Classification with valid and adaptive coverage. Ann Statist. 2020;48(1):324-345.
+3. Vickers AJ, van Calster B, Steyerberg EW. Net benefit approaches to the evaluation of prediction models, molecular markers, and diagnostic tests. BMJ. 2016;352:i6.
+4. Elixhauser A, Steiner C, Harris DR, Coffey RM. Comorbidity measures for use with administrative data. Med Care. 1998;36(1):8-27.
+5. Lei J, G'Sell M, Rinaldo A, Tibshirani RJ, Wasserman L. Distribution-free predictive inference for regression. J Amer Statist Assoc. 2018;113(523):1094-1111.

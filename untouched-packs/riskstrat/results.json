@@ -170,6 +170,21 @@
       }
     ]
   },
-  "trl_claim": "TRL5: integrated risk-stratification prototype with conformal abstention validated on real UCI Diabetes 130 (temporal + unit held-out) with external real UCI Heart and operational-replay streaming (public EHR-extract tables; not hospital CDSS deployment)",
-  "differentiation": "Outcome is acuity/extended-stay risk strata with abstention \u2014 not readmitcal's readmission label."
+  "differentiation": "Outcome is acuity/extended-stay risk strata with abstention \u2014 not readmitcal's readmission label.",
+  "maturity_level": 5,
+  "maturity_note": "Integrated risk-stratification prototype with conformal abstention on real UCI Diabetes 130 (temporal + unit held-out), UCI Heart transport check, and batch operational replay (public EHR-extract tables; not hospital CDSS deployment).",
+  "data_provenance": {
+    "diabetes130": {
+      "name": "UCI Diabetes 130-US hospitals",
+      "url": "https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008",
+      "licence": "CC BY 4.0",
+      "accessed": "2026-12-17"
+    },
+    "heart": {
+      "name": "UCI Heart Disease (Cleveland)",
+      "url": "https://archive.ics.uci.edu/dataset/45/heart+disease",
+      "licence": "CC BY 4.0",
+      "accessed": "2026-12-17"
+    }
+  }
 }
