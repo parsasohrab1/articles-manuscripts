@@ -1,12 +1,41 @@
 {
-  "reject": "GEOEN transfer",
-  "host": "SPE Reservoir Evaluation / applied EOR",
-  "figs": [
-    "fig01_overall.png",
-    "fig02_family.png",
-    "fig03_setsize.png",
-    "fig04_scope.png",
-    "fig05_chem_weak.png",
-    "fig06_chem_miss.png"
-  ]
+  "manuscript_title": "Field-grouped sets for historical enhanced-oil-recovery families",
+  "original_rejection": {
+    "manuscript_id": "GEOEN47559",
+    "journal": "Geoenergy Science and Engineering",
+    "date": "2026-11-24",
+    "type": "scope_rejection_due_to_rebranding",
+    "reason": "The journal's scope had recently changed after rebranding from Journal of Petroleum Science and Engineering to Geoenergy Science and Engineering; the editor stated the manuscript topic was outside the new scope.",
+    "decision_thread": "1a20ba32fd3465cd"
+  },
+  "transfer": {
+    "recommendation_thread": "1a20ba2bb1c97cbf",
+    "accepted": true,
+    "followup_submission_id": "EGYR-D-26-05440",
+    "followup_journal": "Energy Reports"
+  },
+  "active_submission_status": {
+    "id": "EGYR-D-26-05440",
+    "date_received": "2026-12-07",
+    "returned_to_author_date": "2026-12-16",
+    "type": "administrative_and_formatting_corrections_not_scientific_rejection",
+    "thread": "1a28011fa5e617b8"
+  },
+  "required_corrections": [
+    "Provide a valid official institutional email for each author in Editorial Manager metadata and manuscript, matching the stated affiliation.",
+    "For unaffiliated authors, state Independent Researcher as the affiliation; a non-institutional email is then permitted.",
+    "If a student has no institutional email, disclose student status in the cover letter and select Student under Academic Degree(s) in Editorial Manager.",
+    "Keep all email addresses active; all coauthors must confirm authorship before the review stage ends.",
+    "Use the required single-column layout, line numbering, and embed tables and figures in the manuscript."
+  ],
+  "next_action": "Complete author/affiliation metadata and formatting corrections in EGYR-D-26-05440, then rebuild and resubmit through the same active Energy Reports record. Do not create a duplicate record.",
+  "historical_figure_files": [
+    "figures/fig1.png",
+    "figures/fig2.png",
+    "figures/fig3.png",
+    "figures/fig4.png",
+    "figures/fig5.png",
+    "figures/fig6.png"
+  ],
+  "caution": "Do not treat GEOEN47559 and EGYR-D-26-05440 as unrelated active manuscripts. The former is a closed rejected track; the latter is the current same-title Energy Reports follow-up."
 }
