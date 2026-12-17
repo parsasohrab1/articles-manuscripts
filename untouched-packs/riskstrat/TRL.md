@@ -1,5 +1,9 @@
-# TRL — riskstrat
+# Maturity evidence — riskstrat
 
-TRL5: integrated risk-stratification prototype with conformal abstention validated on real UCI Diabetes 130 (temporal + unit held-out) with external real UCI Heart and operational-replay streaming (public EHR-extract tables; not hospital CDSS deployment)
+**Level:** maturity level 5
 
-Updated: 2026-12-12 23:52 Asia/Tehran
+**Claim:** Integrated risk-stratification prototype with conformal abstention on real UCI Diabetes 130 (temporal + admission-source held-out), UCI Heart transport check, and batch operational replay on public EHR-extract tables — not hospital CDSS deployment.
+
+**Reproduce:** `./scripts/run_all.sh` in `untouched-products/riskstrat/`
+
+**Results:** pack `results.json` (synced from product run)

@@ -38,15 +38,18 @@ def main(argv=None):
     res={"primary_dataset":{"name":"UCI Diabetes 130-US hospitals (full CSV, first encounter/patient)","n":int(len(d)),"n_pos":int(y.sum()),
                             "outcome":"high-acuity proxy: emergency admission_type_id==1 OR time_in_hospital>=8 (NOT 30-day readmission)"},
          "models":models,"leave_one_unit_out_admission_source":loco,"external_dataset":external,"ops_replay":replay,
-         "trl_claim":("TRL5: integrated risk-stratification prototype with conformal abstention validated on real "
-                      "UCI Diabetes 130 (temporal + unit held-out) with external real UCI Heart and operational-replay "
-                      "streaming (public EHR-extract tables; not hospital CDSS deployment)"),
+         "maturity_level":5,
+         "maturity_note":("Integrated risk-stratification prototype with conformal abstention on real UCI Diabetes 130 "
+                          "(temporal + unit held-out), UCI Heart transport check, and batch operational replay "
+                          "(public EHR-extract tables; not hospital CDSS deployment)."),
+         "data_provenance":data.provenance(),
          "differentiation":"Outcome is acuity/extended-stay risk strata with abstention — not readmitcal's readmission label."}
     fig,ax=plt.subplots(); ax.bar(["logit","gb"],[models["diabetes130_temporal|logit"]["auc"],models["diabetes130_temporal|gb"]["auc"]],color="#1f6f8b")
     ax.set_ylim(0.4,1); ax.set_title("Temporal holdout AUC on Diabetes130"); fig.tight_layout(); fig.savefig(f"{a.figs}/f1.png",dpi=130); plt.close()
     dc=replay["decision_counts"]; fig,ax=plt.subplots(); ax.bar(list(dc),list(dc.values()),color="#c2703d"); ax.set_title("Ops replay risk decisions"); fig.tight_layout(); fig.savefig(f"{a.figs}/f2.png",dpi=130); plt.close()
     json.dump(res, open(a.out,"w"), indent=2)
-    print(json.dumps({"trl":res["trl_claim"],"temporal_gb":models["diabetes130_temporal|gb"],"ops":replay["decision_counts"],"loco_n":len(loco)},indent=2))
+    print(json.dumps({"maturity_level":res["maturity_level"],"temporal_gb":models["diabetes130_temporal|gb"],
+                      "ops":replay["decision_counts"],"loco_n":len(loco)},indent=2))
 
 if __name__=="__main__":
     main()

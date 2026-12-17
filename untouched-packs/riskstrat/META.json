@@ -1,6 +1,6 @@
 {
   "id": "riskstrat",
-  "title": "Conformal Risk Stratification with Abstention on UCI Diabetes 130: Temporal and Unit Hold-Out Plus Heart External Replay",
+  "title": "Three-way conformal acuity strata on Diabetes 130: temporal hold-out, admission-source stress tests, and batch triage replay",
   "host": "Artificial Intelligence in Medicine",
   "portal": "https://www.editorialmanager.com/aiim/",
   "fallback_host": "International Journal of Medical Informatics",
@@ -17,7 +17,8 @@
     "Petro Pala Toos, Tehran, Iran"
   ],
   "orcid": "ORCID: not available in author records (do not invent)",
-  "trl_note": "TRL5: integrated risk-stratification prototype with conformal abstention validated on real UCI Diabetes 130 (temporal + unit held-out) with external real UCI Heart and operational-replay streaming (public EHR-extract tables; not hospital CDSS deployment)",
+  "maturity_level": 5,
+  "maturity_note": "Integrated risk-stratification prototype with conformal abstention on real UCI Diabetes 130 (temporal + unit held-out), UCI Heart transport check, and batch operational replay (public EHR-extract tables; not hospital CDSS deployment).",
   "apc_mode": "SUB-0",
   "publishing_route": "subscription_non_OA_SUB-0",
   "pre_steps": [
@@ -29,7 +30,8 @@
   "novelty": "Acuity/extended-stay conformal strata with temporal+unit hold-out — not readmitcal.",
   "product_path": "untouched-products/riskstrat/",
   "superseded_dir": "DO-NOT-UPLOAD-superseded-PCI-Heliyon/",
-  "built_for": "untouched-shard-C-q1-free-dec13",
-  "updated": "2026-12-12 23:52 Asia/Tehran",
-  "executed_by": "AI agent (shard C bc-ae603fb3)"
+  "built_for": "IJMEDI-07809-remediation-dec17",
+  "prior_rejection": "IJMEDI-D-26-07809",
+  "updated": "2026-12-17 Asia/Tehran",
+  "executed_by": "AI agent (bc-9f8ad3ec)"
 }

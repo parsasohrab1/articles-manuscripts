@@ -39,3 +39,19 @@ def load_heart():
     return df
 
 FEATS=["time_in_hospital","num_lab_procedures","num_procedures","num_medications","number_outpatient","number_emergency","number_inpatient","number_diagnoses"]
+
+def provenance() -> dict:
+    return {
+        "diabetes130": {
+            "name": "UCI Diabetes 130-US hospitals for years 1999-2008",
+            "url": D130,
+            "licence": "CC BY 4.0 (UCI ML Repository)",
+            "accessed": "2026-12-17",
+        },
+        "heart": {
+            "name": "UCI Heart Disease (Cleveland processed)",
+            "url": HEART,
+            "licence": "CC BY 4.0 (UCI ML Repository)",
+            "accessed": "2026-12-17",
+        },
+    }

@@ -1,0 +1,140 @@
+{
+  "status": "PASS",
+  "checked_at": "2026-12-17T12:17:14Z",
+  "rules_version": 2,
+  "pack": "riskstrat",
+  "results": [
+    {
+      "id": "PSG-001",
+      "severity": "block",
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "id": "PSG-002",
+      "severity": "block",
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "id": "PSG-003",
+      "severity": "block",
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "id": "PSG-004",
+      "severity": "block",
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "id": "PSG-005",
+      "severity": "block",
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "id": "PSG-006",
+      "severity": "block",
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "id": "PSG-007",
+      "severity": "block",
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "id": "PSG-008",
+      "severity": "block",
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "id": "PSG-009",
+      "severity": "block",
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "id": "PSG-010",
+      "severity": "block",
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "id": "PSG-011",
+      "severity": "block",
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "id": "PSG-012",
+      "severity": "block",
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "id": "PSG-013",
+      "severity": "block",
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "id": "PSG-014",
+      "severity": "block",
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "id": "PSG-015",
+      "severity": "block",
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "id": "PSG-016",
+      "severity": "block",
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "id": "PSG-017",
+      "severity": "block",
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "id": "PSG-018",
+      "severity": "block",
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "id": "PSG-019",
+      "severity": "block",
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "id": "PSG-020",
+      "severity": "block",
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "id": "PSG-021",
+      "severity": "block",
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "id": "PSG-022",
+      "severity": "block",
+      "status": "PASS",
+      "failures": []
+    }
+  ]
+}

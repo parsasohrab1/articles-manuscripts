@@ -17,4 +17,5 @@ def test_main(tmp_path, monkeypatch):
         df=pd.DataFrame({c:rng.normal(size=n) for c in cols}); df["num"]=(df.age>0).astype(int); df["y"]=df["num"]; df["cohort"]="h"; return df
     monkeypatch.setattr(data,"load_diabetes130",fake_d); monkeypatch.setattr(data,"load_heart",fake_h)
     out,figs=tmp_path/"r.json",tmp_path/"f"; run.main(["--out",str(out),"--figs",str(figs)])
-    assert "TRL5" in json.load(open(out))["trl_claim"]
+    body=json.load(open(out))
+    assert body["maturity_level"]==5 and "maturity_note" in body
