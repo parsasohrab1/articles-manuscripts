@@ -1,12 +1,12 @@
 {
   "id": "ENB-D-26-10504",
   "slice": "D",
-  "status": "registered_elsewhere_do_not_resubmit",
+  "status": "returned_for_author_corrections_in_existing_submission_do_not_register_duplicate",
   "reject_enb": "ENB-D-26-10504",
   "active_reg": "EGYR-D-26-05442",
   "active_journal": "Energy Reports",
   "author": "Mohammad Parsa Sohrabi",
-  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "affiliation": "Chairman of the Board, PetroPalaToos, Iran",
   "ms": "CityEnergy-EGYR-archive-manuscript.docx",
   "figures": [
     "fig1.png",
@@ -18,5 +18,18 @@
     "fig7.png"
   ],
   "updated": "2026-12-12 Asia/Tehran",
-  "executed_by": "AI agent"
+  "executed_by": "AI agent",
+  "email": "info@petropala.com",
+  "personal_contact_email": "oil.ms.sohrabi@gmail.com",
+  "author_role": "Chairman of the Board",
+  "editorial_return_date": "2026-12-16",
+  "editorial_correction_status": "returned_for_author_corrections_not_rejected",
+  "required_corrections": [
+    "Valid official institutional email for each author in Editorial Manager metadata and manuscript, matching actual affiliation.",
+    "Single-column manuscript layout.",
+    "Continuous line numbering.",
+    "Embed tables and figures in the manuscript.",
+    "All coauthors must complete authorship confirmation."
+  ],
+  "revision_note": "These author details are for the corresponding author only. Coauthor affiliations and emails must be independently verified. Existing DOCX/title page/cover letter have not yet been updated with this address; do not upload the old Word package as corrected."
 }
