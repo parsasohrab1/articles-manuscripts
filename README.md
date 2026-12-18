@@ -12,8 +12,8 @@ Figures are drawn from the numbers in each manuscript; experiments were not re-r
 | apexasset-rul-lower-bound | A Conservative Lower Bound on Remaining Useful Life as an Add-On to an Asset Life-Cycle Digital Twin: Evidence from NASA IMS Bearing Data | s_isie | 7 | 2091 | Already submitted on the dashboard; revision copy, do not submit again |
 | aquiferguard-eaai-revision | AquiferGuard (revision copy of EAAI-26-37042) | s_els_engineering_applications_of_artificial_i | 7 |  | Revision copy; already submitted |
 | avguard-ntsb-claims | What Share of Field Values Stated by a Language Model Match the NTSB Record? A Sample of Public Occurrence Narratives | s_els_reliability_engineering_and_system_safet | 7 | 1212 | Draft for author review; not submitted |
-| cityenergy-previous-year | Previous-Year Hourly Electricity Forecasts the Next Year: Building-Wise Conformal Intervals on One Site of Building Data Genome Project 2 | s_els_energy_and_buildings | 7 | 1311 | Draft for author review; not submitted |
-| eorscreen-field-sets | Field-grouped sets for historical enhanced-oil-recovery families | s_els_geoenergy_science_and_engineering | 6 | 825 | Draft for author review; not submitted |
+| cityenergy-previous-year | Previous-Year Hourly Electricity Forecasts the Next Year: Building-Wise Conformal Intervals on One Site of Building Data Genome Project 2 | s_els_energy_and_buildings | 7 | 1311 | **Active EGYR-D-26-05442**; returned for author corrections 2026-12-16; same record only |
+| eorscreen-field-sets | Field-grouped sets for historical enhanced-oil-recovery families | s_els_geoenergy_science_and_engineering | 6 | 825 | **Active EGYR-D-26-05440**; returned for author corrections 2026-12-16; same record only |
 | explainguard-saliency-faithfulness | ExplainGuard: Faithfulness Testing of Saliency Maps on Chest X-Rays, and Why Gradient Explanations Can Be Worse than Random | s_cmi | 5 | 2023 | Draft for author review; not submitted |
 | fidps-log-zonation | Log Zonation by Change-Point Segmentation for Drilling and Completion Data: A Neutral Result on Eight SEG 2016 Wells | s_iai | 6 | 1601 | Already submitted on the dashboard; revision copy, do not submit again |
 | gas-turbine-adaptive-conformal | Keeping Emission Prediction Intervals Valid under Drift: Adaptive Conformal Inference on Five Years of Hourly Gas-Turbine Data | s_mimar | 7 | 2228 | Draft for author review; not submitted |
@@ -35,7 +35,10 @@ Figures are drawn from the numbers in each manuscript; experiments were not re-r
 | stratguard-facies-energy-geoscience | Certified Facies Sets from Well Logs: Conformal Coverage, Per-Well Reliability and Stratigraphic Decoding on the SEG 2016 and FORCE 2020 Data | s_eg | 7 | 3134 | Already submitted on the dashboard; revision copy, do not submit again |
 | stratguard-facies-reliability | How Reliable Are Conformal Facies Sets? Well-by-Well Coverage and Certified Reservoir-Fraction Bounds on SEG 2016 and FORCE 2020 Well Logs | s_els_journal_of_natural_gas_science_and_engin | 7 | 3472 | Draft for author review; not submitted |
 | stretchwatch-hf-reference | StretchWatch: Loss of the Hartree–Fock Reference along Bond-Stretching Curves, with Relevance to Quantum Energy Materials | s_icqe | 5 | 1832 | Draft for author review; not submitted |
-| terminals-inventory-conformal | Conformal Forecast Intervals for Crude-Oil Inventories: Weekly US Data as a Proxy for Terminal-Level Monitoring | s_jpse | 7 | 1860 | Draft for author review; not submitted |
+| untouched-packs/twindrift | Digital-Twin Drift Monitoring with Conformal Residual Bands on NASA PCoE Battery Ageing Cycles | Reliability Engineering & System Safety | — | — | **Returned for author corrections 2026-12-17**; abstract, references, page numbering required; source files revised, DOCX/PDF rebuild pending |
+| untouched-packs/pumpprognosis | Event-Centered Pump Fault Prognosis on Real Sensor Streams with External Validation on UCI Hydraulic Pump Leakage Labels | Reliability Engineering & System Safety | — | — | **Returned for author corrections 2026-12-17**; abstract, references, page numbering required; source files revised, DOCX/PDF rebuild pending |
+| eign-methanol-upload | Predictive Monitoring of Reformer Tube Creep and Methanol Catalyst Degradation | Chemical Engineering Research and Design | — | — | Existing portal record requires institutional email correction by 2026-12-24; this folder is marked SUPERSEDED — do not upload |
+| terminals-inventory-conformal | Conformal Forecast Intervals for Crude-Oil Inventories: Weekly US Data as a Proxy for Terminal-Level Monitoring | s_jpse | 7 | 1860 | **Active EGYR-D-26-05441**; returned for author corrections 2026-12-16; same record only |
 | wearshift-har-splits | Random Splits Overstate Wearable Activity Recognition: Per-Subject Accuracy on UCI HAR | s_npj | 5 | 1545 | Marked unsuccessful; revise before resubmission |
 | hvac-opening-hours | How much HVAC electricity is used outside opening hours (two public buildings, measured data) | s_els_control_engineering_practice | 7 | 1429 | Draft for author review; not submitted |
 | gas-distribution-forecast | Day-ahead forecasting of gas distribution offtake and the balancing margin | s_els_energy | 7 | 1278 | Draft for author review; not submitted |
@@ -44,6 +47,8 @@ Figures are drawn from the numbers in each manuscript; experiments were not re-r
 The folders `hvac-opening-hours` and `gas-distribution-forecast` also contain the downloaded public data, code and results, and were computed from that data. `qrng-audit-quantics` contains code and results computed from a public Zenodo archive; the archive itself is listed in its manifest, not stored. `venue-product-matching.md` lists proposals for venues without a product.
 
 
+
+**Portal-status reconciliation (2026-12-18):** The Energy Reports and RESS rows above reflect returned-for-author-correction records, not scientific rejections. Changes to Markdown/META files do not mean the Word manuscripts or Editorial Manager PDFs have been rebuilt. Use only the same active submission IDs; do not create duplicate submissions. The `eign-methanol-upload` directory carries a `SUPERSEDED` marker and must never be uploaded; use the live CHERD account's existing files only after verifying them in the portal.
 
 ## Persian manuscript drafts (18 Dec 2026)
 
