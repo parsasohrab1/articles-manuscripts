@@ -2,17 +2,15 @@ Digital-Twin Drift Monitoring with Conformal Residual Bands on NASA PCoE Battery
 
 Mohammad Parsa Sohrabi
 
-Petro Pala Toos, Tehran, Iran
+Chairman of the Board, PetroPalaToos, Iran
 
-Parsa International Group, Istanbul, Turkey
+Corresponding author: info@petropala.com (secondary contact: oil.ms.sohrabi@gmail.com)
 
-Corresponding author: oil.ms.sohrabi@gmail.com
-
-ORCID: [ORCID placeholder — add before submit]
+ORCID: not supplied in the current package; do not enter a placeholder.
 
 Abstract
 
-We present an integrated software prototype (twindrift) evaluated on full public datasets with held-out/temporal/leave-one-unit protocols, external real-data validation, and streaming operational replay (latency/drift/failure cases). TRL5 — integrated prototype validated on real NASA PCoE Li-ion ageing cycles (primary FY08Q4 cells B0005/6/7/18) in a relevant operational-replay environment (cycle-stream twin residual monitoring with latency/drift/failure-case reporting), with external validation on independent NASA PCoE cells from other batches. Not OEM digital-twin plant deployment. Numbers are from reproducible results.json in the companion code tree untouched-products/twindrift/.
+Reliable digital-twin monitoring requires detecting residual drift while preserving prediction-interval calibration across ageing cells and batches. We evaluate a conformal residual-band prototype on NASA PCoE lithium-ion battery data, using 636 primary observations from cells B0005, B0006, B0007 and B0018, plus 2,125 observations from 29 external cells. On the held-out B0018 stream (n=132), mean absolute error was 0.093 Ah and empirical interval coverage was 0.970. External performance was markedly weaker: macro-MAE was 0.529 Ah and macro-coverage was 0.308, showing that primary-cell calibration did not transfer reliably across batches. Streaming replay also produced frequent drift alerts on several cells. These results demonstrate a research prototype for residual monitoring, while identifying cross-cell recalibration and independent validation as prerequisites to operational use. The study uses public data and does not represent OEM or plant deployment.
 
 Keywords: digital twin; drift detection; conformal prediction; NASA battery; reliability
 
@@ -22,7 +20,7 @@ This manuscript is prepared for Reliability Engineering & System Safety (Q1 Safe
 
 2. Data and methods
 
-Datasets, download scripts, splits, conformal/alert rules and operational replay are documented in the product README and results/results.json. No fabricated metrics; no synthetic data presented as plant measurements.
+The primary records are NASA PCoE lithium-ion battery ageing data (Saha and Goebel, 2007). Split-conformal predictive inference is grounded in Lei et al. (2018) and Vovk et al. (2005); adaptive conformal methods under distribution shift are discussed by Gibbs and Candès (2021). Datasets, splits, replay rules and exact results are documented in the companion results.json. The current download script uses a third-party mirror of the NASA data; this retrieval route should be reconciled with the official NASA archive before final publication. No synthetic data are presented as plant measurements.
 
 3. Results
 
@@ -44,10 +42,20 @@ Public download scripts and results: articles-manuscripts/untouched-products/twi
 
 Funding: None.
 
-Conflicts of interest: Author is founder/CEO of Petro Pala Toos and associated with Parsa International Group; claims do not exceed documented evidence.
+Competing interests: The author is Chairman of the Board of PetroPalaToos, which develops industrial software. The study uses public NASA battery data and does not report company-client deployment or proprietary plant measurements.
 
 AI use: Drafting/assembly assisted by an AI coding agent; reported numbers from executed runs only.
 
 Ethics: Public datasets only.
+
+References
+
+Gibbs, I. and Candès, E. (2021). Adaptive Conformal Inference Under Distribution Shift. Advances in Neural Information Processing Systems 34. https://doi.org/10.48550/arXiv.2106.00170.
+
+Lei, J., G'Sell, M., Rinaldo, A., Tibshirani, R.J. and Wasserman, L. (2018). Distribution-Free Predictive Inference for Regression. Journal of the American Statistical Association, 113(523), 1094–1111. https://doi.org/10.1080/01621459.2017.1307116.
+
+Saha, B. and Goebel, K. (2007). Battery Data Set. NASA Prognostics Data Repository, NASA Ames Research Center. Dataset information: https://www.nasa.gov/ames/intelligent-systems/pcoe/datasets/.
+
+Vovk, V., Gammerman, A. and Shafer, G. (2005). Algorithmic Learning in a Random World. Springer. https://doi.org/10.1007/b106715.
 
 Built for Reliability Engineering & System Safety · 2026-12-12 23:52 Asia/Tehran
