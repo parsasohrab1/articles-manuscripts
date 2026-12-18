@@ -8,13 +8,12 @@
   "no_oa_step": "At acceptance / rights form: choose the **subscription** publication route. Do **not** select Gold Open Access / Open Choice / Paid OA. Elsevier hybrid journals: subscription publish at **no APC** (elsevier.com/about/policies-and-standards/pricing). Iran is not on Research4Life A/B — irrelevant for SUB-0 if OA is not chosen.",
   "fallback": "Mechanical Systems and Signal Processing (https://www.editorialmanager.com/mssp/)",
   "ms": "twindrift-RESS-manuscript.docx",
-  "status": "pack_ready",
+  "status": "source_corrected_docx_and_portal_pdf_pending",
   "author": "Mohammad Parsa Sohrabi",
-  "email": "oil.ms.sohrabi@gmail.com",
+  "email": "info@petropala.com",
   "orcid": "[ORCID placeholder — add before submit]",
   "affiliations": [
-    "Petro Pala Toos, Tehran, Iran",
-    "Parsa International Group, Istanbul, Turkey"
+    "Chairman of the Board, PetroPalaToos, Iran"
   ],
   "trl_note": "TRL5 — integrated prototype validated on real NASA PCoE Li-ion ageing cycles (primary FY08Q4 cells B0005/6/7/18) in a relevant operational-replay environment (cycle-stream twin residual monitoring with latency/drift/failure-case reporting), with external validation on independent NASA PCoE cells from other batches. Not OEM digital-twin plant deployment.",
   "justify": "RESS Q1 reliability venue for digital-twin drift / residual monitoring on NASA battery ageing with leave-one-cell-out and cross-batch external validation.",
@@ -27,5 +26,14 @@
   ],
   "built_for": "untouched-shard-A-q1-sub0-dec13",
   "updated": "2026-12-12 23:52 Asia/Tehran",
-  "executed_by": "AI agent"
+  "executed_by": "AI agent",
+  "personal_contact_email": "oil.ms.sohrabi@gmail.com",
+  "author_role": "Chairman of the Board",
+  "editorial_correction_status": "returned_for_author_corrections_2026-12-17",
+  "required_editorial_fixes": [
+    "Abstract between 100 and 200 words",
+    "Complete reference list in the manuscript",
+    "Sequential page numbering"
+  ],
+  "revision_note": "Markdown source metadata corrected; the submitted DOCX/title-page DOCX and portal PDF have not yet been rebuilt or uploaded. Verify official corporate name and active mailbox before portal entry. NASA data retrieval script currently uses a third-party mirror; verify provenance against NASA's official archive."
 }
