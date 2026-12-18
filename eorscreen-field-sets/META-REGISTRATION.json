@@ -35,5 +35,13 @@
     "url": "https://github.com/Ai-ithub/iEOR",
     "relationship": "related early EOR prototype; not yet traced as a reproducible implementation of the manuscript's field-grouped conformal method"
   },
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "corresponding_author": {
+    "name": "Mohammad Parsa Sohrabi",
+    "role": "Chairman of the Board",
+    "affiliation": "PetroPalaToos, Iran",
+    "email": "info@petropala.com",
+    "personal_contact_email": "oil.ms.sohrabi@gmail.com"
+  },
+  "author_metadata_note": "Apply only to the corresponding author. Do not copy these details to coauthors. The manuscript and portal files still require actual email/affiliation updates before resubmission."
 }
