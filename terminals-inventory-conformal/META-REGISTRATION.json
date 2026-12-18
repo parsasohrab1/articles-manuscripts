@@ -1,9 +1,23 @@
 {
   "id": "ai-4753624",
   "reject": "AI (MDPI) ai-4753624",
-  "status": "registered_do_not_resubmit",
+  "status": "returned_for_author_corrections_in_existing_submission_do_not_register_duplicate",
   "portal_id": "EGYR-D-26-05441",
   "host": "Energy Reports",
   "executed_by": "AI agent",
-  "updated": "2026-12-12 Asia/Tehran"
+  "updated": "2026-12-12 Asia/Tehran",
+  "author": "Mohammad Parsa Sohrabi",
+  "author_role": "Chairman of the Board",
+  "affiliation": "PetroPalaToos, Iran",
+  "email": "info@petropala.com",
+  "personal_contact_email": "oil.ms.sohrabi@gmail.com",
+  "returned_date": "2026-12-16",
+  "return_requirements": [
+    "Valid institutional email and matching affiliation for every author in Editorial Manager and manuscript",
+    "All coauthors confirm authorship",
+    "Single-column layout",
+    "Line numbering",
+    "Tables and figures embedded in manuscript"
+  ],
+  "revision_note": "Corresponding author details supplied by author on 2026-12-18; this does not verify active mailbox status or coauthor identities. Existing Word and cover-letter files remain unmodified."
 }
