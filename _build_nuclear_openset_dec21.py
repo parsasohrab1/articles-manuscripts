@@ -102,7 +102,7 @@ def main():
 
 **Journal home:** https://www.sciencedirect.com/journal/progress-in-nuclear-energy  
 **Aims and scope:** https://www.sciencedirect.com/journal/progress-in-nuclear-energy/about  
-**Live portal:** https://www.editorialmanager.com/prone/
+**Live portal:** https://www.editorialmanager.com/pnucene/
 
 **Peer review:** single anonymized (Elsevier Editorial Manager standard)
 
