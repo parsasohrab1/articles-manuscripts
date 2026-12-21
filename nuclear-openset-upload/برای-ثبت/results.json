@@ -1,0 +1,843 @@
+{
+ "maturity_level": 5,
+ "public_data": {
+  "name": "NPPAD simulated PWR accident runs (NuclearPowerPlantAccidentData)",
+  "url": "https://github.com/thu-inet/NuclearPowerPlantAccidentData",
+  "licence": "CC BY 4.0 (Sci. Data 2022; repository terms)",
+  "accessed": "2026-12-21"
+ },
+ "reproduce": "python scripts/run_experiment.py",
+ "statistics": "mean and standard deviation over repeated run-level splits; leave-one-accident-type-out means",
+ "n_runs": 316,
+ "types": [
+  "FLB",
+  "LLB",
+  "LOCA",
+  "LOCAC",
+  "LR",
+  "MD",
+  "RI",
+  "RW",
+  "SGATR",
+  "SGBTR",
+  "SLBIC",
+  "SLBOC"
+ ],
+ "runs_per_type": {
+  "FLB": 28,
+  "LLB": 28,
+  "LOCA": 28,
+  "LOCAC": 28,
+  "LR": 28,
+  "MD": 28,
+  "RI": 27,
+  "RW": 28,
+  "SGATR": 28,
+  "SGBTR": 28,
+  "SLBIC": 9,
+  "SLBOC": 28
+ },
+ "windows_s": [
+  120,
+  300,
+  600
+ ],
+ "msp_reject": {
+  "keep_frac_known_cal": 0.9,
+  "by_window": {
+   "120": {
+    "per_type": [
+     {
+      "held_out": "FLB",
+      "known_false_reject": 0.0684931506849315,
+      "unknown_detect": 0.30714285714285716,
+      "accepted_known_accuracy": 0.9913031299476313,
+      "known_accept_rate": 0.9315068493150684
+     },
+     {
+      "held_out": "LLB",
+      "known_false_reject": 0.06575342465753424,
+      "unknown_detect": 0.9714285714285715,
+      "accepted_known_accuracy": 0.9942443064182195,
+      "known_accept_rate": 0.9342465753424657
+     },
+     {
+      "held_out": "LOCA",
+      "known_false_reject": 0.06027397260273972,
+      "unknown_detect": 0.12857142857142856,
+      "accepted_known_accuracy": 0.9971428571428571,
+      "known_accept_rate": 0.9397260273972602
+     },
+     {
+      "held_out": "LOCAC",
+      "known_false_reject": 0.057534246575342465,
+      "unknown_detect": 0.7857142857142858,
+      "accepted_known_accuracy": 0.9971830985915492,
+      "known_accept_rate": 0.9424657534246575
+     },
+     {
+      "held_out": "LR",
+      "known_false_reject": 0.07671232876712328,
+      "unknown_detect": 1.0,
+      "accepted_known_accuracy": 0.9941163746484966,
+      "known_accept_rate": 0.9232876712328768
+     },
+     {
+      "held_out": "MD",
+      "known_false_reject": 0.07123287671232877,
+      "unknown_detect": 0.8,
+      "accepted_known_accuracy": 0.9971014492753623,
+      "known_accept_rate": 0.9287671232876713
+     },
+     {
+      "held_out": "RI",
+      "known_false_reject": 0.07123287671232877,
+      "unknown_detect": 0.9555555555555555,
+      "accepted_known_accuracy": 0.994160272804774,
+      "known_accept_rate": 0.9287671232876713
+     },
+     {
+      "held_out": "RW",
+      "known_false_reject": 0.0684931506849315,
+      "unknown_detect": 0.2857142857142857,
+      "accepted_known_accuracy": 0.9971428571428571,
+      "known_accept_rate": 0.9315068493150684
+     },
+     {
+      "held_out": "SGATR",
+      "known_false_reject": 0.0684931506849315,
+      "unknown_detect": 0.27142857142857146,
+      "accepted_known_accuracy": 0.9914285714285714,
+      "known_accept_rate": 0.9315068493150684
+     },
+     {
+      "held_out": "SGBTR",
+      "known_false_reject": 0.07945205479452054,
+      "unknown_detect": 0.38571428571428573,
+      "accepted_known_accuracy": 0.9971014492753623,
+      "known_accept_rate": 0.9205479452054794
+     },
+     {
+      "held_out": "SLBIC",
+      "known_false_reject": 0.06493506493506493,
+      "unknown_detect": 0.8222222222222222,
+      "accepted_known_accuracy": 0.9945205479452055,
+      "known_accept_rate": 0.935064935064935
+     },
+     {
+      "held_out": "SLBOC",
+      "known_false_reject": 0.07397260273972603,
+      "unknown_detect": 0.0,
+      "accepted_known_accuracy": 0.9970588235294118,
+      "known_accept_rate": 0.9260273972602739
+     }
+    ],
+    "known_false_reject": 0.06888157504595861,
+    "unknown_detect": 0.5594576719576719,
+    "accepted_known_accuracy": 0.995208644845858,
+    "known_accept_rate": 0.9311184249540413
+   },
+   "300": {
+    "per_type": [
+     {
+      "held_out": "FLB",
+      "known_false_reject": 0.0821917808219178,
+      "unknown_detect": 0.25,
+      "accepted_known_accuracy": 0.9825184635827074,
+      "known_accept_rate": 0.9178082191780821
+     },
+     {
+      "held_out": "LLB",
+      "known_false_reject": 0.09041095890410958,
+      "unknown_detect": 0.9928571428571429,
+      "accepted_known_accuracy": 0.9853209870904884,
+      "known_accept_rate": 0.9095890410958903
+     },
+     {
+      "held_out": "LOCA",
+      "known_false_reject": 0.07945205479452054,
+      "unknown_detect": 0.09999999999999998,
+      "accepted_known_accuracy": 0.9971428571428571,
+      "known_accept_rate": 0.9205479452054794
+     },
+     {
+      "held_out": "LOCAC",
+      "known_false_reject": 0.05205479452054794,
+      "unknown_detect": 0.12857142857142856,
+      "accepted_known_accuracy": 0.9943236714975846,
+      "known_accept_rate": 0.9479452054794519
+     },
+     {
+      "held_out": "LR",
+      "known_false_reject": 0.0958904109589041,
+      "unknown_detect": 0.5071428571428571,
+      "accepted_known_accuracy": 0.9823451910408432,
+      "known_accept_rate": 0.9041095890410957
+     },
+     {
+      "held_out": "MD",
+      "known_false_reject": 0.09041095890410958,
+      "unknown_detect": 0.0,
+      "accepted_known_accuracy": 0.979652288010497,
+      "known_accept_rate": 0.9095890410958903
+     },
+     {
+      "held_out": "RI",
+      "known_false_reject": 0.09315068493150684,
+      "unknown_detect": 0.5777777777777778,
+      "accepted_known_accuracy": 0.9851185250219491,
+      "known_accept_rate": 0.9068493150684931
+     },
+     {
+      "held_out": "RW",
+      "known_false_reject": 0.09315068493150684,
+      "unknown_detect": 0.24285714285714288,
+      "accepted_known_accuracy": 0.9882340217073201,
+      "known_accept_rate": 0.9068493150684931
+     },
+     {
+      "held_out": "SGATR",
+      "known_false_reject": 0.07945205479452054,
+      "unknown_detect": 0.05,
+      "accepted_known_accuracy": 0.9796187464392674,
+      "known_accept_rate": 0.9205479452054794
+     },
+     {
+      "held_out": "SGBTR",
+      "known_false_reject": 0.08767123287671233,
+      "unknown_detect": 0.14285714285714285,
+      "accepted_known_accuracy": 0.9796559961777354,
+      "known_accept_rate": 0.9123287671232877
+     },
+     {
+      "held_out": "SLBIC",
+      "known_false_reject": 0.08831168831168831,
+      "unknown_detect": 0.5555555555555556,
+      "accepted_known_accuracy": 0.9806567462553168,
+      "known_accept_rate": 0.9116883116883117
+     },
+     {
+      "held_out": "SLBOC",
+      "known_false_reject": 0.09863013698630137,
+      "unknown_detect": 0.0,
+      "accepted_known_accuracy": 0.9851943277310925,
+      "known_accept_rate": 0.9013698630136986
+     }
+    ],
+    "known_false_reject": 0.08589812014469549,
+    "unknown_detect": 0.29563492063492064,
+    "accepted_known_accuracy": 0.9849818184748048,
+    "known_accept_rate": 0.9141018798553046
+   },
+   "600": {
+    "per_type": [
+     {
+      "held_out": "FLB",
+      "known_false_reject": 0.09041095890410958,
+      "unknown_detect": 0.7928571428571427,
+      "accepted_known_accuracy": 0.9645800349125156,
+      "known_accept_rate": 0.9095890410958903
+     },
+     {
+      "held_out": "LLB",
+      "known_false_reject": 0.10410958904109588,
+      "unknown_detect": 0.9571428571428573,
+      "accepted_known_accuracy": 0.9754982019877655,
+      "known_accept_rate": 0.8958904109589041
+     },
+     {
+      "held_out": "LOCA",
+      "known_false_reject": 0.08767123287671233,
+      "unknown_detect": 0.1,
+      "accepted_known_accuracy": 0.9942371475953566,
+      "known_accept_rate": 0.9123287671232877
+     },
+     {
+      "held_out": "LOCAC",
+      "known_false_reject": 0.06027397260273972,
+      "unknown_detect": 0.11428571428571428,
+      "accepted_known_accuracy": 0.9941919191919192,
+      "known_accept_rate": 0.9397260273972602
+     },
+     {
+      "held_out": "LR",
+      "known_false_reject": 0.08493150684931507,
+      "unknown_detect": 0.2857142857142857,
+      "accepted_known_accuracy": 0.9610265977273651,
+      "known_accept_rate": 0.9150684931506848
+     },
+     {
+      "held_out": "MD",
+      "known_false_reject": 0.07945205479452054,
+      "unknown_detect": 0.0,
+      "accepted_known_accuracy": 0.9616309851699878,
+      "known_accept_rate": 0.9205479452054794
+     },
+     {
+      "held_out": "RI",
+      "known_false_reject": 0.08493150684931507,
+      "unknown_detect": 0.48888888888888893,
+      "accepted_known_accuracy": 0.9682003508055794,
+      "known_accept_rate": 0.9150684931506848
+     },
+     {
+      "held_out": "RW",
+      "known_false_reject": 0.0958904109589041,
+      "unknown_detect": 0.75,
+      "accepted_known_accuracy": 0.9637640047269,
+      "known_accept_rate": 0.9041095890410957
+     },
+     {
+      "held_out": "SGATR",
+      "known_false_reject": 0.09863013698630137,
+      "unknown_detect": 0.07142857142857142,
+      "accepted_known_accuracy": 0.9732550840753589,
+      "known_accept_rate": 0.9013698630136986
+     },
+     {
+      "held_out": "SGBTR",
+      "known_false_reject": 0.11232876712328768,
+      "unknown_detect": 0.32142857142857145,
+      "accepted_known_accuracy": 0.9630943848854298,
+      "known_accept_rate": 0.8876712328767123
+     },
+     {
+      "held_out": "SLBIC",
+      "known_false_reject": 0.08831168831168831,
+      "unknown_detect": 0.4888888888888888,
+      "accepted_known_accuracy": 0.965697841922157,
+      "known_accept_rate": 0.9116883116883118
+     },
+     {
+      "held_out": "SLBOC",
+      "known_false_reject": 0.09863013698630137,
+      "unknown_detect": 0.0,
+      "accepted_known_accuracy": 0.966706276734843,
+      "known_accept_rate": 0.9013698630136986
+     }
+    ],
+    "known_false_reject": 0.09046433019035759,
+    "unknown_detect": 0.3642195767195768,
+    "accepted_known_accuracy": 0.9709902358112649,
+    "known_accept_rate": 0.9095356698096424
+   }
+  }
+ },
+ "open_set_scores": {
+  "alpha": 0.05,
+  "n_components": 10,
+  "by_window": {
+   "120": {
+    "mahalanobis": {
+     "per_type": [
+      {
+       "held_out": "FLB",
+       "unknown_detect": 0.0,
+       "known_reject": 0.03561643835616438,
+       "auroc": 0.462720156555773
+      },
+      {
+       "held_out": "LLB",
+       "unknown_detect": 0.8,
+       "known_reject": 0.03835616438356164,
+       "auroc": 0.9483365949119374
+      },
+      {
+       "held_out": "LOCA",
+       "unknown_detect": 0.2785714285714286,
+       "known_reject": 0.03013698630136986,
+       "auroc": 0.959197651663405
+      },
+      {
+       "held_out": "LOCAC",
+       "unknown_detect": 0.07857142857142856,
+       "known_reject": 0.01917808219178082,
+       "auroc": 0.7838551859099805
+      },
+      {
+       "held_out": "LR",
+       "unknown_detect": 0.0,
+       "known_reject": 0.0273972602739726,
+       "auroc": 0.5559686888454012
+      },
+      {
+       "held_out": "MD",
+       "unknown_detect": 0.0,
+       "known_reject": 0.0273972602739726,
+       "auroc": 0.09041095890410962
+      },
+      {
+       "held_out": "RI",
+       "unknown_detect": 0.2518518518518518,
+       "known_reject": 0.03287671232876712,
+       "auroc": 0.9076610857432776
+      },
+      {
+       "held_out": "RW",
+       "unknown_detect": 0.7142857142857143,
+       "known_reject": 0.024657534246575342,
+       "auroc": 0.9302348336594912
+      },
+      {
+       "held_out": "SGATR",
+       "unknown_detect": 0.0,
+       "known_reject": 0.024657534246575342,
+       "auroc": 0.5802348336594912
+      },
+      {
+       "held_out": "SGBTR",
+       "unknown_detect": 0.3142857142857143,
+       "known_reject": 0.0273972602739726,
+       "auroc": 0.7447162426614483
+      },
+      {
+       "held_out": "SLBIC",
+       "unknown_detect": 0.0,
+       "known_reject": 0.025974025974025976,
+       "auroc": 0.5613275613275613
+      },
+      {
+       "held_out": "SLBOC",
+       "unknown_detect": 0.0,
+       "known_reject": 0.0273972602739726,
+       "auroc": 0.09589041095890416
+      }
+     ],
+     "unknown_detect": 0.20313051146384478,
+     "known_reject": 0.02842020992705924,
+     "auroc": 0.6350461837333985
+    },
+    "energy": {
+     "per_type": [
+      {
+       "held_out": "FLB",
+       "unknown_detect": 0.22142857142857145,
+       "known_reject": 0.024657534246575342,
+       "auroc": 0.8815068493150685
+      },
+      {
+       "held_out": "LLB",
+       "unknown_detect": 0.0,
+       "known_reject": 0.01917808219178082,
+       "auroc": 0.07818003913894325
+      },
+      {
+       "held_out": "LOCA",
+       "unknown_detect": 0.0,
+       "known_reject": 0.021917808219178082,
+       "auroc": 0.1545009784735812
+      },
+      {
+       "held_out": "LOCAC",
+       "unknown_detect": 0.07142857142857142,
+       "known_reject": 0.0136986301369863,
+       "auroc": 0.3409001956947163
+      },
+      {
+       "held_out": "LR",
+       "unknown_detect": 0.02857142857142857,
+       "known_reject": 0.01917808219178082,
+       "auroc": 0.9039138943248533
+      },
+      {
+       "held_out": "MD",
+       "unknown_detect": 0.0,
+       "known_reject": 0.01917808219178082,
+       "auroc": 0.821917808219178
+      },
+      {
+       "held_out": "RI",
+       "unknown_detect": 0.08888888888888888,
+       "known_reject": 0.0136986301369863,
+       "auroc": 0.571689497716895
+      },
+      {
+       "held_out": "RW",
+       "unknown_detect": 0.04285714285714285,
+       "known_reject": 0.021917808219178082,
+       "auroc": 0.1076320939334638
+      },
+      {
+       "held_out": "SGATR",
+       "unknown_detect": 0.007142857142857143,
+       "known_reject": 0.0273972602739726,
+       "auroc": 0.6995107632093933
+      },
+      {
+       "held_out": "SGBTR",
+       "unknown_detect": 0.0,
+       "known_reject": 0.0273972602739726,
+       "auroc": 0.3503913894324853
+      },
+      {
+       "held_out": "SLBIC",
+       "unknown_detect": 0.08888888888888888,
+       "known_reject": 0.023376623376623377,
+       "auroc": 0.8857142857142858
+      },
+      {
+       "held_out": "SLBOC",
+       "unknown_detect": 0.0,
+       "known_reject": 0.01917808219178082,
+       "auroc": 0.9178082191780821
+      }
+     ],
+     "unknown_detect": 0.04576719576719576,
+     "known_reject": 0.020897823637549665,
+     "auroc": 0.5594721678625788
+    }
+   },
+   "300": {
+    "mahalanobis": {
+     "per_type": [
+      {
+       "held_out": "FLB",
+       "unknown_detect": 0.22857142857142856,
+       "known_reject": 0.03561643835616438,
+       "auroc": 0.7537181996086106
+      },
+      {
+       "held_out": "LLB",
+       "unknown_detect": 0.07142857142857142,
+       "known_reject": 0.06027397260273972,
+       "auroc": 0.6503913894324854
+      },
+      {
+       "held_out": "LOCA",
+       "unknown_detect": 0.23571428571428577,
+       "known_reject": 0.0684931506849315,
+       "auroc": 0.8302348336594912
+      },
+      {
+       "held_out": "LOCAC",
+       "unknown_detect": 0.10714285714285714,
+       "known_reject": 0.06027397260273972,
+       "auroc": 0.8110567514677104
+      },
+      {
+       "held_out": "LR",
+       "unknown_detect": 0.0,
+       "known_reject": 0.06027397260273972,
+       "auroc": 0.5084148727984344
+      },
+      {
+       "held_out": "MD",
+       "unknown_detect": 0.0,
+       "known_reject": 0.06027397260273972,
+       "auroc": 0.09041095890410962
+      },
+      {
+       "held_out": "RI",
+       "unknown_detect": 0.0,
+       "known_reject": 0.06027397260273972,
+       "auroc": 0.6750887874175546
+      },
+      {
+       "held_out": "RW",
+       "unknown_detect": 0.35714285714285715,
+       "known_reject": 0.057534246575342465,
+       "auroc": 0.8688845401174168
+      },
+      {
+       "held_out": "SGATR",
+       "unknown_detect": 0.0,
+       "known_reject": 0.04657534246575342,
+       "auroc": 0.5502935420743641
+      },
+      {
+       "held_out": "SGBTR",
+       "unknown_detect": 0.2357142857142857,
+       "known_reject": 0.049315068493150684,
+       "auroc": 0.7048923679060666
+      },
+      {
+       "held_out": "SLBIC",
+       "unknown_detect": 0.08888888888888888,
+       "known_reject": 0.04935064935064935,
+       "auroc": 0.834920634920635
+      },
+      {
+       "held_out": "SLBOC",
+       "unknown_detect": 0.0,
+       "known_reject": 0.06027397260273972,
+       "auroc": 0.09589041095890416
+      }
+     ],
+     "unknown_detect": 0.11038359788359788,
+     "known_reject": 0.05571072762853585,
+     "auroc": 0.6145164407721485
+    },
+    "energy": {
+     "per_type": [
+      {
+       "held_out": "FLB",
+       "unknown_detect": 0.19285714285714284,
+       "known_reject": 0.03561643835616438,
+       "auroc": 0.5823874755381604
+      },
+      {
+       "held_out": "LLB",
+       "unknown_detect": 0.014285714285714285,
+       "known_reject": 0.01917808219178082,
+       "auroc": 0.26927592954990215
+      },
+      {
+       "held_out": "LOCA",
+       "unknown_detect": 0.0,
+       "known_reject": 0.01917808219178082,
+       "auroc": 0.13737769080234835
+      },
+      {
+       "held_out": "LOCAC",
+       "unknown_detect": 0.0,
+       "known_reject": 0.021917808219178082,
+       "auroc": 0.1764187866927593
+      },
+      {
+       "held_out": "LR",
+       "unknown_detect": 0.37857142857142856,
+       "known_reject": 0.024657534246575342,
+       "auroc": 0.9539138943248533
+      },
+      {
+       "held_out": "MD",
+       "unknown_detect": 0.0,
+       "known_reject": 0.024657534246575342,
+       "auroc": 0.8575342465753424
+      },
+      {
+       "held_out": "RI",
+       "unknown_detect": 0.11111111111111112,
+       "known_reject": 0.01917808219178082,
+       "auroc": 0.6476915271435819
+      },
+      {
+       "held_out": "RW",
+       "unknown_detect": 0.05,
+       "known_reject": 0.021917808219178082,
+       "auroc": 0.17866927592954993
+      },
+      {
+       "held_out": "SGATR",
+       "unknown_detect": 0.02142857142857143,
+       "known_reject": 0.01917808219178082,
+       "auroc": 0.6348336594911939
+      },
+      {
+       "held_out": "SGBTR",
+       "unknown_detect": 0.007142857142857143,
+       "known_reject": 0.01917808219178082,
+       "auroc": 0.3147749510763209
+      },
+      {
+       "held_out": "SLBIC",
+       "unknown_detect": 0.0,
+       "known_reject": 0.023376623376623377,
+       "auroc": 0.45483405483405476
+      },
+      {
+       "held_out": "SLBOC",
+       "unknown_detect": 0.0,
+       "known_reject": 0.024657534246575342,
+       "auroc": 0.9534246575342464
+      }
+     ],
+     "unknown_detect": 0.06461640211640211,
+     "known_reject": 0.022724307655814503,
+     "auroc": 0.5134280124576928
+    }
+   },
+   "600": {
+    "mahalanobis": {
+     "per_type": [
+      {
+       "held_out": "FLB",
+       "unknown_detect": 0.06428571428571428,
+       "known_reject": 0.03835616438356164,
+       "auroc": 0.763013698630137
+      },
+      {
+       "held_out": "LLB",
+       "unknown_detect": 0.04285714285714286,
+       "known_reject": 0.03835616438356164,
+       "auroc": 0.5753424657534247
+      },
+      {
+       "held_out": "LOCA",
+       "unknown_detect": 0.09999999999999999,
+       "known_reject": 0.0410958904109589,
+       "auroc": 0.8579256360078278
+      },
+      {
+       "held_out": "LOCAC",
+       "unknown_detect": 0.07142857142857142,
+       "known_reject": 0.03013698630136986,
+       "auroc": 0.8272015655577298
+      },
+      {
+       "held_out": "LR",
+       "unknown_detect": 0.0,
+       "known_reject": 0.03835616438356164,
+       "auroc": 0.5183953033268102
+      },
+      {
+       "held_out": "MD",
+       "unknown_detect": 0.0,
+       "known_reject": 0.03835616438356164,
+       "auroc": 0.09041095890410962
+      },
+      {
+       "held_out": "RI",
+       "unknown_detect": 0.06666666666666667,
+       "known_reject": 0.03835616438356164,
+       "auroc": 0.7386098427194316
+      },
+      {
+       "held_out": "RW",
+       "unknown_detect": 0.014285714285714285,
+       "known_reject": 0.0410958904109589,
+       "auroc": 0.8526418786692759
+      },
+      {
+       "held_out": "SGATR",
+       "unknown_detect": 0.0,
+       "known_reject": 0.03835616438356164,
+       "auroc": 0.5924657534246576
+      },
+      {
+       "held_out": "SGBTR",
+       "unknown_detect": 0.2785714285714286,
+       "known_reject": 0.049315068493150684,
+       "auroc": 0.6852250489236791
+      },
+      {
+       "held_out": "SLBIC",
+       "unknown_detect": 0.04444444444444444,
+       "known_reject": 0.03896103896103896,
+       "auroc": 0.8178932178932179
+      },
+      {
+       "held_out": "SLBOC",
+       "unknown_detect": 0.0,
+       "known_reject": 0.03835616438356164,
+       "auroc": 0.09589041095890416
+      }
+     ],
+     "unknown_detect": 0.05687830687830687,
+     "known_reject": 0.03909150210520074,
+     "auroc": 0.6179179817307672
+    },
+    "energy": {
+     "per_type": [
+      {
+       "held_out": "FLB",
+       "unknown_detect": 0.02857142857142857,
+       "known_reject": 0.0410958904109589,
+       "auroc": 0.40978473581213304
+      },
+      {
+       "held_out": "LLB",
+       "unknown_detect": 0.0,
+       "known_reject": 0.03561643835616438,
+       "auroc": 0.47592954990215264
+      },
+      {
+       "held_out": "LOCA",
+       "unknown_detect": 0.014285714285714285,
+       "known_reject": 0.03287671232876712,
+       "auroc": 0.1566536203522505
+      },
+      {
+       "held_out": "LOCAC",
+       "unknown_detect": 0.0,
+       "known_reject": 0.03561643835616438,
+       "auroc": 0.16066536203522505
+      },
+      {
+       "held_out": "LR",
+       "unknown_detect": 0.9000000000000001,
+       "known_reject": 0.0273972602739726,
+       "auroc": 0.9944227005870842
+      },
+      {
+       "held_out": "MD",
+       "unknown_detect": 0.0,
+       "known_reject": 0.03561643835616438,
+       "auroc": 0.7534246575342467
+      },
+      {
+       "held_out": "RI",
+       "unknown_detect": 0.11111111111111112,
+       "known_reject": 0.03561643835616438,
+       "auroc": 0.604058853373922
+      },
+      {
+       "held_out": "RW",
+       "unknown_detect": 0.0,
+       "known_reject": 0.0410958904109589,
+       "auroc": 0.27221135029354204
+      },
+      {
+       "held_out": "SGATR",
+       "unknown_detect": 0.0,
+       "known_reject": 0.0410958904109589,
+       "auroc": 0.62720156555773
+      },
+      {
+       "held_out": "SGBTR",
+       "unknown_detect": 0.0,
+       "known_reject": 0.0410958904109589,
+       "auroc": 0.3193737769080235
+      },
+      {
+       "held_out": "SLBIC",
+       "unknown_detect": 0.0,
+       "known_reject": 0.03896103896103896,
+       "auroc": 0.3451659451659452
+      },
+      {
+       "held_out": "SLBOC",
+       "unknown_detect": 0.0,
+       "known_reject": 0.03561643835616438,
+       "auroc": 0.8493150684931507
+      }
+     ],
+     "unknown_detect": 0.08783068783068786,
+     "known_reject": 0.03680839708236968,
+     "auroc": 0.4973505988346172
+    }
+   }
+  }
+ },
+ "closed_set_rf": {
+  "by_window": {
+   "120": [
+    0.95375,
+    0.025647855660854008
+   ],
+   "300": [
+    0.9349999999999999,
+    0.026692695630078273
+   ],
+   "600": [
+    0.9037499999999999,
+    0.031647472252930395
+   ]
+  }
+ },
+ "baselines": {
+  "names": [
+   "random forest point prediction without reject",
+   "maximum softmax probability reject (MSP) calibrated on known validation runs",
+   "class-conditional Mahalanobis distance in PCA subspace",
+   "multinomial logistic energy score in PCA subspace"
+  ]
+ },
+ "figures": [
+  "fig1_msp_per_type.png",
+  "fig2_detect_vs_window.png",
+  "fig3_accuracy_tradeoff.png",
+  "fig4_auroc.png",
+  "fig5_known_reject.png"
+ ]
+}

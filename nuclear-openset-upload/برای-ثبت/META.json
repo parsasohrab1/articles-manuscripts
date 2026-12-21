@@ -1,26 +1,25 @@
 {
-  "id": "nuclear-openset",
-  "title": "Open-Set Identification of Nuclear Plant Accidents: How Reliably Are Unknown Accident Types Detected in Simulator Data?",
-  "host": "Nuclear Engineering and Design",
-  "portal": "https://www.editorialmanager.com/nued/",
-  "ms": "NuclearOpenSet-NED-manuscript.docx",
-  "status": "pack_ready",
-  "affiliation": "Parsa International Group, Istanbul, Türkiye",
+  "slug": "nuclear-openset",
+  "prior_ms_id": "NETJOURNAL-D-26-02677",
+  "prior_journal": "Nuclear Engineering and Technology",
+  "target_journal": "Progress in Nuclear Energy",
+  "portal": "https://www.editorialmanager.com/prone/",
   "author": "Mohammad Parsa Sohrabi",
+  "author_fa": "\u0645\u062d\u0645\u062f \u067e\u0627\u0631\u0633\u0627 \u0633\u0647\u0631\u0627\u0628\u06cc",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
   "email": "oil.ms.sohrabi@gmail.com",
-  "trl_note": "TRL 4 component study on public NPPAD PCTRAN simulator data (not a real plant). Unit tests for reject helper: 2 passed (2026-12-12). Manuscript numbers are from the author’s earlier NPPAD run; NPPAD was not re-downloaded in this environment.",
-  "field": "nuclear",
-  "justify": "NED publishes nuclear systems analysis and methods papers; simulator open-set identification fits better than Annals/NET HMI paths used by the blocked npp-hmi pack. Distinct title/results from the certified-diagnosis HMI manuscript.",
-  "pre_steps": [
-    "Confirm Frontiers topic is not an active full-paper submission (product ARTICLE.md says in preparation; dashboard may disagree).",
-    "Do not mix with npp-hmi portal actions (NED/NET/Annals).",
-    "State simulator-only limitation in cover letter."
+  "maturity_level": 5,
+  "repo": "https://github.com/parsasohrab1/articles-manuscripts",
+  "branch": "cursor/nuclear-openset-maturity-5-67e9",
+  "wave": "5-RESUB-DEC21",
+  "mutex": [
+    "npp-hmi",
+    "nuc-pdm"
   ],
-  "remaining_gaps": [
-    "NPPAD not re-run here; reproduce locally before claiming new numbers.",
-    "No plant/operator field data (honest)."
-  ],
-  "built_for": "remaining-packs-shard-C-dec12",
-  "updated": "2026-12-12 15:26 Asia/Tehran",
-  "executed_by": "AI agent (shard C)"
+  "headline_300s": {
+    "msp_unknown_detect": 0.29563492063492064,
+    "msp_known_false_reject": 0.08589812014469549,
+    "rf_accuracy": 0.9349999999999999
+  },
+  "updated": "2026-12-21"
 }
