@@ -1,0 +1,252 @@
+{
+  "api": "https://api.openalex.org",
+  "accessed": "2026-12-21",
+  "queries": {
+    "PBAE": "poly beta-amino ester mRNA transfection",
+    "PEI": "polyethylenimine mRNA transfection",
+    "PAMAM": "PAMAM dendrimer mRNA transfection",
+    "Chitosan": "chitosan mRNA transfection",
+    "PLGA": "PLGA mRNA transfection"
+  },
+  "families": {
+    "PBAE": {
+      "total_works": 6847,
+      "per_year_2015_2025": {
+        "2015": 356,
+        "2016": 220,
+        "2017": 268,
+        "2018": 271,
+        "2019": 261,
+        "2020": 279,
+        "2021": 299,
+        "2022": 368,
+        "2023": 367,
+        "2024": 391,
+        "2025": 421
+      },
+      "top_venues_sample": [
+        {
+          "polymer": "PBAE",
+          "venue": "PubMed",
+          "count": 49
+        },
+        {
+          "polymer": "PBAE",
+          "venue": "PubMed Central",
+          "count": 37
+        },
+        {
+          "polymer": "PBAE",
+          "venue": "HAL",
+          "count": 6
+        },
+        {
+          "polymer": "PBAE",
+          "venue": "Carolina Digital Repository (University of North Carolina at Chapel Hill)",
+          "count": 6
+        },
+        {
+          "polymer": "PBAE",
+          "venue": "UNC Libraries",
+          "count": 6
+        }
+      ]
+    },
+    "PEI": {
+      "total_works": 16117,
+      "per_year_2015_2025": {
+        "2015": 603,
+        "2016": 714,
+        "2017": 713,
+        "2018": 822,
+        "2019": 936,
+        "2020": 1121,
+        "2021": 1232,
+        "2022": 1283,
+        "2023": 1260,
+        "2024": 1387,
+        "2025": 1423
+      },
+      "top_venues_sample": [
+        {
+          "polymer": "PEI",
+          "venue": "PubMed",
+          "count": 51
+        },
+        {
+          "polymer": "PEI",
+          "venue": "PubMed Central",
+          "count": 43
+        },
+        {
+          "polymer": "PEI",
+          "venue": "DOAJ (DOAJ: Directory of Open Access Journals)",
+          "count": 13
+        },
+        {
+          "polymer": "PEI",
+          "venue": "Cell",
+          "count": 7
+        },
+        {
+          "polymer": "PEI",
+          "venue": "Nature",
+          "count": 7
+        }
+      ]
+    },
+    "PAMAM": {
+      "total_works": 2711,
+      "per_year_2015_2025": {
+        "2015": 92,
+        "2016": 76,
+        "2017": 113,
+        "2018": 96,
+        "2019": 134,
+        "2020": 186,
+        "2021": 195,
+        "2022": 279,
+        "2023": 274,
+        "2024": 265,
+        "2025": 289
+      },
+      "top_venues_sample": [
+        {
+          "polymer": "PAMAM",
+          "venue": "PubMed",
+          "count": 49
+        },
+        {
+          "polymer": "PAMAM",
+          "venue": "PubMed Central",
+          "count": 45
+        },
+        {
+          "polymer": "PAMAM",
+          "venue": "DOAJ (DOAJ: Directory of Open Access Journals)",
+          "count": 21
+        },
+        {
+          "polymer": "PAMAM",
+          "venue": "QST-Repository (National Institutes for Quantum and Radiological Science and Technology)",
+          "count": 4
+        },
+        {
+          "polymer": "PAMAM",
+          "venue": "Carolina Digital Repository (University of North Carolina at Chapel Hill)",
+          "count": 3
+        }
+      ]
+    },
+    "Chitosan": {
+      "total_works": 11507,
+      "per_year_2015_2025": {
+        "2015": 492,
+        "2016": 340,
+        "2017": 398,
+        "2018": 453,
+        "2019": 531,
+        "2020": 679,
+        "2021": 936,
+        "2022": 1134,
+        "2023": 1132,
+        "2024": 1217,
+        "2025": 1333
+      },
+      "top_venues_sample": [
+        {
+          "polymer": "Chitosan",
+          "venue": "PubMed",
+          "count": 49
+        },
+        {
+          "polymer": "Chitosan",
+          "venue": "PubMed Central",
+          "count": 42
+        },
+        {
+          "polymer": "Chitosan",
+          "venue": "DOAJ (DOAJ: Directory of Open Access Journals)",
+          "count": 23
+        },
+        {
+          "polymer": "Chitosan",
+          "venue": "Signal Transduction and Targeted Therapy",
+          "count": 4
+        },
+        {
+          "polymer": "Chitosan",
+          "venue": "QST-Repository (National Institutes for Quantum and Radiological Science and Technology)",
+          "count": 4
+        }
+      ]
+    },
+    "PLGA": {
+      "total_works": 8418,
+      "per_year_2015_2025": {
+        "2015": 223,
+        "2016": 222,
+        "2017": 262,
+        "2018": 322,
+        "2019": 389,
+        "2020": 489,
+        "2021": 699,
+        "2022": 790,
+        "2023": 859,
+        "2024": 935,
+        "2025": 1103
+      },
+      "top_venues_sample": [
+        {
+          "polymer": "PLGA",
+          "venue": "PubMed",
+          "count": 49
+        },
+        {
+          "polymer": "PLGA",
+          "venue": "PubMed Central",
+          "count": 42
+        },
+        {
+          "polymer": "PLGA",
+          "venue": "DOAJ (DOAJ: Directory of Open Access Journals)",
+          "count": 21
+        },
+        {
+          "polymer": "PLGA",
+          "venue": "HAL",
+          "count": 6
+        },
+        {
+          "polymer": "PLGA",
+          "venue": "Signal Transduction and Targeted Therapy",
+          "count": 5
+        }
+      ]
+    }
+  },
+  "notes": "OpenAlex work counts for Boolean search strings; not experimental transfection measurements. Useful for quantifying publication emphasis by polymer class.",
+  "ranking_by_total_works": [
+    {
+      "family": "PEI",
+      "total_works": 16117
+    },
+    {
+      "family": "Chitosan",
+      "total_works": 11507
+    },
+    {
+      "family": "PLGA",
+      "total_works": 8418
+    },
+    {
+      "family": "PBAE",
+      "total_works": 6847
+    },
+    {
+      "family": "PAMAM",
+      "total_works": 2711
+    }
+  ],
+  "pbae_fraction_of_five_family_total": 0.15015350877192982
+}
