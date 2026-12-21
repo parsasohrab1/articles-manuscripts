@@ -19,11 +19,14 @@ Revision of: none
 Affiliation: Petro Pala Toos, Tehran, Iran
 
 ## Aims and scope
-Quote: "Progress in Nuclear Energy aims to be the leading international review journal in nuclear energy science and engineering by keeping a healthy balance between scientific advances and practical applications."
-Source: https://www.sciencedirect.com/journal/progress-in-nuclear-energy/about
+Quote: "Progress in Nuclear Energy is an international review journal covering all aspects of nuclear science and engineering especially applicable to nuclear energy. … Articles published in Progress in Nuclear Energy are either of a review nature or present new material in more depth."
+Source: https://www.sciencedirect.com/journal/progress-in-nuclear-energy/about/aims-and-scope (Elsevier journal home; checked live 21 December 2026)
+
+## Article type fit (original research)
+Progress in Nuclear Energy publishes **Research Articles** (not reviews only). Elsevier’s guide states that PNE seeks original, archival papers that expand knowledge; shorter studies are directed to Annals of Nuclear Energy. This manuscript is an **empirical original research article** (leave-one-type-out open-set evaluation on NPPAD simulator safety data), not a literature review. It is not submitted as a review paper.
 
 ## Why this paper fits
-The manuscript quantifies how reliably simple open-set detectors flag accident types that were excluded from training on public NPPAD PWR simulator runs, with calibrated reject thresholds and published baselines. That is nuclear safety analysis on simulated plant transients — a methods-and-evidence study aligned with Progress in Nuclear Energy’s remit on nuclear engineering practice rather than a generic machine-learning venue.
+The manuscript quantifies how reliably simple open-set detectors flag accident types that were excluded from training on public NPPAD PWR simulator runs, with calibrated reject thresholds and published baselines. That is nuclear safety analysis on simulated plant transients — new material on plant safety methods aligned with Progress in Nuclear Energy’s scope (power-plant technical and safety issues), not a generic machine-learning venue.
 
 ## APC
 APC decision: subscription  
